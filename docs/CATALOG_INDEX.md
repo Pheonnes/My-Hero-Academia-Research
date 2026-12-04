@@ -10,7 +10,7 @@
 | Project governance | docs/RESEARCH_GOVERNANCE.md | Universal standard adopted; project-specific evidence and continuity rules retained |
 | Infrastructure register | docs/INFRASTRUCTURE_REGISTER.md | GitHub and Dropbox identities verified; scheduled-run confirmation pending |
 | Outstanding research queue | docs/RESEARCH_QUEUE.md | Active prioritized queue |
-| Research status | docs/RESEARCH_STATUS.md | Active project log |
+| Research status | docs/RESEARCH_STATUS.md | Active project log |\n| Change history | docs/CHANGE_HISTORY.md | Duplicate-ID reconciliation and revision notes |
 | Source monitor | data/research-monitor/ | 30-minute workflow configured; two successful push-triggered runs verified |
 
 ## Catalogue modules
@@ -28,14 +28,14 @@
 | Relationship model | docs/RELATIONSHIP_MODEL.md | Foundation created |
 | Characters | data/characters.csv | 21 records; partially verified |
 | Quirks | data/quirks.csv | 19 records; partially verified |
-| Episodes | data/episodes.csv | 12 records; incomplete |
+| Episodes | data/episodes.csv | 14 records; incomplete |
 | Episode archive audit | data/episode_archive_audit.csv | 13 archive coverage observations |
 | Arcs | data/arcs.csv | Header/schema only |
 | Locations | data/locations.csv | Header/schema only |
 | Organizations | data/organizations.csv | 1 U.A. High School record |
 | Events/timeline | data/events.csv | Header/schema only |
-| Sources | data/sources.csv | 50 source records |
-| Claims | data/claims.csv | 72 claim-level evidence rows |
+| Sources | data/sources.csv | 51 source records |
+| Claims | data/claims.csv | 75 claim-level evidence rows |
 | Character–Quirk links | data/character_quirk_links.csv | 20 links |
 | Character–organization links | data/character_organization_links.csv | 20 Class 1-A to U.A. links |
 | Episode–arc links | data/episode_arc_links.csv | Header/schema only |
