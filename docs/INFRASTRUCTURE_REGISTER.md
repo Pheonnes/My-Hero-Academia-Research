@@ -8,14 +8,14 @@
 | Platform | Identifier / location | Purpose | Verification |
 |---|---|---|---|
 | GitHub | [Pheonnes/My-Hero-Academia-Research](https://github.com/Pheonnes/My-Hero-Academia-Research), default branch `main` | Sole canonical home for finalized documentation, structured data, research queue, source register and revision history | Repository and files inspected on 2026-12-03 |
-| Dropbox | Folder `/My Hero Academia Research`; folder ID `id:RwkG1Um8GBIAAAAAAAAA0g` | Original files and supporting evidence archive | Folder metadata and immediate children inspected on 2026-12-03 |
+| Dropbox | Folder `/My Hero Academia Research` | Original files and supporting evidence archive | Folder metadata and immediate children inspected on 2026-12-03 |
 | ChatGPT | Current project workspace with connected GitHub and Dropbox integrations | Research, source evaluation, evidence extraction, documentation and authorized repository operations | Available in this session; not a background synchronization service |
 
 ## Dropbox root inventory
 
 The verified Dropbox root currently contains one item:
 
-- `My Hero Academia Research — Project Foundation & Research Architecture.paper` (Dropbox file ID `id:RwkG1Um8GBIAAAAAAAABHQ`).
+- `My Hero Academia Research — Project Foundation & Research Architecture.paper` (existing supporting Paper document; revision 4 read successfully).
 
 No separate evidence exports, screenshots or source snapshots were present in the immediate root listing. This does not prove that no nested evidence exists elsewhere; the root's immediate children were listed and pagination was complete. No Dropbox changes were made during this audit.
 
