@@ -52,7 +52,7 @@ This is the active work queue. Check the cited files and existing claims before 
 | ID | Objective | Status | Acceptance criteria / next action |
 |---|---|---|---|
 | QA-001 | Reconcile source register against structured source rows | QUEUED | Ensure every source has URL, publisher, type, language, retrieval date, reliability notes and supported claims |
-| QA-002 | Validate all structured CSV foreign keys and duplicate IDs | COMPLETED | All 14 structured CSV tables checked after MHA-EP-005: zero malformed rows, zero duplicate IDs, and zero broken foreign-key references across entity, relationship, source, episode, and claim tables (2026-12-03) |
+| QA-002 | Validate all structured CSV foreign keys and duplicate IDs | COMPLETED | All 14 structured CSV tables rechecked after MHA-EP-005: 23 episodes, 62 sources, 104 claims, and 13 archive observations; zero malformed rows, duplicate IDs, or broken foreign-key references (2026-12-03) |
 | QA-003 | Review claim classifications and confidence | QUEUED | Verify every claim against the source locator; preserve disputed/unknown states and avoid unsupported certainty |
 | QA-004 | Audit English localization and name variants | QUEUED | Keep Japanese source names primary until licensed official English form is confirmed |
 
