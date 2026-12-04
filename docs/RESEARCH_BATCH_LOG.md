@@ -342,3 +342,19 @@ This log records scoped research batches after integration and audit. It supplem
 - **Result:** all row widths match their table headers; no duplicate primary IDs; no missing configured foreign keys; all claim subjects resolve to known records; all claim source references resolve.
 - **Coverage gaps:** arcs.csv, character_appearances.csv, episode_arc_links.csv, events.csv and locations.csv contain zero data rows. The current organization, character, Quirk and relationship catalogues are also partial. Structural integrity does not imply canon coverage completeness.
 - **Next:** continue episode ingestion at No.89 (Season 5 episode 1), then prioritize arc, location, event and organization population with source-backed records.
+ 
+## MHA-EP-024 — Season 5 opening episode detail pages No.89–94
+
+- **Date:** 2026-12-03
+- **Objective:** EP-001 — official numbered episode metadata, Season 5 opening.
+- **Status:** COMPLETED (batch scope only; parent EP-001 remains IN PROGRESS).
+- **Scope:** official detail pages No.89–94 (Season 5 episodes 1–6).
+- **Existing foundation checked:** episode, source and claim tables; No.88 was the latest contiguous record, while No.96 and later selected records already existed. No.95 remains a known gap and was not silently skipped.
+- **Sources:** SRC-0134–SRC-0139; six official anime episode detail pages.
+- **Integrated records:** EP-S05-001–EP-S05-006; 6 episode rows, 6 source rows and 18 atomic claims (CLAIM-0318–CLAIM-0335).
+- **Evidence:** source-native Japanese titles and Japan broadcast dates transcribed from official pages; synopsis summaries translated/paraphrased into English.
+- **English policy:** project English title translations are documented in episode notes; Japanese titles remain in original_title. No project translation is represented as a licensed official localization.
+- **Verification:** official detail-page locators recorded in sources.csv; title/date/synopsis claims linked to corresponding official pages.
+- **Limitations:** no arc boundaries, character appearance junctions, or Quirk event records inferred beyond synopsis evidence.
+- **Audit:** pending post-commit core CSV validation; full 14-table integrity audit completed separately under QA-002 on 2026-12-03.
+- **Next:** fill No.95 (Season 5 episode 7), then continue No.97 onward because No.96 is already present.
