@@ -62,3 +62,12 @@ The archive audit is a page-level coverage register. Each individual episode row
 - Anime, manga, guidebook, film, OVA, spin-off, short, recap, and post-finale special continuity must not be conflated.
 - Arc names and boundaries may be editorial.
 - Quirk manifestation age, first appearance, first use, first explanation, awakening, transfer, and restoration are distinct data points.
+
+
+## Universal governance adoption (2026-12-03)
+
+- Adopted the [Universal Research Governance Protocol](https://github.com/Pheonnes/universal-research-governance/blob/main/UNIVERSAL-RESEARCH-GOVERNANCE-PROTOCOL.md) while preserving project-specific anime-first continuity and evidence rules.
+- Canonical structured knowledge remains this GitHub repository; the existing Dropbox root `/My Hero Academia Research` is the supporting evidence archive. Its existing Paper foundation document was read at revision 4 and remains preserved as a supporting overview.
+- Added [Research Governance](RESEARCH_GOVERNANCE.md), [Infrastructure Register](INFRASTRUCTURE_REGISTER.md), and [Research Queue](RESEARCH_QUEUE.md).
+- Monitor configuration confirms cron `17,47 * * * *` and manual dispatch. Workflow runs #2 and #3 succeeded on push events; run #1 failed during initial setup. Run #3 logs confirm 2/2 source checks succeeded (official site HTTP 304; CBR baseline) and the monitor-state commit was pushed. No scheduled-triggered run had yet been observed at the time of this update.
+- Dropbox was inspected but not modified. No paid service or TinyFish was used.
