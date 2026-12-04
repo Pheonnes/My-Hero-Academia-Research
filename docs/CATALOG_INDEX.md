@@ -10,20 +10,26 @@
 | Project overview | README.md | Foundation created |
 | Entity model | docs/ENTITY_MODEL.md | Foundation created |
 | Source register | docs/SOURCE_REGISTER.md | Initial register; validation ongoing |
-| Research status | docs/RESEARCH_STATUS.md | Needs ongoing updates |
+| Research status | docs/RESEARCH_STATUS.md | Active project log |
 | Data dictionary | docs/DATA_DICTIONARY.md | Foundation created |
 | Continuity matrix | docs/CONTINUITY_MATRIX.md | Foundation created |
 | Ingestion protocol | docs/INGESTION_PROTOCOL.md | Foundation created |
 | Universe foundation | docs/UNIVERSE_FOUNDATION.md | Foundation created |
 | Quirk framework | docs/QUIRK_SYSTEM_FRAMEWORK.md | Foundation created |
-| Characters | data/characters/ | Not yet populated |
-| Quirks | data/quirks/ | Not yet populated |
-| Episodes | data/episodes/ | Not yet populated |
-| Arcs | data/arcs/ | Not yet populated |
-| Locations | data/locations/ | Not yet populated |
-| Organizations | data/organizations/ | Not yet populated |
-| Events/timeline | data/events/ | Not yet populated |
-| Sources/claims | data/evidence/ | Not yet populated |
+| Relationship model | docs/RELATIONSHIP_MODEL.md | Foundation created |
+| Characters | data/characters.csv | Six research seeds; all UNVERIFIED |
+| Quirks | data/quirks.csv | Header/schema created; no records |
+| Episodes | data/episodes.csv | Header/schema created; no records |
+| Arcs | data/arcs.csv | Header/schema created; no records |
+| Locations | data/locations.csv | Header/schema created; no records |
+| Organizations | data/organizations.csv | Header/schema created; no records |
+| Events/timeline | data/events.csv | Header/schema created; no records |
+| Sources | data/sources.csv | Initial source record; partial verification |
+| Claims | data/claims.csv | Header/schema created; no claims entered |
+| Character–Quirk links | data/character_quirk_links.csv | Header/schema created |
+| Character–organization links | data/character_organization_links.csv | Header/schema created |
+| Episode–arc links | data/episode_arc_links.csv | Header/schema created |
+| Character appearances | data/character_appearances.csv | Header/schema created |
 
 ## Starter character queue
 
@@ -117,4 +123,4 @@ Never reuse an ID. Maintain a registry before bulk ingestion.
 
 ## Data population rule
 
-Do not create a fully populated record from memory alone. Seed names may be queued for research, but verified facts require source IDs and exact locators. The next implementation step is to add normalized CSV/JSONL files with stable IDs and evidence references.
+Do not create a fully populated record from memory alone. Seed names may be queued for research, but verified facts require source IDs and exact locators. Relationship tables use stable entity IDs and require evidence independently of the linked entities.
