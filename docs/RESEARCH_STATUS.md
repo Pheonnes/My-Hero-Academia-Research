@@ -3,34 +3,30 @@
 **Last updated:** 2026-12-03  
 **Overall status:** INCOMPLETE
 
-## Research inputs and tool policy
+## Workstream status
 
-| Workstream | Status | Handling |
+| Workstream | Status | Next handling |
 |---|---|---|
-| Anime seasons, episode inventory, arcs, films, OVAs, specials | Official archive structure and partial number-range coverage audited; episode-by-episode ingestion remains incomplete | Use archive audit as a coverage map, then ingest individual episode pages with metadata and locators |
-| Character catalogue and Quirk development | Initial Class 1-A and main-character foundation entered | Expand to faculty, pro heroes, villains, and lifecycle evidence without re-auditing completed profile facts |
+| Anime episode archive | Official numbered episode archive reconciled across 1–170 | Continue detail-page ingestion in batches; archive coverage is not equivalent to full episode metadata |
+| Character catalogue and Quirk development | Initial Class 1-A and main-character foundation entered | Expand faculty, professional heroes, villains, and lifecycle evidence without repeating completed profiles |
 | Geography, locations, organizations, institutions, and worldbuilding | Foundation documentation exists; structured records still sparse | Populate only from official, locatable evidence |
+| Specials, OVAs, films, anime-original material | Several separately listed categories identified; full cataloguing incomplete | Audit individual release pages and preserve format/continuity distinctions |
 
-**Tool-cost decision:** TinyFish is discontinued for this project at the user's direction because it is not free. Do not poll the queued geography job or launch new TinyFish work. Continue with ChatGPT research, official public sources, and the existing GitHub repository.
-
-## Documentation committed
-
-- Core project docs: README, entity model, source register, data dictionary, continuity matrix, ingestion protocol, universe foundation, Quirk framework, catalogue index, relationship model.
-- `data/episode_archive_audit.csv`: official archive pages and their observed episode-number coverage, overlap, and separately listed specials.
+**Tool-cost decision:** TinyFish is discontinued for this project at the user's direction because it is not free. Do not poll the queued geography job or launch new TinyFish work.
 
 ## Structured data snapshot
 
 | File | Records | Current state |
 |---|---:|---|
-| `data/sources.csv` | 37 | Official anime-site sources registered |
-| `data/episode_archive_audit.csv` | 11 | Archive coverage observations; not an episode inventory |
-| `data/characters.csv` | 21 | 20 Class 1-A students plus All Might; records are PARTIALLY_VERIFIED |
+| `data/sources.csv` | 44 | Official anime-site sources registered |
+| `data/episode_archive_audit.csv` | 13 | Official archive coverage observations |
+| `data/episodes.csv` | 7 | Episode 1, five individually researched regular episodes, and post-finale special |
+| `data/claims.csv` | 54 | Claim-level evidence rows |
+| `data/characters.csv` | 21 | 20 Class 1-A students plus All Might; partially verified |
 | `data/quirks.csv` | 19 | One For All plus 18 named Quirk records |
-| `data/episodes.csv` | 2 | Episode No.1 and post-finale No.170+1 More only; not a complete episode list |
 | `data/organizations.csv` | 1 | U.A. High School foundation record |
-| `data/character_quirk_links.csv` | 20 | Character-to-Quirk links; Hagakure's Quirk link remains pending profile verification |
+| `data/character_quirk_links.csv` | 20 | Character-to-Quirk links; Hagakure's link remains pending profile verification |
 | `data/character_organization_links.csv` | 20 | Class 1-A student links to U.A. High School |
-| `data/claims.csv` | 44 | Claim-level evidence rows |
 | `data/arcs.csv` | 0 | Header/schema only |
 | `data/locations.csv` | 0 | Header/schema only |
 | `data/events.csv` | 0 | Header/schema only |
@@ -39,28 +35,30 @@
 
 ## Episode archive findings
 
-- The official site has an episode index, season-specific archives, a FINAL SEASON archive, a separately listed `No.170+1 More`, and a separately labelled short `I am a hero too`.
-- Audited archive listings cover regular episode ranges 1–95 and 139–170, with overlapping page coverage for episodes 6–13. The range 96–138 is not yet represented in this audit and must not be treated as verified by omission.
-- The archive audit records page-level observations only. It does not claim that every episode page, title, broadcast date, synopsis, or format has been checked.
-- The official site lists episode 170 as the final numbered episode; `No.170+1 More` is kept separate.
+- Official season archives now establish continuous numbered TV episode coverage from No.1 through No.170: Season 1–4/legacy archive listings cover 1–88; Season 5 covers 89–113; Season 6 covers 114–138; Season 7 covers 139–159; Final Season covers 160–170.
+- Legacy archive pages overlap some season-specific ranges; overlaps are retained as audit observations rather than counted as extra episodes.
+- The official site separately lists `No.170+1 More` and the short `I am a hero too`. They are not folded into the 170-numbered episode sequence.
+- Five detail pages have been ingested as individual records in this batch: No.96, No.112, No.113, No.121, and No.138. Their Japanese titles and Japanese broadcast dates are source-backed. English title translations have not been asserted.
+- Synopsis text in these five rows is a concise project translation/paraphrase of the official Japanese synopsis, explicitly marked as such in each record.
+- Episode detail coverage remains sparse: 7 episode records do not mean 170 episode pages have been researched.
 
 ## Validation and quality boundaries
 
-Previous integrity pass found no malformed CSV rows in audited tables, duplicate entity IDs, broken character–Quirk or character–organization foreign keys, or missing source IDs in character, Quirk, and claim rows. The new archive audit is a coverage register, not evidence that the full episode inventory is complete.
+The archive audit is a page-level coverage register. Each individual episode row has a corresponding source record; claims for the five newly ingested episodes separately record the original Japanese title and Japan broadcast date. The wider catalogue remains INCOMPLETE.
 
 ## Next actions (non-redundant)
 
-1. Audit the missing official archive span 96–138 and reconcile all season page ranges before episode ingestion.
-2. Ingest episode records in bounded batches from individual official episode pages, preserving original titles and dates and leaving unsupported fields blank.
-3. Identify the official detail page and release metadata for `I am a hero too`; retain its short-special classification.
-4. Expand the character catalogue into faculty/staff and professional heroes using individual official profile pages; do not repeat already completed Class 1-A profile extraction.
-5. Populate locations and organizations from episode-level locators, then link only where a source supports the relationship.
-6. Establish arc boundaries with explicit attribution; do not present community arc labels as official.
+1. Continue individual episode ingestion by season, filling unrepresented episode numbers and recording original title, broadcast date, concise translated synopsis, and official page URL.
+2. Audit all special, OVA, anime-original, recap, and film-related episode material independently from the numbered TV sequence.
+3. Expand character coverage to U.A. faculty/staff and professional heroes using individual official profile pages.
+4. Populate locations, organizations, and events from episode-level evidence, then create independently sourced relationship rows.
+5. Establish arc boundaries with explicit attribution; do not present community arc labels as official.
 
 ## Known quality risks
 
-- Archive index pages are not substitutes for individual episode detail pages.
+- Archive index pages establish listing coverage, not detailed metadata for every episode.
+- Japanese source titles remain primary unless an official English localization is verified.
+- A project-translated synopsis is not an official English synopsis.
 - Anime, manga, guidebook, film, OVA, spin-off, short, recap, and post-finale special continuity must not be conflated.
-- Arc names/boundaries may be editorial.
+- Arc names and boundaries may be editorial.
 - Quirk manifestation age, first appearance, first use, first explanation, awakening, transfer, and restoration are distinct data points.
-- Japanese Quirk names remain where official English localization has not been validated.
