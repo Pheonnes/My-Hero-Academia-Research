@@ -1,5 +1,5 @@
 audit_id,source_id,archive_url,archive_label,listed_overall_episode_range,listed_regular_episode_count,installment_class,coverage_state,notes
-AUD-0001,SRC-0027,https://heroaca.com/episodes/index.html,Official episode archive index,,,,INDEX_ONLY,VERIFIED,"Navigation exposes season archives, FINAL SEASON, No.170+1 More, and the I am a hero too short; index itself is not a complete episode list"
+AUD-0001,SRC-0027,https://heroaca.com/episodes/index.html,Official episode archive index,,,,INDEX_ONLY,"Navigation exposes season archives, FINAL SEASON, No.170+1 More, and the I am a hero too short; index itself is not a complete episode list"
 AUD-0002,SRC-0028,https://heroaca.com/episodes/1st/,Season 1 archive,1-13,13,REGULAR_TV,LISTED,Official archive lists episodes 1 through 13
 AUD-0003,SRC-0029,https://heroaca.com/episodes/page/2/,Legacy archive page 2,78-95,18,REGULAR_TV,LISTED,"Archive page lists episode numbers 78 through 95"
 AUD-0004,SRC-0030,https://heroaca.com/episodes/page/3/,Legacy archive page 3,60-77,18,REGULAR_TV,LISTED,"Archive page lists episode numbers 60 through 77"
