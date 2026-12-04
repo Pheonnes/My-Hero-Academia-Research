@@ -18,10 +18,10 @@
 
 | File | Records | Current state |
 |---|---:|---|
-| `data/sources.csv` | 58 | Official anime-site and independent metadata sources registered |
+| `data/sources.csv` | 60 | Official anime-site and independent metadata sources registered |
 | `data/episode_archive_audit.csv` | 13 | Official archive coverage observations |
-| `data/episodes.csv` | 19 | Episodes 1–13, 96, 112, 113, 121, 138, and post-finale special |
-| `data/claims.csv` | 92 | Claim-level evidence rows |
+| `data/episodes.csv` | 21 | Episodes 1–15, 96, 112, 113, 121, 138, and post-finale special |
+| `data/claims.csv` | 98 | Claim-level evidence rows |
 | `data/characters.csv` | 21 | 20 Class 1-A students plus All Might; partially verified |
 | `data/quirks.csv` | 19 | One For All plus 18 named Quirk records |
 | `data/organizations.csv` | 1 | U.A. High School foundation record |
@@ -38,8 +38,8 @@
 - Official season archives now establish continuous numbered TV episode coverage from No.1 through No.170: Season 1–4/legacy archive listings cover 1–88; Season 5 covers 89–113; Season 6 covers 114–138; Season 7 covers 139–159; Final Season covers 160–170.
 - Legacy archive pages overlap some season-specific ranges; overlaps are retained as audit observations rather than counted as extra episodes.
 - The official site separately lists `No.170+1 More` and the short `I am a hero too`. They are not folded into the 170-numbered episode sequence.
-- Eighteen regular detail pages are represented as individual records: No.1–13, No.96, No.112, No.113, No.121, and No.138. The separately classified No.170+1 More special is the nineteenth record. Their Japanese titles and Japanese broadcast dates are source-backed. English title translations have not been asserted.
-- Synopsis summaries for No.2–13 and No.96, No.112, No.113, No.121, and No.138 are concise project translations/paraphrases of the official Japanese synopses, explicitly marked as such in the records.
+- Twenty regular detail pages are represented as individual records: No.1–15, No.96, No.112, No.113, No.121, and No.138. The separately classified No.170+1 More special is the twenty-first record. Their Japanese titles and Japanese broadcast dates are source-backed. English title translations have not been asserted.
+- Synopsis summaries for No.2–15 and No.96, No.112, No.113, No.121, and No.138 are concise project translations/paraphrases of the official Japanese synopses, explicitly marked as such in the records.
 - Episode detail coverage remains sparse: 19 episode records do not mean 170 episode pages have been researched.
 
 ## Validation and quality boundaries
@@ -69,7 +69,7 @@ The archive audit is a page-level coverage register. Each individual episode row
 - Adopted the [Universal Research Governance Protocol](https://github.com/Pheonnes/universal-research-governance/blob/main/UNIVERSAL-RESEARCH-GOVERNANCE-PROTOCOL.md) while preserving project-specific anime-first continuity and evidence rules.
 - Canonical structured knowledge remains this GitHub repository; the existing Dropbox root `/My Hero Academia Research` is the supporting evidence archive. Its existing Paper foundation document was read at revision 4 and remains preserved as a supporting overview.
 - Added [Research Governance](RESEARCH_GOVERNANCE.md), [Infrastructure Register](INFRASTRUCTURE_REGISTER.md), and [Research Queue](RESEARCH_QUEUE.md).
-- Monitor configuration confirms cron `17,47 * * * *` and manual dispatch. Workflow runs #2 and #3 succeeded on push events; run #1 failed at the Git push step due to a non-fast-forward rejection; the workflow was then revised to rebase before pushing. Run #3 logs confirm 2/2 source checks succeeded (official site HTTP 304; CBR baseline) and the monitor-state commit was pushed. No scheduled-triggered run had yet been observed at the time of this update.
+- Monitor configuration currently confirms cron `*/15 * * * *` and manual dispatch, matching the Universal Bootstrap default. The inspected run history (#1–14) contains push-triggered runs only: #2, #3, #4, #6, #8, #12, #13 and #14 succeeded; #1, #5, #7, #9 and #11 failed; #10 was cancelled. No scheduled-triggered run has been observed. The user's project instruction requested a 30-minute cadence, which conflicts with the current 15-minute Universal standard; the deployment remains at 15 minutes pending clarification.
 - Dropbox was recursively inspected and the Paper foundation document read at revision 4; no Dropbox content was modified. No paid service or TinyFish was used.
 - Structured data duplicate-ID reconciliation is documented in [CHANGE_HISTORY.md](CHANGE_HISTORY.md) and referenced by `data/record_revision_archive.jsonl`; the canonical CSVs now contain one active row per stable ID.
 
@@ -142,9 +142,9 @@ The archive audit is a page-level coverage register. Each individual episode row
 
 ## Source-monitor audit update (2026-12-03)
 
-- Monitor runs #4 and #6 succeeded (2/2 source checks); #5 and #7 failed while rebasing monitor-state commits from stale event snapshots.
+- Monitor runs #4, #6, #8, #12, #13 and #14 succeeded; #5, #7, #9 and #11 failed during monitor-state integration; #10 was cancelled. The latest inspected success is run #14, push-triggered.
 - The workflow now uses a concurrency group and checks out latest main with full history before running. Run #8 was queued after this change; its outcome remains pending verification.
-- Two monitor change leads are present in data/research-monitor/change-log.jsonl and remain UNREVIEWED: official anime website event acdef41415764e409c70 and CBR event 7d8a8d508704c44d65ee. They are research leads only; no canon records changed from them.
+- Six monitor change leads are present in `data/research-monitor/change-log.jsonl` and remain UNREVIEWED: official anime site `acdef41415764e409c70`; CBR `7d8a8d508704c44d65ee`, `c49a0964ae1f94443178`, `a3abde82cc156b7ef074`; ScreenRant `e725df3cbda961af43e2`, `3cf776893bd6fa313f12`. They are research leads only; no canon records changed from them.
 - No scheduled-triggered run has yet been verified.
 
 ## Source-monitor verification update (2026-12-03)
@@ -153,3 +153,14 @@ The archive audit is a page-level coverage register. Each individual episode row
 - Runs #5 and #7 failed on stale-state rebases; runs #9 and #11 failed on the rotation-slot NameError; run #10 was cancelled while push events were queued. These failures and fixes remain documented in the infrastructure register.
 - Six change events remain UNREVIEWED in the append-only monitor log: one official anime-site event, three CBR homepage events, and two Screen Rant homepage events. The official event excerpt contains MHA franchise-news headlines; generic homepage changes are low-priority noise. No canon records were changed from these leads.
 - No scheduled-triggered run has yet been verified.
+
+
+## Research batch MHA-EP-005 (2026-12-03)
+
+- **Scope:** official Season 2 detail pages for regular episodes No.14–15.
+- **Existing records checked:** episode, source, and claim registries; next IDs confirmed as EP-S02-001–002, SRC-0059–0060, and CLAIM-0093–0098.
+- **Findings integrated:** two episode rows, two official source rows, and six atomic claims (native Japanese title, Japan broadcast date, and project-translated synopsis summary per episode).
+- **Source locators:** official pages https://heroaca.com/episodes/2nd/ep14/ and https://heroaca.com/episodes/2nd/ep15/; title/date at lines 39–41 and synopsis at line 47.
+- **Verification:** Japanese titles and dates verified against official pages; summaries are project translations/paraphrases, not official English copy.
+- **Continuity:** both are regular ANIME-TV episodes, Season 2. No arc or character-appearance links inferred.
+- **Audit:** all 14 structured CSV tables parsed; zero duplicate IDs, malformed rows, or broken foreign keys after integration.
