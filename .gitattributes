@@ -1,0 +1,2 @@
+# Preserve concurrent append-only monitor events during Git rebases.
+data/research-monitor/change-log.jsonl merge=union
