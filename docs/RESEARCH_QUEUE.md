@@ -24,7 +24,7 @@ This is the active work queue. Check the cited files and existing claims before 
 
 | ID | Objective | Status | Acceptance criteria / next action |
 |---|---|---|---|
-| EP-001 | Ingest official individual episode metadata for regular episodes 1–170 | IN PROGRESS | Existing individual records: 1–15, 96, 112, 113, 121, 138. MHA-EP-001 through MHA-EP-004 completed Season 1 No.2–13; MHA-EP-005 completed Season 2 No.14–15. Next fill regular episode No.16 onward, checking existing source and claim IDs first |
+| EP-001 | Ingest official individual episode metadata for regular episodes 1–170 | IN PROGRESS | Existing individual records: 1–17, 96, 112, 113, 121, 138. MHA-EP-001 through MHA-EP-004 completed Season 1 No.2–13; MHA-EP-005 completed Season 2 No.14–17. Next fill regular episode No.18 onward, checking existing source and claim IDs first |
 | EP-002 | Catalogue non-numbered anime works | QUEUED | Separate specials, short works, OVAs, recaps and promotional animations; use official release pages and preserve release-type distinctions |
 | EP-003 | Establish arc catalogue and episode mappings | QUEUED | Define each arc as source-attributed editorial or official label; record boundaries only with explicit evidence and keep disagreements visible |
 
