@@ -38,7 +38,7 @@
 - Official season archives now establish continuous numbered TV episode coverage from No.1 through No.170: Season 1–4/legacy archive listings cover 1–88; Season 5 covers 89–113; Season 6 covers 114–138; Season 7 covers 139–159; Final Season covers 160–170.
 - Legacy archive pages overlap some season-specific ranges; overlaps are retained as audit observations rather than counted as extra episodes.
 - The official site separately lists `No.170+1 More` and the short `I am a hero too`. They are not folded into the 170-numbered episode sequence.
-- Twenty regular detail pages are represented as individual records: No.1–15, No.96, No.112, No.113, No.121, and No.138. The separately classified No.170+1 More special is the twenty-first record. Their Japanese titles and Japanese broadcast dates are source-backed. English title translations have not been asserted.
+- Twenty-two regular detail pages are represented as individual records: No.1–17, No.96, No.112, No.113, No.121, and No.138. The separately classified No.170+1 More special is the twenty-third record. Their Japanese titles and Japanese broadcast dates are source-backed. English title translations have not been asserted.
 - Synopsis summaries for No.2–15 and No.96, No.112, No.113, No.121, and No.138 are concise project translations/paraphrases of the official Japanese synopses, explicitly marked as such in the records.
 - Episode detail coverage remains sparse: 23 episode records do not mean 170 episode pages have been researched.
 
