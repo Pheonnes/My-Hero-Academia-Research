@@ -267,3 +267,19 @@ This log records scoped research batches after integration and audit. It supplem
 - **Limitations:** no arc boundaries, character appearance junctions, or Quirk event records inferred from synopsis alone.
 - **Audit:** run duplicate-ID, CSV-width, and claim foreign-key validation after integration; update totals below.
 - **Next:** regular numbered episode No.66 onward (Season 4 episode 3).
+
+## MHA-EP-020 — Season 4 episode detail pages No.66–71
+
+- **Date:** 2026-12-03
+- **Objective:** EP-001 — official numbered episode metadata, Season 4 continuation.
+- **Status:** COMPLETED (batch scope only; parent EP-001 remains IN PROGRESS).
+- **Scope:** official detail pages No.66–71 (Season 4 episodes 3–8).
+- **Existing foundation checked:** episode, source and claim tables; No.60–65 were the latest integrated records. Allocated the next unique episode, source and claim IDs.
+- **Sources:** SRC-0111–SRC-0116; six official anime episode detail pages.
+- **Integrated records:** EP-S04-003–EP-S04-008; 6 episode rows, 6 source rows and 18 atomic claims (CLAIM-0249–CLAIM-0266).
+- **Evidence:** source-native Japanese titles and Japan broadcast dates transcribed from official pages; all synopsis summaries translated/paraphrased into English.
+- **English policy:** project English translations are documented in episode notes; Japanese titles remain in original_title. No project translation is represented as a licensed official localization.
+- **Verification:** official detail-page locators are recorded in sources.csv; title/date/synopsis claims are linked to their corresponding official pages.
+- **Limitations:** no arc boundaries, character appearance junctions, or Quirk event records inferred beyond the synopsis evidence.
+- **Audit:** after commit, verify CSV widths, duplicate IDs, claim-to-source links and claim-to-episode links; update the queue with actual counts.
+- **Next:** regular numbered episode No.72 onward (Season 4 episode 9).
