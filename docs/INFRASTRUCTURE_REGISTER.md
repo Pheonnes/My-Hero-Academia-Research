@@ -35,10 +35,10 @@ A complete recursive listing of this project root returned exactly one item: the
 | Concurrency protection | Group mha-research-source-watch; cancel-in-progress false; workflow checks out latest main with full history before monitoring | Configured; latest-main checkout committed after stale-event-SHA rebase conflicts in runs #5 and #7 |
 | Baselines | Official anime website, CBR, and Screen Rant present in current state |
 | Latest inspected successful run | [Run #6](https://github.com/Pheonnes/My-Hero-Academia-Research/actions/runs/47256376366), push-triggered, success; log reports 2/2 checks succeeded and 1 content change detected |
-| Other successful runs | Runs #2, #3, and #4 were push-triggered successes; #4 reported 1 content change |
-| Failed runs | #1 initial non-fast-forward failure; #5 and #7 rebase conflicts while applying monitor-state commits created from stale event snapshots. The workflow now checks out latest main before running. |
+| Other successful runs | Runs #2, #3, #4, #6, #8, #12, #13, and #14 were push-triggered successes; #4, #6, #12, #13, and #14 reported content changes |
+| Failed runs | #1 initial non-fast-forward failure; #5 and #7 rebase conflicts while applying monitor-state commits created from stale event snapshots. The workflow now checks out latest main before running. Runs #9 and #11 failed at the source-check step because a rotation-slot variable was undefined; the script was corrected to use a 30-minute slot variable, and runs #12–#14 succeeded. |
 | Access restriction | A configured Fandom episode-index source returned HTTP 403 and was excluded from rotation; no access restriction was bypassed |
-| Latest run after latest-main checkout change | [Run #8](https://github.com/Pheonnes/My-Hero-Academia-Research/actions/runs/47256468550), queued at last inspection |
+| Latest run after latest-main checkout change | [Run #8](https://github.com/Pheonnes/My-Hero-Academia-Research/actions/runs/47256468550), success; latest-main checkout passed |
 | Scheduled-run verification | Not yet observed in available run history; all inspected runs were push-triggered |
 | Semantic review | Manual research step; monitor events remain UNREVIEWED and are never canonical facts |
 
@@ -69,3 +69,11 @@ The monitor uses no paid API. The workflow has repository contents write permiss
 - Workflow update 74c31493 added checkout of the latest main branch (ref: main, fetch-depth: 0) before running the monitor. Run #8 was queued after that change and remains pending verification at this checkpoint.
 - The append-only change log now contains two UNREVIEWED events: official anime website (acdef41415764e409c70) and CBR (7d8a8d508704c44d65ee). The official-site excerpt contains new franchise news headlines; the CBR homepage change is generic site content. Neither has been promoted into canon data.
 - Scheduled-triggered execution remains unverified.
+
+## Monitor run verification update (2026-12-03)
+
+- Runs #8, #12, #13, and #14 completed successfully after latest-main checkout and 30-minute rotation-slot fixes. Run #14 is the latest inspected success; its job completed all steps and reports 2/2 source checks with one content change.
+- Runs #9 and #11 failed at the source-check step because half_hour_slot was undefined while the code declared quarter_hour_slot. The script now declares half_hour_slot from 30-minute epoch slots; successful runs #12–#14 verify the correction.
+- Run #10 was cancelled while overlapping push events were queued under the concurrency group. Runs #5 and #7 were earlier rebase conflicts; latest-main checkout is now in place.
+- Six append-only UNREVIEWED change events are present: official anime site acdef41415764e409c70; CBR 7d8a8d508704c44d65ee and c49a0964ae1f94443178; Screen Rant e725df3cbda961af43e2 and 3cf776893bd6fa313f12; CBR a3abde82cc156b7ef074. The CBR/Screen Rant events are generic homepage changes; the official event contains MHA franchise news headlines. None has been promoted to canon.
+- No scheduled-triggered run has yet been observed.
