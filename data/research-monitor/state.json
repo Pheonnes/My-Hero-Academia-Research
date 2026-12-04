@@ -1,6 +1,13 @@
 {
   "schema_version": 1,
   "sources": {
+    "cbr": {
+      "etag": null,
+      "fingerprint": "615212151a6b1b7828c0116009bed55a3e573893c435c729cd8488752afdfa1a",
+      "last_content_change_or_baseline_at": "2026-12-04T02:44:11+00:00",
+      "last_modified": null,
+      "title": "CBR - The World's Top Destination For Comic, Movie & TV news"
+    },
     "official_anime_site": {
       "etag": null,
       "fingerprint": "aa9ede19a8ed3303962caa6aa36e9895fe19fbdb9719d309edd54899f79db005",
