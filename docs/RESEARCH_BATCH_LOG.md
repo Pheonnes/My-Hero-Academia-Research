@@ -108,3 +108,17 @@ This log records scoped research batches after integration and audit. It supplem
 - **Limitations:** no arc boundaries, Quirk awakening events, or character appearance links inferred from synopses.
 - **Audit:** all 14 structured CSV datasets validated after integration; zero malformed rows, duplicate IDs, or broken foreign-key references.
 - **Next:** regular episode No.28 onward.
+
+## MHA-EP-009 — Season 2 episode detail pages No.28–29
+
+- **Date:** 2026-12-03
+- **Objective:** EP-001 — regular episode detail metadata, Season 2 continuation.
+- **Status:** COMPLETED (batch scope only; parent EP-001 remains IN PROGRESS).
+- **Scope:** official detail pages for TV episodes No.28–29.
+- **Sources:** SRC-0073–SRC-0074; official page URLs and exact locators are recorded in data/sources.csv.
+- **Integrated records:** EP-S02-015–EP-S02-016; 2 episode rows, 2 source rows, and 6 atomic claims (CLAIM-0135–CLAIM-0140).
+- **Evidence:** Japanese source-native titles, Japan broadcast dates, and official Japanese synopses summarized in project English.
+- **Verification:** title/date claims VERIFIED with HIGH confidence; synopsis summaries are explicitly project translations/paraphrases, not official English copy.
+- **Limitations:** no English localized titles, arc boundaries, or character appearance links inferred.
+- **Audit:** all 14 structured CSV datasets validated after integration. Zero malformed rows, duplicate IDs, or broken foreign-key references.
+- **Next:** regular episode No.30 onward.
