@@ -1,4 +1,5 @@
 name: My Hero Academia source watch
+# Serialized monitor checks use the latest main branch to avoid stale-state commits.
 
 on:
   schedule:
