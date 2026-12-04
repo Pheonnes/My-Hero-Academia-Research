@@ -46,7 +46,7 @@ This is the active work queue. Check the cited files and existing claims before 
 | ID | Objective | Status | Acceptance criteria / next action |
 |---|---|---|---|
 | QA-001 | Reconcile source register against structured source rows | QUEUED | Ensure every source has URL, publisher, type, language, retrieval date, reliability notes and supported claims |
-| QA-002 | Validate all structured CSV foreign keys and duplicate IDs | IN PROGRESS | No duplicate source, episode, or claim IDs remain; claim/source and episode/source references were checked. Continue foreign-key audits across all relationship tables and remaining datasets |
+| QA-002 | Validate all structured CSV foreign keys and duplicate IDs | COMPLETED | All 13 structured CSV tables checked: zero malformed rows, zero duplicate IDs, and zero broken foreign-key references across entity, relationship, source, episode, and claim tables (2026-12-03) |
 | QA-003 | Review claim classifications and confidence | QUEUED | Verify every claim against the source locator; preserve disputed/unknown states and avoid unsupported certainty |
 | QA-004 | Audit English localization and name variants | QUEUED | Keep Japanese source names primary until licensed official English form is confirmed |
 
