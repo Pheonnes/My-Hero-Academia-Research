@@ -18,10 +18,10 @@
 
 | File | Records | Current state |
 |---|---:|---|
-| `data/sources.csv` | 84 | Official anime-site and independent metadata sources registered |
+| `data/sources.csv` | 86 | Official anime-site and independent metadata sources registered |
 | `data/episode_archive_audit.csv` | 13 | Official archive coverage observations |
-| `data/episodes.csv` | 45 | Episodes 1–39, 96, 112, 113, 121, 138, and post-finale special |
-| `data/claims.csv` | 170 | Claim-level evidence rows |
+| `data/episodes.csv` | 47 | Episodes 1–41, 96, 112, 113, 121, 138, and post-finale special |
+| `data/claims.csv` | 176 | Claim-level evidence rows |
 | `data/characters.csv` | 21 | 20 Class 1-A students plus All Might; partially verified |
 | `data/quirks.csv` | 19 | One For All plus 18 named Quirk records |
 | `data/organizations.csv` | 1 | U.A. High School foundation record |
@@ -38,7 +38,7 @@
 - Official season archives now establish continuous numbered TV episode coverage from No.1 through No.170: Season 1–4/legacy archive listings cover 1–88; Season 5 covers 89–113; Season 6 covers 114–138; Season 7 covers 139–159; Final Season covers 160–170.
 - Legacy archive pages overlap some season-specific ranges; overlaps are retained as audit observations rather than counted as extra episodes.
 - The official site separately lists `No.170+1 More` and the short `I am a hero too`. They are not folded into the 170-numbered episode sequence.
-- Forty-four regular detail pages are represented as individual records: No.1–39, No.96, No.112, No.113, No.121, and No.138. The separately classified No.170+1 More special is the forty-fifth record. Their Japanese titles and Japanese broadcast dates are source-backed. English title translations have not been asserted.
+- Forty-six regular detail pages are represented as individual records: No.1–41, No.96, No.112, No.113, No.121, and No.138. The separately classified No.170+1 More special is the forty-seventh record. Their Japanese titles and Japanese broadcast dates are source-backed. English title translations have not been asserted.
 - Synopsis summaries for No.2–25 and No.96, No.112, No.113, No.121, and No.138 are concise project translations/paraphrases of the official Japanese synopses, explicitly marked as such in the records.
 - Episode detail coverage remains sparse: 25 episode records do not mean 170 episode pages have been researched.
 
@@ -305,3 +305,15 @@ The archive audit is a page-level coverage register. Each individual episode row
 - **Continuity:** No.38 is Season 2 episode 25; No.39 is Season 3 episode 1. This preserves the season boundary rather than treating overall episode numbers as season numbers.
 - **Audit:** all 14 structured CSV tables parsed; zero malformed rows, zero duplicate IDs, and zero broken foreign keys after integration.
 - **Next:** regular episode No.40 onward.
+
+
+## Research batch MHA-EP-015 (2026-12-03)
+
+- **Scope:** official Season 3 detail pages for regular episodes No.40–41.
+- **Existing records checked:** next IDs confirmed as EP-S03-002–003, SRC-0085–0086, and CLAIM-0171–0176.
+- **Findings integrated:** two episode rows, two official source rows, and six atomic claims (native Japanese title, Japan broadcast date, and project-translated synopsis summary per episode).
+- **Source locators:** official pages https://heroaca.com/episodes/3rd/ep40/ and https://heroaca.com/episodes/3rd/ep41/; title/date and synopsis locators recorded in source register.
+- **Verification:** Japanese titles and dates verified against official pages; summaries are project translations/paraphrases, not official English copy.
+- **Continuity:** both are regular ANIME-TV episodes, Season 3 episodes 2–3. Season-specific numbering is preserved.
+- **Audit:** all 14 structured CSV tables parsed; zero malformed rows, zero duplicate IDs, and zero broken foreign keys after integration.
+- **Next:** regular episode No.42 onward.
