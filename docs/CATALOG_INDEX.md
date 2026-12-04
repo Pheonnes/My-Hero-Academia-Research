@@ -12,7 +12,7 @@
 | Outstanding research queue | docs/RESEARCH_QUEUE.md | Active prioritized queue |
 | Research status | docs/RESEARCH_STATUS.md | Active project log |
 | Change history | docs/CHANGE_HISTORY.md | Duplicate-ID reconciliation and revision notes |
-| Source monitor | data/research-monitor/ | 30-minute workflow configured; concurrency guard and latest-main checkout added; four successful push-triggered runs verified, two rebase failures under investigation; scheduled run pending |
+| Source monitor | data/research-monitor/ | 30-minute workflow configured; concurrency guard and latest-main checkout added; eight successful push-triggered runs verified; rebase and rotation-slot failures documented and corrected; scheduled run pending |
 
 ## Catalogue modules
 
