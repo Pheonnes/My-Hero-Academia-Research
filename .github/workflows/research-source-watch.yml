@@ -2,7 +2,7 @@ name: My Hero Academia source watch
 
 on:
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "17,47 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
