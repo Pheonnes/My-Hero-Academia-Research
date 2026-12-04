@@ -8,3 +8,8 @@ CLAIM-0006,CHAR-0004,quirk_name,Zero Gravity,ANIME-TV,SRC-0004,Character profile
 CLAIM-0007,CHAR-0005,quirk_name,Half-Cold Half-Hot,ANIME-TV,SRC-0006,Character profile field 個性 and biography,VERIFIED,HIGH,,
 CLAIM-0008,CHAR-0006,quirk_name,Engine,ANIME-TV,SRC-0005,Character profile field 個性 and biography,VERIFIED,HIGH,,
 CLAIM-0009,QUIRK-0001,origin_summary,"Fusion of a stockpiling Quirk and a transfer Quirk",ANIME-TV,SRC-0008,Terminology page entry ワン・フォー・オール,VERIFIED,HIGH,,"The official page describes the two component functions; do not conflate this origin with later inherited Quirks"
+CLAIM-0010,EP-S01-001,official_episode_title,緑谷出久：オリジン,ANIME-TV,SRC-0009,Episode heading 第1話 緑谷出久：オリジン,VERIFIED,HIGH,,
+CLAIM-0011,EP-S01-001,japan_broadcast_date,2016-04-03,ANIME-TV,SRC-0009,Episode page broadcast date,VERIFIED,HIGH,,
+CLAIM-0012,EP-SPECIAL-001,official_special_label,No.170+1 More,ANIME-TV,SRC-0010,Episode heading,VERIFIED,HIGH,,Do not renumber as a regular episode
+CLAIM-0013,EP-SPECIAL-001,japan_broadcast_date,2026-05-02,ANIME-TV,SRC-0010,Episode page broadcast date,VERIFIED,HIGH,,
+CLAIM-0014,EP-SPECIAL-001,chronology_context,Eight years after U.A. graduation,ANIME-TV,SRC-0010,Official synopsis opening,VERIFIED,HIGH,,Relative chronology only; no absolute in-universe calendar year assigned
