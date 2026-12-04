@@ -329,5 +329,5 @@ This log records scoped research batches after integration and audit. It supplem
 - **English policy:** project English title translations are documented in episode notes; Japanese titles remain in original_title. No project translation is represented as a licensed official localization.
 - **Season transition:** No.88 is Season 4 episode 25; the next numbered episode, No.89, begins Season 5.
 - **Special handling:** No.88’s official synopsis is brief; the English summary is intentionally limited to what the official source states.
-- **Audit:** pending post-commit validation of core CSV widths, unique IDs and claim foreign keys; full 14-table validation remains pending.
+- **Audit:** post-commit core-table validation passed: episodes.csv (94 records), sources.csv (133 records), claims.csv (317 records). All CSV row widths match their schemas; no duplicate IDs; all claim-to-source and claim-to-episode references resolve. Full 14-table validation remains pending.
 - **Next:** regular numbered episode No.89 onward (Season 5 episode 1).
