@@ -28,14 +28,14 @@
 | Relationship model | docs/RELATIONSHIP_MODEL.md | Foundation created |
 | Characters | data/characters.csv | 21 records; partially verified |
 | Quirks | data/quirks.csv | 19 records; partially verified |
-| Episodes | data/episodes.csv | 7 records; incomplete |
+| Episodes | data/episodes.csv | 11 records; incomplete |
 | Episode archive audit | data/episode_archive_audit.csv | 13 archive coverage observations |
 | Arcs | data/arcs.csv | Header/schema only |
 | Locations | data/locations.csv | Header/schema only |
 | Organizations | data/organizations.csv | 1 U.A. High School record |
 | Events/timeline | data/events.csv | Header/schema only |
 | Sources | data/sources.csv | 44 source records |
-| Claims | data/claims.csv | 54 claim-level evidence rows |
+| Claims | data/claims.csv | 66 claim-level evidence rows |
 | Character–Quirk links | data/character_quirk_links.csv | 20 links |
 | Character–organization links | data/character_organization_links.csv | 20 Class 1-A to U.A. links |
 | Episode–arc links | data/episode_arc_links.csv | Header/schema only |
@@ -43,7 +43,7 @@
 
 ## Episode coverage
 
-The official numbered TV episode archive is reconciled from No.1 through No.170 across the season and legacy archives. This is archive-listing coverage, not a claim that every episode detail page has been ingested. Individual detail records currently include No.1, No.96, No.112, No.113, No.121, No.138, and the separately listed post-finale No.170+1 More special.
+The official numbered TV episode archive is reconciled from No.1 through No.170 across the season and legacy archives. This is archive-listing coverage, not a claim that every episode detail page has been ingested. Individual detail records currently include No.1–5, No.96, No.112, No.113, No.121, No.138, and the separately listed post-finale No.170+1 More special. Batch MHA-EP-001 added No.2–5.
 
 The official site also lists the short `I am a hero too` separately. Specials and short-form works remain outside the numbered TV sequence unless the official source explicitly classifies them otherwise.
 
