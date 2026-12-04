@@ -13,3 +13,32 @@ CLAIM-0011,EP-S01-001,japan_broadcast_date,2016-04-03,ANIME-TV,SRC-0009,Episode 
 CLAIM-0012,EP-SPECIAL-001,official_special_label,No.170+1 More,ANIME-TV,SRC-0010,Episode heading,VERIFIED,HIGH,,Do not renumber as a regular episode
 CLAIM-0013,EP-SPECIAL-001,japan_broadcast_date,2026-05-02,ANIME-TV,SRC-0010,Episode page broadcast date,VERIFIED,HIGH,,
 CLAIM-0014,EP-SPECIAL-001,chronology_context,Eight years after U.A. graduation,ANIME-TV,SRC-0010,Official synopsis opening,VERIFIED,HIGH,,Relative chronology only; no absolute in-universe calendar year assigned
+CLAIM-0015,CHAR-0007,official_character_name_native,蛙吹梅雨,ANIME-TV,SRC-0012,Official character profile heading / roster entry,VERIFIED,HIGH,,
+CLAIM-0016,CHAR-0008,official_character_name_native,峰田実,ANIME-TV,SRC-0013,Official character profile heading / roster entry,VERIFIED,HIGH,,
+CLAIM-0017,CHAR-0009,official_character_name_native,切島鋭児郎,ANIME-TV,SRC-0014,Official character profile heading / roster entry,VERIFIED,HIGH,,
+CLAIM-0018,CHAR-0010,official_character_name_native,八百万百,ANIME-TV,SRC-0015,Official character profile heading / roster entry,VERIFIED,HIGH,,
+CLAIM-0019,CHAR-0011,official_character_name_native,常闇踏陰,ANIME-TV,SRC-0016,Official character profile heading / roster entry,VERIFIED,HIGH,,
+CLAIM-0020,CHAR-0012,official_character_name_native,上鳴電気,ANIME-TV,SRC-0017,Official character profile heading / roster entry,VERIFIED,HIGH,,
+CLAIM-0021,CHAR-0013,official_character_name_native,青山優雅,ANIME-TV,SRC-0018,Official character profile heading / roster entry,VERIFIED,HIGH,,
+CLAIM-0022,CHAR-0014,official_character_name_native,耳郎響香,ANIME-TV,SRC-0019,Official character profile heading / roster entry,VERIFIED,HIGH,,
+CLAIM-0023,CHAR-0015,official_character_name_native,芦戸三奈,ANIME-TV,SRC-0020,Official character profile heading / roster entry,VERIFIED,HIGH,,
+CLAIM-0024,CHAR-0016,official_character_name_native,障子目蔵,ANIME-TV,SRC-0021,Official character profile heading / roster entry,VERIFIED,HIGH,,
+CLAIM-0025,CHAR-0017,official_character_name_native,尾白猿夫,ANIME-TV,SRC-0022,Official character profile heading / roster entry,VERIFIED,HIGH,,
+CLAIM-0026,CHAR-0018,official_character_name_native,瀬呂範太,ANIME-TV,SRC-0023,Official character profile heading / roster entry,VERIFIED,HIGH,,
+CLAIM-0027,CHAR-0019,official_character_name_native,葉隠透,ANIME-TV,SRC-0011,Official character profile heading / roster entry,VERIFIED,HIGH,,
+CLAIM-0028,CHAR-0020,official_character_name_native,砂藤力道,ANIME-TV,SRC-0024,Official character profile heading / roster entry,VERIFIED,HIGH,,
+CLAIM-0029,CHAR-0021,official_character_name_native,口田甲司,ANIME-TV,SRC-0025,Official character profile heading / roster entry,VERIFIED,HIGH,,
+CLAIM-0030,QUIRK-0006,official_quirk_name_native,蛙,ANIME-TV,SRC-0012,Character profile field 個性,VERIFIED,HIGH,,English localization not asserted
+CLAIM-0031,QUIRK-0007,official_quirk_name_native,もぎもぎ,ANIME-TV,SRC-0013,Character profile field 個性,VERIFIED,HIGH,,English localization not asserted
+CLAIM-0032,QUIRK-0008,official_quirk_name_native,硬化,ANIME-TV,SRC-0014,Character profile field 個性,VERIFIED,HIGH,,English localization not asserted
+CLAIM-0033,QUIRK-0009,official_quirk_name_native,創造,ANIME-TV,SRC-0015,Character profile field 個性,VERIFIED,HIGH,,English localization not asserted
+CLAIM-0034,QUIRK-0010,official_quirk_name_native,黒影,ANIME-TV,SRC-0016,Character profile field 個性,VERIFIED,HIGH,,English localization not asserted
+CLAIM-0035,QUIRK-0011,official_quirk_name_native,帯電,ANIME-TV,SRC-0017,Character profile field 個性,VERIFIED,HIGH,,English localization not asserted
+CLAIM-0036,QUIRK-0012,official_quirk_name_native,ネビルレーザー,ANIME-TV,SRC-0018,Character profile field 個性,VERIFIED,HIGH,,English localization not asserted
+CLAIM-0037,QUIRK-0013,official_quirk_name_native,イヤホンジャック,ANIME-TV,SRC-0019,Character profile field 個性,VERIFIED,HIGH,,English localization not asserted
+CLAIM-0038,QUIRK-0014,official_quirk_name_native,酸,ANIME-TV,SRC-0020,Character profile field 個性,VERIFIED,HIGH,,English localization not asserted
+CLAIM-0039,QUIRK-0015,official_quirk_name_native,複製腕,ANIME-TV,SRC-0021,Character profile field 個性,VERIFIED,HIGH,,English localization not asserted
+CLAIM-0040,QUIRK-0016,official_quirk_name_native,尻尾,ANIME-TV,SRC-0022,Character profile field 個性,VERIFIED,HIGH,,English localization not asserted
+CLAIM-0041,QUIRK-0017,official_quirk_name_native,テープ,ANIME-TV,SRC-0023,Character profile field 個性,VERIFIED,HIGH,,English localization not asserted
+CLAIM-0042,QUIRK-0018,official_quirk_name_native,シュガ―ドープ,ANIME-TV,SRC-0024,Character profile field 個性,VERIFIED,HIGH,,English localization not asserted
+CLAIM-0043,QUIRK-0019,official_quirk_name_native,生き物ボイス,ANIME-TV,SRC-0025,Character profile field 個性,VERIFIED,HIGH,,English localization not asserted
