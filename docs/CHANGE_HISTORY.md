@@ -181,3 +181,15 @@ The two source rows had malformed quoting around the locator field, causing the 
 - Empty arc, location, event, episode–arc, and appearance tables remain schema-only.
 
 **Disposition:** QA-002 remains COMPLETED for this baseline. Re-run after the next ingestion batch.
+
+## 2026-12-03 — Post-MHA-EP-013 full data integrity audit
+
+**Audit ID:** QA-CSV-2026-12-03-10  
+**Scope:** all 14 structured CSV datasets after the Season 2 No.36–37 ingestion.
+
+- Verified 43 episode records, 82 sources, 164 claims, and 13 episode archive audit observations.
+- Zero malformed CSV rows, duplicate stable IDs, or broken foreign-key references.
+- Claim subjects, claim sources, episode sources, relationship endpoints, and archive-audit source references all resolve.
+- Empty arc, location, event, episode–arc, and appearance tables remain schema-only.
+
+**Disposition:** QA-002 remains COMPLETED for this baseline. Re-run after the next ingestion batch.
