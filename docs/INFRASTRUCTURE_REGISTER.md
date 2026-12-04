@@ -1,6 +1,6 @@
 # Project Infrastructure Register
 
-**Last verified:** 2026-12-03 (local project date)  
+**Last verified:** 2026-12-03 (local project date; recursive Dropbox inventory completed)
 **Status:** CONFIGURED; monitoring baseline established; full evidence archive reconciliation pending.
 
 ## Canonical platforms
@@ -8,7 +8,7 @@
 | Platform | Identifier / location | Purpose | Verification |
 |---|---|---|---|
 | GitHub | [Pheonnes/My-Hero-Academia-Research](https://github.com/Pheonnes/My-Hero-Academia-Research), default branch `main` | Sole canonical home for finalized documentation, structured data, research queue, source register and revision history | Repository and files inspected on 2026-12-03 |
-| Dropbox | Folder `/My Hero Academia Research` | Original files and supporting evidence archive | Folder metadata and immediate children inspected on 2026-12-03 |
+| Dropbox | Folder `/My Hero Academia Research` | Original files and supporting evidence archive | Folder metadata and full recursive inventory inspected on 2026-12-03 |
 | ChatGPT | Current project workspace with connected GitHub and Dropbox integrations | Research, source evaluation, evidence extraction, documentation and authorized repository operations | Available in this session; not a background synchronization service |
 
 ## Dropbox root inventory
@@ -17,7 +17,7 @@ The verified Dropbox root currently contains one item:
 
 - `My Hero Academia Research — Project Foundation & Research Architecture.paper` (existing supporting Paper document; revision 4 read successfully).
 
-No separate evidence exports, screenshots or source snapshots were present in the immediate root listing. This does not prove that no nested evidence exists elsewhere; the root's immediate children were listed and pagination was complete. No Dropbox changes were made during this audit.
+A complete recursive listing of this project root returned exactly one item: the foundation Paper document. No separate evidence exports, screenshots, source snapshots, or nested folders were present under this root at the time of inspection. The listing completed with no further pages. The Paper document was read successfully at revision 4. No Dropbox changes were made during this audit.
 
 ## Source-monitor deployment
 
@@ -46,7 +46,7 @@ The monitor uses no paid API. The workflow has repository contents write permiss
 
 - GitHub canonical foundation: VERIFIED.
 - Dropbox project root identity: VERIFIED.
-- Dropbox root immediate inventory: VERIFIED; contains the foundation Paper document.
+- Dropbox root recursive inventory: VERIFIED; contains only the foundation Paper document (revision 4).
 - GitHub-to-Dropbox evidence-file cross-references: NOT YET ESTABLISHED for individual claim evidence.
 - 30-minute schedule configuration: VERIFIED in workflow YAML.
 - Successful workflow execution: VERIFIED for two push-triggered runs.
@@ -58,4 +58,4 @@ The monitor uses no paid API. The workflow has repository contents write permiss
 
 | Date | Change / observation |
 |---|---|
-| 2026-12-03 | Inspected GitHub root, documentation, structured data, workflow, monitor script, source configuration and state; inspected Dropbox root metadata and immediate children; inspected workflow runs #1–#3 and run #3 logs. |
+| 2026-12-03 | Inspected GitHub root, documentation, structured data, workflow, monitor script, source configuration and state; inspected Dropbox root metadata and recursively listed all descendants (one Paper document, revision 4); inspected workflow runs #1–#3 and run #3 logs. |
