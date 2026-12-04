@@ -10,3 +10,5 @@ AUD-0008,SRC-0034,https://heroaca.com/episodes/7th/,Season 7 archive,139-159,21,
 AUD-0009,SRC-0035,https://heroaca.com/episodes/final/,Final season archive,160-170,11,REGULAR_TV,LISTED,"Archive page lists episodes 160 through 170"
 AUD-0010,SRC-0036,https://heroaca.com/episodes/more/,Post-finale archive,170+1,1,POST_FINALE_SPECIAL,SEPARATE,"No.170+1 More is listed separately from numbered episodes"
 AUD-0011,SRC-0037,https://heroaca.com/episodes/index.html,I am a hero too archive listing,,1,SHORT_SPECIAL,SEPARATE,"Official archive index separately labels 特別短編 I am a hero too; episode-specific page and release metadata not yet audited"
+AUD-0012,SRC-0043,https://heroaca.com/episodes/5th/,Season 5 archive,89-113,25,REGULAR_TV,LISTED,"Official season archive lists episodes 89 through 113; overlaps legacy page 2 at 89-95"
+AUD-0013,SRC-0044,https://heroaca.com/episodes/6th/,Season 6 archive,114-138,25,REGULAR_TV,LISTED,"Official season archive lists episodes 114 through 138"
