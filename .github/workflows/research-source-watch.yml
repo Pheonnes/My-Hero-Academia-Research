@@ -10,6 +10,7 @@ on:
       - ".github/workflows/research-source-watch.yml"
       - "scripts/research_monitor.py"
       - "data/research-monitor/sources.json"
+      - ".gitattributes"
 
 permissions:
   contents: write
