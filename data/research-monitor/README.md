@@ -1,11 +1,11 @@
 # My Hero Academia source monitor
 
-This project checks its configured research sources every 30 minutes through GitHub Actions.
+This project checks its configured research sources every 15 minutes through GitHub Actions.
 
 ## Schedule
-- Runs at :17 and :47 UTC every hour.
+- Runs at :00, :15, :30 and :45 UTC every hour.
 - Each run checks the official anime website plus one rotating secondary source.
-- Secondary sources rotate by 30-minute time slot.
+- Secondary sources rotate by 15-minute time slot.
 - A manual run is available through the Actions tab.
 
 ## Evidence handling
