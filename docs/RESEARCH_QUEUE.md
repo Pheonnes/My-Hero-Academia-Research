@@ -1,0 +1,67 @@
+# Outstanding Research Queue
+
+**Last updated:** 2026-12-03  
+**Overall project status:** INCOMPLETE
+
+This is the active work queue. Check the cited files and existing claims before starting any item. Completed records are not to be re-investigated unless a new contradiction, source revision or explicit coverage gap justifies supplementary research.
+
+## Priority 0 — Governance and evidence controls
+
+| ID | Objective | Status | Acceptance criteria / next action |
+|---|---|---|---|
+| GOV-001 | Adopt universal governance and document project infrastructure | COMPLETED | Protocol and bootstrap inspected; project governance, infrastructure register and queue integrated; universal register update pending verification |
+| GOV-002 | Verify scheduled monitor execution | QUEUED | Inspect a run whose event is `schedule`; current successful runs #2/#3 are push-triggered only |
+| GOV-003 | Establish evidence archive linkage | IN PROGRESS | Inventory Dropbox root and evidence substructure; preserve originals; add exact archive references for evidence actually stored; do not assume the Paper document is a complete evidence archive |
+| GOV-004 | Audit monitor source coverage and failures | IN PROGRESS | Review rotating source configuration and source failures over time; maintain primary/secondary relevance and avoid blocked sources |
+
+## Priority 1 — Complete the episode foundation
+
+| ID | Objective | Status | Acceptance criteria / next action |
+|---|---|---|---|
+| EP-001 | Ingest official individual episode metadata for regular episodes 1–170 | IN PROGRESS | Existing individual records: 1, 96, 112, 113, 121, 138. Continue by season in numeric order, checking existing source and claim IDs first |
+| EP-002 | Catalogue non-numbered anime works | QUEUED | Separate specials, short works, OVAs, recaps and promotional animations; use official release pages and preserve release-type distinctions |
+| EP-003 | Establish arc catalogue and episode mappings | QUEUED | Define each arc as source-attributed editorial or official label; record boundaries only with explicit evidence and keep disagreements visible |
+
+## Priority 2 — Character and Quirk coverage
+
+| ID | Objective | Status | Acceptance criteria / next action |
+|---|---|---|---|
+| CH-001 | Complete existing Class 1-A profile verification | IN PROGRESS | Review individual official profiles; specifically resolve Toru Hagakure's missing Quirk link from a verified profile; do not duplicate established student records |
+| CH-002 | Add U.A. faculty and staff | QUEUED | Create profiles and organization links only from official character pages or locatable episode evidence |
+| CH-003 | Add professional heroes | QUEUED | Expand in priority order from official profiles; record agency and affiliation relationships separately |
+| CH-004 | Add antagonist and villain organization members | QUEUED | Distinguish aliases, identities, organizations and adaptation timing; preserve manga-only facts as separate continuity |
+| CH-005 | Build complete One For All holder and Quirk-event chronology | QUEUED | Use exact primary source locators; distinguish holder, transfer, manifestation, awakening, training and technique development |
+
+## Priority 3 — World structure and timeline
+
+| ID | Objective | Status | Acceptance criteria / next action |
+|---|---|---|---|
+| WORLD-001 | Populate location catalogue | QUEUED | Source each named location from official episode pages or directly reviewed episode evidence; record Japanese names and disambiguation |
+| WORLD-002 | Expand organizations and institutions | QUEUED | Add schools, agencies, government bodies, police, villain groups and prisons with source-backed relationship records |
+| WORLD-003 | Populate event and timeline records | QUEUED | Atomic events with chronology, involved entities, episode locator, continuity and evidence |
+| WORLD-004 | Build character appearance junctions | QUEUED | Add only after episode-level appearance review; do not infer appearances from broad arc presence |
+
+## Priority 4 — Verification and quality
+
+| ID | Objective | Status | Acceptance criteria / next action |
+|---|---|---|---|
+| QA-001 | Reconcile source register against structured source rows | QUEUED | Ensure every source has URL, publisher, type, language, retrieval date, reliability notes and supported claims |
+| QA-002 | Validate all structured CSV foreign keys and duplicate IDs | QUEUED | Run integrity checks after each batch; retain audit results |
+| QA-003 | Review claim classifications and confidence | QUEUED | Verify every claim against the source locator; preserve disputed/unknown states and avoid unsupported certainty |
+| QA-004 | Audit English localization and name variants | QUEUED | Keep Japanese source names primary until licensed official English form is confirmed |
+
+## Research batch protocol
+
+Every new batch records:
+- Unique batch ID and date.
+- Objective IDs from this queue.
+- Scope, exclusions and completion criteria.
+- Existing records inspected before research.
+- Sources and locators investigated.
+- Atomic claims added or updated.
+- Verification classification and confidence.
+- Contradictions, unknowns and blocked sources.
+- Files integrated and integrity audit result.
+- Remaining work and next queue IDs.
+
+A batch is COMPLETED only after integration and audit. New findings about a completed subject are supplementary updates, not a reason to repeat the original investigation.
