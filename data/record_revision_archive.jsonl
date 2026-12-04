@@ -1,1 +1,1 @@
-
+{"audit_id":"QA-DUP-2026-12-03-01","record_type":"reconciliation_reference","recorded_at":"2026-12-03","details":"Superseded No.6/No.7 synopsis paraphrases are preserved in docs/CHANGE_HISTORY.md; exact duplicate source, episode, and claim row revisions remain recoverable from Git history. Canonical CSV tables have unique stable IDs."}
