@@ -29,14 +29,14 @@
 | Relationship model | docs/RELATIONSHIP_MODEL.md | Foundation created |
 | Characters | data/characters.csv | 21 records; partially verified |
 | Quirks | data/quirks.csv | 19 records; partially verified |
-| Episodes | data/episodes.csv | 23 records; incomplete |
+| Episodes | data/episodes.csv | 25 records; incomplete |
 | Episode archive audit | data/episode_archive_audit.csv | 13 archive coverage observations |
 | Arcs | data/arcs.csv | Header/schema only |
 | Locations | data/locations.csv | Header/schema only |
 | Organizations | data/organizations.csv | 1 U.A. High School record |
 | Events/timeline | data/events.csv | Header/schema only |
-| Sources | data/sources.csv | 62 source records |
-| Claims | data/claims.csv | 104 claim-level evidence rows |
+| Sources | data/sources.csv | 64 source records |
+| Claims | data/claims.csv | 110 claim-level evidence rows |
 | Revision archive | data/record_revision_archive.jsonl | Reconciliation audit pointer; see docs/CHANGE_HISTORY.md |
 | Character–Quirk links | data/character_quirk_links.csv | 20 links |
 | Character–organization links | data/character_organization_links.csv | 20 Class 1-A to U.A. links |
@@ -45,7 +45,7 @@
 
 ## Episode coverage
 
-The official numbered TV episode archive is reconciled from No.1 through No.170 across the season and legacy archives. This is archive-listing coverage, not a claim that every episode detail page has been ingested. Individual detail records currently include No.1–17, No.96, No.112, No.113, No.121, No.138, and the separately listed post-finale No.170+1 More special. MHA-EP-001 through MHA-EP-004 covered Season 1 No.2–13; MHA-EP-005 covered Season 2 No.14–17. Episode No.10 has a documented official-page date anomaly; see CHANGE_HISTORY.md.
+The official numbered TV episode archive is reconciled from No.1 through No.170 across the season and legacy archives. This is archive-listing coverage, not a claim that every episode detail page has been ingested. Individual detail records currently include No.1–19, No.96, No.112, No.113, No.121, No.138, and the separately listed post-finale No.170+1 More special. MHA-EP-001 through MHA-EP-004 covered Season 1 No.2–13; MHA-EP-005 covered Season 2 No.14–17; MHA-EP-006 covered Season 2 No.18–19. Episode No.10 has a documented official-page date anomaly; see CHANGE_HISTORY.md.
 
 The official site also lists the short `I am a hero too` separately. Specials and short-form works remain outside the numbered TV sequence unless the official source explicitly classifies them otherwise.
 
