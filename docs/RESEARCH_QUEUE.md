@@ -52,7 +52,7 @@ This is the active work queue. Check the cited files and existing claims before 
 | ID | Objective | Status | Acceptance criteria / next action |
 |---|---|---|---|
 | QA-001 | Reconcile source register against structured source rows | QUEUED | Ensure every source has URL, publisher, type, language, retrieval date, reliability notes and supported claims |
-| QA-002 | Validate all structured CSV foreign keys and duplicate IDs | IN PROGRESS | Core-table audit after MHA-EP-023: episodes.csv (94 records), sources.csv (133 records), claims.csv (317 records). Validate after integration; full 14-table validation remains pending |
+| QA-002 | Validate all structured CSV foreign keys and duplicate IDs | COMPLETED | Full 14-table audit completed 2026-12-03: all 14 CSV schemas have consistent row widths; no duplicate primary IDs; no unresolved configured foreign keys, including claim subjects and claim-to-source links. Counts: 94 episodes, 133 sources, 317 claims, 21 characters, 19 Quirks, 20 character-organization links, 20 character-Quirk links, 13 archive-audit rows, 1 organization. arcs, character appearances, episode-arc links, events and locations are structurally valid but currently contain zero records; this is a coverage gap, not a schema failure |
 | QA-003 | Review claim classifications and confidence | QUEUED | Verify every claim against the source locator; preserve disputed/unknown states and avoid unsupported certainty |
 | QA-004 | Audit English localization and name variants | QUEUED | Keep Japanese source names primary until licensed official English form is confirmed |
 
