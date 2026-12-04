@@ -10,10 +10,17 @@
     },
     "official_anime_site": {
       "etag": null,
-      "fingerprint": "aa9ede19a8ed3303962caa6aa36e9895fe19fbdb9719d309edd54899f79db005",
-      "last_content_change_or_baseline_at": "2026-12-04T02:43:44+00:00",
-      "last_modified": "Thu, 03 Dec 2026 09:00:01 GMT",
+      "fingerprint": "acb775542a07cea18a8625536e944b5d2647a945fa032f77d6708f19fee5239a",
+      "last_content_change_or_baseline_at": "2026-12-04T03:02:59+00:00",
+      "last_modified": "Fri, 04 Dec 2026 01:24:08 GMT",
       "title": "アニメ『僕のヒーローアカデミア』"
+    },
+    "screenrant": {
+      "etag": null,
+      "fingerprint": "70b6ab68ad84c3dc0e87dbc85bf2178dc63c81b5eff4aa106a11a8b99ee1790f",
+      "last_content_change_or_baseline_at": "2026-12-04T03:02:59+00:00",
+      "last_modified": null,
+      "title": "ScreenRant: Movie News, Movie Reviews, Movie Trailers, TV News"
     }
   }
 }
