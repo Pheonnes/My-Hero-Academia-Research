@@ -6,7 +6,8 @@ This register is a starting catalogue of research resources. Inclusion does not 
 
 | Source | URL | Best use | Limitations |
 |---|---|---|---|
-| Official My Hero Academia anime website | https://heroaca.com/ | Official character pages, episode pages, announcements, promotional material | Japanese-language pages; page coverage varies by season |
+| Official My Hero Academia anime website | https://heroaca.com/ | Official character pages, episode pages, announcements, promotional material | Japanese-language pages; page coverage varies by season; verify apparent metadata anomalies |
+| Google Play TV catalogue — My Hero Academia | https://play.google.com/store/tv/show?id=ELnm67-5jYRDitE9aXwWgw | Distributor episode metadata and date cross-checks | Listing metadata can differ from official production pages; use only for corroboration and verify individual episode rows |
 | Official anime episode archive (example: Season 5) | https://heroaca.com/episodes/5th/ | Episode titles, official summaries, season organization | Use the matching season archive for each season |
 | BONES production company — You're Next | https://bones.co.jp/work/heroaca-movie4 | Film production credits and production-company confirmation | Specific to the fourth film |
 | VIZ official My Hero Academia manga page | https://www.viz.com/my-hero-academia | English publisher metadata, volumes, official manga availability | Manga source; do not treat manga-only content as TV-anime evidence |
@@ -22,6 +23,7 @@ This register is a starting catalogue of research resources. Inclusion does not 
 | Anime News Network Encyclopedia | https://www.animenewsnetwork.com/encyclopedia/anime.php?id=33714 | Anime production metadata, staff, cast, release records | Secondary database; verify disputed details |
 | TMDB — My Hero Academia | https://www.themoviedb.org/tv/65930 | Cross-check episode/season metadata | Community-maintained; not canon authority |
 | TheTVDB | https://thetvdb.com/series/my-hero-academia | Episode ordering and season metadata cross-check | Community-maintained; ordering conventions can differ |
+| WEBザテレビジョン (TheTV) | https://thetv.jp/ | Japanese TV programme listings, episode metadata, and broadcast-date cross-checks | Reputable secondary reference; corroborate against official production and broadcaster records |
 | Wikipedia episode list | https://en.wikipedia.org/wiki/List_of_My_Hero_Academia_episodes | Discovery and initial episode chronology | Tertiary; verify against official episode listings |
 | Wikipedia character list | https://en.wikipedia.org/wiki/List_of_My_Hero_Academia_characters | Discovery of character coverage | Tertiary; not an authority for canon interpretation |
 
