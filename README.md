@@ -7,6 +7,10 @@
 
 Build a durable, queryable, evidence-backed reference database for the *My Hero Academia* universe. The database should support reliable retrieval and cross-reference of characters, Quirks, Quirk histories, episodes, arcs, locations, organizations, relationships, events, and source evidence.
 
+## Automation
+
+The [30-minute research source monitor](data/research-monitor/README.md) tracks changes to configured primary and secondary sources. Detected changes are unreviewed leads and are not automatically treated as canon.
+
 ## Source-of-truth rules
 
 1. The anime is the primary continuity for the core database.
