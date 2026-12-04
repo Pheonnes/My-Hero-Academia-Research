@@ -48,7 +48,7 @@ The active research queue is maintained in [RESEARCH_QUEUE.md](RESEARCH_QUEUE.md
 
 ## Automation
 
-The project-local [source monitor](../data/research-monitor/README.md) is configured in GitHub Actions for every 30 minutes at :17 and :47 UTC, with manual dispatch defined in the workflow. The Universal Bootstrap currently specifies a 15-minute default (:00, :15, :30, :45); this project retains the 30-minute cadence because the user's explicit project instruction specified 30 minutes. The deviation is documented in both infrastructure registers.
+The project-local [source monitor](../data/research-monitor/README.md) is currently configured in GitHub Actions for every 15 minutes at :00, :15, :30 and :45 UTC, with manual dispatch defined in the workflow. This matches the current Universal Protocol and Bootstrap default. The project instruction supplied on 2026-12-03 requested a 30-minute cadence, which conflicts with the central 15-minute standard; no further cadence change will be made until that conflict is explicitly resolved.
 
 - Checks the official anime website plus one rotating secondary source per run.
 - Uses public pages and standard-library Python; no paid API is required.
@@ -57,7 +57,7 @@ The project-local [source monitor](../data/research-monitor/README.md) is config
 - A failed or blocked fetch must not replace the previous successful baseline.
 - GitHub Actions detects page changes; it does not perform semantic research or verify canon.
 
-Execution verification is recorded separately from schedule configuration in [INFRASTRUCTURE_REGISTER.md](INFRASTRUCTURE_REGISTER.md). At adoption, workflow runs #2 and #3 were verified successful push-triggered executions; run #1 failed during initial setup. A scheduled-triggered run had not yet been observed.
+Execution verification is recorded separately from schedule configuration in [INFRASTRUCTURE_REGISTER.md](INFRASTRUCTURE_REGISTER.md). Runs #2, #3, #4, #6, #8, #12, #13 and #14 have succeeded; #1, #5, #7, #9 and #11 failed; #10 was cancelled. All inspected runs were push-triggered. A scheduled-triggered run has not yet been observed.
 
 ## Infrastructure and security
 
