@@ -18,10 +18,10 @@
 
 | File | Records | Current state |
 |---|---:|---|
-| `data/sources.csv` | 48 | Official anime-site sources registered |
+| `data/sources.csv` | 50 | Official anime-site sources registered |
 | `data/episode_archive_audit.csv` | 13 | Official archive coverage observations |
 | `data/episodes.csv` | 11 | Episodes 1–5, 96, 112, 113, 121, 138, and post-finale special |
-| `data/claims.csv` | 66 | Claim-level evidence rows |
+| `data/claims.csv` | 72 | Claim-level evidence rows |
 | `data/characters.csv` | 21 | 20 Class 1-A students plus All Might; partially verified |
 | `data/quirks.csv` | 19 | One For All plus 18 named Quirk records |
 | `data/organizations.csv` | 1 | U.A. High School foundation record |
@@ -38,9 +38,9 @@
 - Official season archives now establish continuous numbered TV episode coverage from No.1 through No.170: Season 1–4/legacy archive listings cover 1–88; Season 5 covers 89–113; Season 6 covers 114–138; Season 7 covers 139–159; Final Season covers 160–170.
 - Legacy archive pages overlap some season-specific ranges; overlaps are retained as audit observations rather than counted as extra episodes.
 - The official site separately lists `No.170+1 More` and the short `I am a hero too`. They are not folded into the 170-numbered episode sequence.
-- Nine regular detail pages have been ingested as individual records: No.1–5, No.96, No.112, No.113, No.121, and No.138. The separately classified No.170+1 More special is the eleventh record. Their Japanese titles and Japanese broadcast dates are source-backed. English title translations have not been asserted.
+- Nine regular detail pages have been ingested as individual records: No.1–7, No.96, No.112, No.113, No.121, and No.138. The separately classified No.170+1 More special is the eleventh record. Their Japanese titles and Japanese broadcast dates are source-backed. English title translations have not been asserted.
 - Synopsis text in these five rows is a concise project translation/paraphrase of the official Japanese synopsis, explicitly marked as such in each record.
-- Episode detail coverage remains sparse: 11 episode records do not mean 170 episode pages have been researched.
+- Episode detail coverage remains sparse: 12 episode records do not mean 170 episode pages have been researched.
 
 ## Validation and quality boundaries
 
