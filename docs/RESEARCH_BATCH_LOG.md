@@ -313,5 +313,5 @@ This log records scoped research batches after integration and audit. It supplem
 - **English policy:** project English title translations are documented in episode notes; Japanese titles remain in original_title. No project translation is represented as a licensed official localization.
 - **Verification:** official detail-page locators recorded in sources.csv; title/date/synopsis claims linked to corresponding official pages.
 - **Limitations:** no arc boundaries, character appearance junctions, or Quirk event records inferred beyond synopsis evidence.
-- **Audit:** pending post-commit validation of core CSV widths, unique IDs and claim foreign keys; full 14-table validation remains pending.
+- **Audit:** post-commit core-table validation passed: episodes.csv (89 records), sources.csv (128 records), claims.csv (302 records). All CSV row widths match their schemas; no duplicate IDs; all claim-to-source and claim-to-episode references resolve. Full 14-table validation remains pending.
 - **Next:** regular numbered episode No.84 onward (Season 4 episode 21).
