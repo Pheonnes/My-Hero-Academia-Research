@@ -24,7 +24,7 @@ This is the active work queue. Check the cited files and existing claims before 
 
 | ID | Objective | Status | Acceptance criteria / next action |
 |---|---|---|---|
-| EP-001 | Ingest official individual episode metadata for regular episodes 1–170 | IN PROGRESS | Existing individual records: 1–47, 96, 112, 113, 121, 138. MHA-EP-001 through MHA-EP-004 completed Season 1 No.2–13; MHA-EP-005 through MHA-EP-008 completed Season 2 No.14–27; MHA-EP-009 completed No.28–29; MHA-EP-010 completed No.30–31; MHA-EP-011 completed No.32–33; MHA-EP-012 completed No.34–35; MHA-EP-013 completed No.36–37; MHA-EP-014 completed No.38–39; MHA-EP-015 completed No.40–41; MHA-EP-016 completed No.42–53. Next fill regular episode No.60 onward, checking existing source and claim IDs first |
+| EP-001 | Ingest official individual episode metadata for regular episodes 1–170 | IN PROGRESS | Existing numbered records: 1–59 (including numbered special No.58), 96, 112, 113, 121, 138. MHA-EP-001 through MHA-EP-015 cover No.2–41; MHA-EP-016 covers No.42–47; MHA-EP-017 covers No.48–53; MHA-EP-018 covers No.54–59. Next fill No.60 onward, checking existing source and claim IDs first |
 | EP-002 | Catalogue non-numbered anime works | QUEUED | Separate specials, short works, OVAs, recaps and promotional animations; use official release pages and preserve release-type distinctions |
 | EP-003 | Establish arc catalogue and episode mappings | QUEUED | Define each arc as source-attributed editorial or official label; record boundaries only with explicit evidence and keep disagreements visible |
 
@@ -52,7 +52,7 @@ This is the active work queue. Check the cited files and existing claims before 
 | ID | Objective | Status | Acceptance criteria / next action |
 |---|---|---|---|
 | QA-001 | Reconcile source register against structured source rows | QUEUED | Ensure every source has URL, publisher, type, language, retrieval date, reliability notes and supported claims |
-| QA-002 | Validate all structured CSV foreign keys and duplicate IDs | COMPLETED | All 14 structured CSV tables rechecked after MHA-EP-015: 47 episodes, 86 sources, 176 claims, and 13 archive observations; zero malformed rows, duplicate IDs, or broken foreign-key references (2026-12-03) |
+| QA-002 | Validate all structured CSV foreign keys and duplicate IDs | IN PROGRESS | Latest audit after MHA-EP-018 validated episodes.csv (65 rows), sources.csv (104 rows), and claims.csv (230 rows): no duplicate IDs, malformed row widths, or broken claim-to-source/episode references. Re-run full 14-table validation after the next multi-table integration |
 | QA-003 | Review claim classifications and confidence | QUEUED | Verify every claim against the source locator; preserve disputed/unknown states and avoid unsupported certainty |
 | QA-004 | Audit English localization and name variants | QUEUED | Keep Japanese source names primary until licensed official English form is confirmed |
 
