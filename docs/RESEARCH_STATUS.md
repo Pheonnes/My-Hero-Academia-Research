@@ -18,10 +18,10 @@
 
 | File | Records | Current state |
 |---|---:|---|
-| `data/sources.csv` | 50 | Official anime-site sources registered |
+| `data/sources.csv` | 51 | Official anime-site sources registered |
 | `data/episode_archive_audit.csv` | 13 | Official archive coverage observations |
 | `data/episodes.csv` | 13 | Episodes 1–7, 96, 112, 113, 121, 138, and post-finale special |
-| `data/claims.csv` | 72 | Claim-level evidence rows |
+| `data/claims.csv` | 75 | Claim-level evidence rows |
 | `data/characters.csv` | 21 | 20 Class 1-A students plus All Might; partially verified |
 | `data/quirks.csv` | 19 | One For All plus 18 named Quirk records |
 | `data/organizations.csv` | 1 | U.A. High School foundation record |
@@ -38,7 +38,7 @@
 - Official season archives now establish continuous numbered TV episode coverage from No.1 through No.170: Season 1–4/legacy archive listings cover 1–88; Season 5 covers 89–113; Season 6 covers 114–138; Season 7 covers 139–159; Final Season covers 160–170.
 - Legacy archive pages overlap some season-specific ranges; overlaps are retained as audit observations rather than counted as extra episodes.
 - The official site separately lists `No.170+1 More` and the short `I am a hero too`. They are not folded into the 170-numbered episode sequence.
-- Twelve regular detail pages have been ingested as individual records: No.1–7, No.96, No.112, No.113, No.121, and No.138. The separately classified No.170+1 More special is the thirteenth record. Their Japanese titles and Japanese broadcast dates are source-backed. English title translations have not been asserted.
+- Twelve regular detail pages have been ingested as individual records: No.1–8, No.96, No.112, No.113, No.121, and No.138. The separately classified No.170+1 More special is the thirteenth record. Their Japanese titles and Japanese broadcast dates are source-backed. English title translations have not been asserted.
 - Synopsis summaries for No.2–7 and No.96, No.112, No.113, No.121, and No.138 are concise project translations/paraphrases of the official Japanese synopses, explicitly marked as such in the records.
 - Episode detail coverage remains sparse: 13 episode records do not mean 170 episode pages have been researched.
 
@@ -93,3 +93,19 @@ The archive audit is a page-level coverage register. Each individual episode row
 - **Verification:** Japanese titles and broadcast dates directly supported by official pages; synopsis summaries are explicitly labeled project translations/paraphrases, not official English text.
 - **Continuity:** both are regular ANIME-TV episodes; no arc assignment or character-appearance links inferred.
 - **Audit:** IDs and source/episode foreign keys checked; each CSV update was fetched again after commit and verified. Larger EP-001 objective remains IN PROGRESS.
+
+
+## Episode ingestion batch EP-001 — No.8
+
+- **Scope:** Official Season 1 detail page for regular episode No.8.
+- **Existing records checked:** `EP-S01-008`, `SRC-0051`, and `CLAIM-0073`–`CLAIM-0075` are already integrated.
+- **Verification:** Official page confirms the native title `スタートライン、爆豪の。`, Japan broadcast date 2016-05-22, and the synopsis at line 47. The database synopsis is a project paraphrase, not official English text.
+- **Continuity:** Regular ANIME-TV episode. No arc assignment or character-appearance links inferred.
+- **Source:** https://heroaca.com/episodes/1st/ep08/
+
+## Data integrity audit QA-DUP-2026-12-03-01
+
+- Duplicate stable IDs were detected in source, episode, and claim tables during concurrent early-season ingestion.
+- Duplicate rows were reconciled; alternative synopsis paraphrases for No.6 and No.7 were documented in [CHANGE_HISTORY.md](CHANGE_HISTORY.md), with the most complete source-aligned paraphrase retained.
+- Post-cleanup counts: 51 source rows, 14 episode rows, and 75 claim rows.
+- Validation result: no duplicate source, episode, or claim IDs; all claim and episode source references resolve to registered source IDs.
