@@ -43,3 +43,13 @@ CLAIM-0041,QUIRK-0017,official_quirk_name_native,テープ,ANIME-TV,SRC-0023,Cha
 CLAIM-0042,QUIRK-0018,official_quirk_name_native,シュガ―ドープ,ANIME-TV,SRC-0024,Character profile field 個性,VERIFIED,HIGH,,English localization not asserted
 CLAIM-0043,QUIRK-0019,official_quirk_name_native,生き物ボイス,ANIME-TV,SRC-0025,Character profile field 個性,VERIFIED,HIGH,,English localization not asserted
 CLAIM-0044,ORG-0001,institution_type_and_function,U.A. is a prestigious school with a hero course,ANIME-TV,SRC-0026,Official introduction page,VERIFIED,HIGH,,
+CLAIM-0045,EP-S05-008,official_episode_title_native,第３試合決着,ANIME-TV,SRC-0038,Episode detail heading 第96話,VERIFIED,HIGH,,
+CLAIM-0046,EP-S05-008,air_date_japan,2021-05-15,ANIME-TV,SRC-0038,Episode detail broadcast date,VERIFIED,HIGH,,
+CLAIM-0047,EP-S05-024,official_episode_title_native,死柄木弔：オリジン,ANIME-TV,SRC-0039,Episode detail heading 第112話,VERIFIED,HIGH,,
+CLAIM-0048,EP-S05-024,air_date_japan,2021-09-18,ANIME-TV,SRC-0039,Episode detail broadcast date,VERIFIED,HIGH,,
+CLAIM-0049,EP-S05-025,official_episode_title_native,空、高く群青,ANIME-TV,SRC-0040,Episode detail heading 第113話,VERIFIED,HIGH,,
+CLAIM-0050,EP-S05-025,air_date_japan,2021-09-25,ANIME-TV,SRC-0040,Episode detail broadcast date,VERIFIED,HIGH,,
+CLAIM-0051,EP-S06-008,official_episode_title_native,敵（ヴィラン）連合vs雄英生,ANIME-TV,SRC-0041,Episode detail heading 第121話,VERIFIED,HIGH,,
+CLAIM-0052,EP-S06-008,air_date_japan,2022-11-19,ANIME-TV,SRC-0041,Episode detail broadcast date,VERIFIED,HIGH,,
+CLAIM-0053,EP-S06-025,official_episode_title_native,つながるつながる,ANIME-TV,SRC-0042,Episode detail heading 第138話,VERIFIED,HIGH,,
+CLAIM-0054,EP-S06-025,air_date_japan,2023-03-25,ANIME-TV,SRC-0042,Episode detail broadcast date,VERIFIED,HIGH,,
