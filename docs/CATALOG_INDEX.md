@@ -34,7 +34,7 @@
 | Locations | data/locations.csv | Header/schema only |
 | Organizations | data/organizations.csv | 1 U.A. High School record |
 | Events/timeline | data/events.csv | Header/schema only |
-| Sources | data/sources.csv | 44 source records |
+| Sources | data/sources.csv | 48 source records |
 | Claims | data/claims.csv | 66 claim-level evidence rows |
 | Character–Quirk links | data/character_quirk_links.csv | 20 links |
 | Character–organization links | data/character_organization_links.csv | 20 Class 1-A to U.A. links |
