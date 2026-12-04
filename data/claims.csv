@@ -1,1 +1,10 @@
 claim_id,subject_id,predicate,object_value,continuity_class,source_id,locator,verification_status,confidence,dispute_group_id,notes
+CLAIM-0001,CHAR-0001,official_name,Izuku Midoriya,ANIME-TV,SRC-0002,Character profile heading 緑谷出久,VERIFIED,HIGH,,"English display name cross-checked against official series profile"
+CLAIM-0002,CHAR-0001,quirk_history,"Born Quirkless; inherited One For All; eight years after U.A. graduation is Quirkless again",ANIME-TV,SRC-0002,Character profile field 個性 and biography,VERIFIED,HIGH,,"Do not infer exact transfer or loss dates from this summary"
+CLAIM-0003,CHAR-0002,hero_identity,All Might,ANIME-TV,SRC-0007,Character profile heading オールマイト,VERIFIED,HIGH,,"Civil-name mapping to Toshinori Yagi remains separately unaudited in this source batch"
+CLAIM-0004,CHAR-0002,quirk_holder_ordinal,"Eighth holder of One For All",ANIME-TV,SRC-0007,Character profile biography,VERIFIED,HIGH,,
+CLAIM-0005,CHAR-0003,quirk_name,Explosion,ANIME-TV,SRC-0003,Character profile field 個性 and biography,VERIFIED,HIGH,,
+CLAIM-0006,CHAR-0004,quirk_name,Zero Gravity,ANIME-TV,SRC-0004,Character profile field 個性 and biography,VERIFIED,HIGH,,
+CLAIM-0007,CHAR-0005,quirk_name,Half-Cold Half-Hot,ANIME-TV,SRC-0006,Character profile field 個性 and biography,VERIFIED,HIGH,,
+CLAIM-0008,CHAR-0006,quirk_name,Engine,ANIME-TV,SRC-0005,Character profile field 個性 and biography,VERIFIED,HIGH,,
+CLAIM-0009,QUIRK-0001,origin_summary,"Fusion of a stockpiling Quirk and a transfer Quirk",ANIME-TV,SRC-0008,Terminology page entry ワン・フォー・オール,VERIFIED,HIGH,,"The official page describes the two component functions; do not conflate this origin with later inherited Quirks"
