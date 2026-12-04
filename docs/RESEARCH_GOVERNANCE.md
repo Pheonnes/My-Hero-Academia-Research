@@ -48,7 +48,7 @@ The active research queue is maintained in [RESEARCH_QUEUE.md](RESEARCH_QUEUE.md
 
 ## Automation
 
-The project-local [source monitor](../data/research-monitor/README.md) is configured in GitHub Actions for every 30 minutes at :17 and :47 UTC, with manual dispatch defined in the workflow.
+The project-local [source monitor](../data/research-monitor/README.md) is configured in GitHub Actions for every 30 minutes at :17 and :47 UTC, with manual dispatch defined in the workflow. The Universal Bootstrap currently specifies a 15-minute default (:00, :15, :30, :45); this project retains the 30-minute cadence because the user's explicit project instruction specified 30 minutes. The deviation is documented in both infrastructure registers.
 
 - Checks the official anime website plus one rotating secondary source per run.
 - Uses public pages and standard-library Python; no paid API is required.
