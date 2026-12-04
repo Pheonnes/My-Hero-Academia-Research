@@ -3,6 +3,16 @@
 **Status:** INCOMPLETE  
 **Purpose:** Navigation map for the structured research database.
 
+## Governance and operations
+
+| Module | File/path | Status |
+|---|---|---|
+| Project governance | docs/RESEARCH_GOVERNANCE.md | Universal standard adopted; project-specific evidence and continuity rules retained |
+| Infrastructure register | docs/INFRASTRUCTURE_REGISTER.md | GitHub and Dropbox identities verified; scheduled-run confirmation pending |
+| Outstanding research queue | docs/RESEARCH_QUEUE.md | Active prioritized queue |
+| Research status | docs/RESEARCH_STATUS.md | Active project log |
+| Source monitor | data/research-monitor/ | 30-minute workflow configured; two successful push-triggered runs verified |
+
 ## Catalogue modules
 
 | Module | File/path | Status |
@@ -10,7 +20,6 @@
 | Project overview | README.md | Foundation created |
 | Entity model | docs/ENTITY_MODEL.md | Foundation created |
 | Source register | docs/SOURCE_REGISTER.md | Initial register; ongoing validation |
-| Research status | docs/RESEARCH_STATUS.md | Active project log |
 | Data dictionary | docs/DATA_DICTIONARY.md | Foundation created |
 | Continuity matrix | docs/CONTINUITY_MATRIX.md | Foundation created |
 | Ingestion protocol | docs/INGESTION_PROTOCOL.md | Foundation created |
@@ -25,7 +34,7 @@
 | Locations | data/locations.csv | Header/schema only |
 | Organizations | data/organizations.csv | 1 U.A. High School record |
 | Events/timeline | data/events.csv | Header/schema only |
-| Sources | data/sources.csv | 44 official anime-site sources |
+| Sources | data/sources.csv | 44 source records |
 | Claims | data/claims.csv | 54 claim-level evidence rows |
 | Character–Quirk links | data/character_quirk_links.csv | 20 links |
 | Character–organization links | data/character_organization_links.csv | 20 Class 1-A to U.A. links |
@@ -45,21 +54,20 @@ The official site also lists the short `I am a hero too` separately. Specials an
 - Relationship tables link the twenty Class 1-A students to U.A. High School and link twenty characters to Quirks. Toru Hagakure's Quirk relationship remains unpopulated pending profile verification.
 - Archive audit observations are preserved in a separate control table; duplicate archive listings are not treated as additional episodes.
 
-## Next queues
+## Research queues
 
-### Characters
+The active work queue is [docs/RESEARCH_QUEUE.md](RESEARCH_QUEUE.md). Candidate subjects are research targets, not verified claims of completeness or geographic precision.
+
+### Character candidates
 - U.A. faculty and staff: Shota Aizawa, Hizashi Yamada, Nemuri Kayama, Nezu, Chiyo Shuzenji.
 - Professional heroes: Endeavor, Hawks, Best Jeanist, Mirko, Edgeshot, Gran Torino, Sir Nighteye, Fat Gum.
 - Villain and antagonist network: Tomura Shigaraki, All For One, Himiko Toga, Dabi, Spinner, Twice, Mr. Compress, Kurogiri, Stain, Overhaul.
-- Families, historical figures, former Quirk holders, and post-finale characters.
 
-### Organizations
+### Organization candidates
 - Shiketsu High School; Ketsubutsu Academy; Hero Public Safety Commission; professional hero agencies; police institutions; League of Villains; Meta Liberation Army; Paranormal Liberation Front; Shie Hassaikai; Tartarus.
 
-### Locations
+### Location candidates
 - U.A. High School campus and training facilities; Hosu City; Kamino; Deika City; Jaku City; Gunga Mountain Villa; Tartarus; other named cities, districts, agencies, hospitals, schools, battlefields, and recurring buildings.
-
-Candidate queues are research targets, not verified claims of completeness or geographic precision.
 
 ## ID conventions
 
