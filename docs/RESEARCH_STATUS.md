@@ -130,3 +130,12 @@ The archive audit is a page-level coverage register. Each individual episode row
 - **Verification:** No.9, 11, 12, and 13 title/date/synopsis claims verified against official pages. No.10 title and synopsis verified against official page; its Japan broadcast date is set to 2016-06-05 based on two independent listings, while the official page's displayed 2019 value is retained as a separate source-anomaly claim.
 - **Continuity:** all five are regular ANIME-TV episodes. No arc or character-appearance links inferred.
 - **Audit:** source CSV field count corrected and validated; stable IDs and claim/episode source references checked after integration.
+
+
+## Full structured-data integrity audit QA-CSV-2026-12-03-02
+
+- **Scope:** all 13 structured CSV tables: characters, Quirks, organizations, episodes, arcs, locations, events, sources, claims, character–Quirk links, character–organization links, episode–arc links, and character appearances.
+- **Result:** zero malformed CSV rows, zero duplicate stable IDs, and zero broken foreign-key references.
+- **Cross-reference checks:** all claim subject IDs resolve to a registered entity; all claim source IDs resolve; all episode source IDs resolve; relationship endpoints and referenced source/entity/event/episode/arc/location IDs resolve wherever rows are populated.
+- **Empty catalogues:** arcs, locations, events, episode–arc links, and character appearances remain schema-only. Their empty state is not counted as coverage completion.
+- **Disposition:** QA-002 marked COMPLETED for the current integrity baseline. Re-run after future ingestion batches.
