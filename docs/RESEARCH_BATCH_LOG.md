@@ -250,3 +250,20 @@ This log records scoped research batches after integration and audit. It supplem
 - **Limitations:** no English localized titles, arc boundaries, or character appearance links inferred. No secondary-source claims added.
 - **Audit:** CSV structure, unique IDs and claim foreign-key references validated after integration.
 - **Next:** regular numbered episode No.60 onward.
+
+## MHA-EP-019 — Season 3 finale and Season 4 opening episodes No.60–65
+
+- **Date:** 2026-12-04
+- **Objective:** EP-001 — official numbered episode metadata, Season 3 completion and Season 4 opening.
+- **Status:** COMPLETED (batch scope only; parent EP-001 remains IN PROGRESS).
+- **Scope:** official detail pages No.60–65. No.60–63 complete Season 3; No.64–65 begin Season 4.
+- **Existing foundation checked:** episodes.csv, sources.csv, claims.csv, and the active research queue. Existing records ended at No.59 in the contiguous range; allocated next unique episode/source/claim IDs.
+- **Sources:** SRC-0105–SRC-0110; six official anime episode detail pages.
+- **Integrated records:** EP-S03-022–EP-S03-025 and EP-S04-001–EP-S04-002; 6 episode rows, 6 source rows and 18 atomic claims (CLAIM-0231–CLAIM-0248).
+- **Evidence:** Japanese source titles and Japan broadcast dates transcribed from official pages; every synopsis translated/paraphrased into English.
+- **English policy:** English project translations are recorded in each episode note. Japanese source titles remain in original_title for source fidelity; English translations are clearly distinguished from official licensed localizations.
+- **Continuity:** No.63 is Season 3 episode 25; No.64 is Season 4 episode 1. The season transition is explicit rather than inferred from overall numbering alone.
+- **Verification:** official title/date/synopsis source locators recorded in sources.csv; all three claims per episode marked VERIFIED/HIGH against the official detail page.
+- **Limitations:** no arc boundaries, character appearance junctions, or Quirk event records inferred from synopsis alone.
+- **Audit:** run duplicate-ID, CSV-width, and claim foreign-key validation after integration; update totals below.
+- **Next:** regular numbered episode No.66 onward (Season 4 episode 3).
