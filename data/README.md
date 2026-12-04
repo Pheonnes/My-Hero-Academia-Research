@@ -27,16 +27,21 @@ This directory holds normalized catalogue records. Markdown documentation define
 | events.csv | 0 | Schema only |
 | sources.csv | 51 | Official anime-site source register |
 | claims.csv | 75 | Claim-level evidence rows |
+| record_revision_archive.jsonl | 1 | Reconciliation audit pointer; superseded variants are preserved in CHANGE_HISTORY.md and Git history |
 | character_quirk_links.csv | 20 | Character–Quirk relationships |
 | character_organization_links.csv | 20 | Class 1-A enrollment links |
 | episode_arc_links.csv | 0 | Schema only |
 | character_appearances.csv | 0 | Schema only |
 
+## Revision and change history
+
+The record_revision_archive.jsonl file points to reconciliation audit records. Superseded synopsis variants are documented in docs/CHANGE_HISTORY.md; original row revisions remain available through Git history. Canonical CSV tables contain one row per stable ID.
+
 ## Episode archive audit
 
 The audit establishes official listing coverage for the numbered TV sequence No.1–170, using season archives and legacy archive pages. It records overlaps instead of double-counting them. Individual episode detail pages have not all been ingested. `No.170+1 More` and `I am a hero too` are separately listed and remain distinct from the 170 numbered episodes.
 
-The episode dataset currently has seven records: No.1; No.96, No.112, No.113, No.121, No.138; and the separately classified post-finale No.170+1 More. Japanese original titles and Japan broadcast dates are retained. The newly ingested synopsis summaries are project translations/paraphrases, not official English copy.
+The episode dataset currently has fourteen records: regular episodes No.1–8, No.96, No.112, No.113, No.121, No.138, and the separately classified post-finale No.170+1 More. No.2–5 were integrated in MHA-EP-001; No.6–7 in MHA-EP-002; No.8 in MHA-EP-003. Japanese original titles and Japan broadcast dates are retained. The newly ingested synopsis summaries are project translations/paraphrases, not official English copy.
 
 ## Population sequence
 
