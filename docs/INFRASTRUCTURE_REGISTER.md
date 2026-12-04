@@ -25,7 +25,7 @@ A complete recursive listing of this project root returned exactly one item: the
 |---|---|
 | Workflow | [research-source-watch.yml](../.github/workflows/research-source-watch.yml) |
 | Workflow ID | `440390693`; state ACTIVE |
-| Schedule | `:00`, `:15`, `:30` and `:45` UTC each hour (15-minute cadence) |
+| Schedule | `:17` and `:47` UTC each hour (30-minute cadence; explicit project-specific override to the Bootstrap's 15-minute default) |
 | Manual dispatch | Declared in workflow YAML; dispatch action not exposed through current connected tools |
 | Monitor script | [research_monitor.py](../scripts/research_monitor.py), Python standard library |
 | Source config | [sources.json](../data/research-monitor/sources.json) |
@@ -48,7 +48,7 @@ The monitor uses no paid API. The workflow has repository contents write permiss
 - Dropbox project root identity: VERIFIED.
 - Dropbox root recursive inventory: VERIFIED; contains only the foundation Paper document (revision 4).
 - GitHub-to-Dropbox evidence-file cross-references: NOT YET ESTABLISHED for individual claim evidence.
-- 15-minute schedule configuration: VERIFIED in workflow YAML.
+- 30-minute schedule configuration: VERIFIED in workflow YAML; retained per the explicit project instruction despite the 15-minute Bootstrap default.
 - Successful workflow execution: VERIFIED for two push-triggered runs.
 - Successful scheduled execution: PENDING.
 - Monitor source baselines: PARTIALLY ESTABLISHED (2 sources currently in state; source config contains additional rotating sources).
