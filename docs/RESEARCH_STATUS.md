@@ -71,7 +71,7 @@ The archive audit is a page-level coverage register. Each individual episode row
 - Added [Research Governance](RESEARCH_GOVERNANCE.md), [Infrastructure Register](INFRASTRUCTURE_REGISTER.md), and [Research Queue](RESEARCH_QUEUE.md).
 - Monitor configuration confirms cron `17,47 * * * *` and manual dispatch. Workflow runs #2 and #3 succeeded on push events; run #1 failed at the Git push step due to a non-fast-forward rejection; the workflow was then revised to rebase before pushing. Run #3 logs confirm 2/2 source checks succeeded (official site HTTP 304; CBR baseline) and the monitor-state commit was pushed. No scheduled-triggered run had yet been observed at the time of this update.
 - Dropbox was recursively inspected and the Paper foundation document read at revision 4; no Dropbox content was modified. No paid service or TinyFish was used.
-- Structured data duplicate-ID reconciliation is documented in [DATA_RECONCILIATION_LOG.md](DATA_RECONCILIATION_LOG.md); the canonical CSVs now contain one active row per stable ID.
+- Structured data duplicate-ID reconciliation is documented in [CHANGE_HISTORY.md](CHANGE_HISTORY.md) and referenced by `data/record_revision_archive.jsonl`; the canonical CSVs now contain one active row per stable ID.
 
 
 ## Research batch MHA-EP-001 (2026-12-03)
