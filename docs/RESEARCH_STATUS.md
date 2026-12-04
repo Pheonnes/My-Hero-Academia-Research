@@ -40,7 +40,7 @@
 - The official site separately lists `No.170+1 More` and the short `I am a hero too`. They are not folded into the 170-numbered episode sequence.
 - Twenty regular detail pages are represented as individual records: No.1–15, No.96, No.112, No.113, No.121, and No.138. The separately classified No.170+1 More special is the twenty-first record. Their Japanese titles and Japanese broadcast dates are source-backed. English title translations have not been asserted.
 - Synopsis summaries for No.2–15 and No.96, No.112, No.113, No.121, and No.138 are concise project translations/paraphrases of the official Japanese synopses, explicitly marked as such in the records.
-- Episode detail coverage remains sparse: 19 episode records do not mean 170 episode pages have been researched.
+- Episode detail coverage remains sparse: 23 episode records do not mean 170 episode pages have been researched.
 
 ## Validation and quality boundaries
 
@@ -164,3 +164,15 @@ The archive audit is a page-level coverage register. Each individual episode row
 - **Verification:** Japanese titles and dates verified against official pages; summaries are project translations/paraphrases, not official English copy.
 - **Continuity:** both are regular ANIME-TV episodes, Season 2. No arc or character-appearance links inferred.
 - **Audit:** all 14 structured CSV tables parsed; zero duplicate IDs, malformed rows, or broken foreign keys after integration.
+
+
+## Research batch MHA-EP-005 (2026-12-03)
+
+- **Scope:** Season 2 opening block, regular episodes No.14–17.
+- **Existing records checked:** No.14–15 were already present as EP-S02-001–002 with sources SRC-0059–0060 and claims CLAIM-0093–0098; their official pages were re-opened and the malformed source CSV rows were repaired. No.16–17 were added as EP-S02-003–004 with sources SRC-0061–0062 and claims CLAIM-0099–0104.
+- **Findings integrated:** four episode records in total, four official source records (two repaired, two added), and twelve claim records (six existing verified, six added).
+- **Source locators:** official Season 2 pages No.14–17; titles/dates at lines 39–41 and synopses at line 47.
+- **Verification:** Japanese titles and Japan broadcast dates are source-backed; English title localization is not asserted. Synopsis summaries are project translations/paraphrases.
+- **Continuity:** all four are regular ANIME-TV episodes. No arc or character-appearance links inferred.
+- **Audit:** source rows 59–60 repaired to the ten-column schema; full CSV and foreign-key validation follows integration.
+- **Next:** regular episode No.18 onward.
