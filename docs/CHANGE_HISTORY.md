@@ -74,3 +74,11 @@ The official anime page for No.10 (https://heroaca.com/episodes/1st/ep10/) displ
 - Empty arc, location, event, episode–arc, and appearance tables remain schema-only and are not represented as researched coverage.
 
 **Disposition:** QA-002 completed for this baseline. Repeat the audit after each future ingestion batch.
+
+
+## 2026-12-03 — Season 2 source-row schema repair
+
+**Audit ID:** QA-CSV-SRC-2026-12-03-03  
+**Scope:** SRC-0059 and SRC-0060, official Season 2 episode pages No.14–15.
+
+The two source rows had malformed quoting around the locator field, causing the rows to parse as twelve columns instead of the required ten. The values were reconstructed from their recorded source metadata and exact URLs, then rewritten with valid CSV quoting. No factual claim values or source locators were changed. Both records now parse as ten columns.
