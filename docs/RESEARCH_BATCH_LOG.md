@@ -1,0 +1,19 @@
+# Research Batch Log
+
+This log records scoped research batches after integration and audit. It supplements, but does not replace, the active [Research Queue](RESEARCH_QUEUE.md) or live [Research Status](RESEARCH_STATUS.md).
+
+## MHA-EP-001 — Season 1 episode detail pages No.2–5
+
+- **Date:** 2026-12-03
+- **Objective:** EP-001 — regular episode detail metadata, Season 1 opening batch.
+- **Status:** COMPLETED (batch scope only; parent EP-001 remains IN PROGRESS).
+- **Scope:** official detail pages for TV episodes No.2, No.3, No.4, and No.5.
+- **Excluded:** arc boundaries, appearance mapping, English localized titles, exact scene timestamps, and non-numbered specials.
+- **Existing foundation checked:** `episodes.csv`, `sources.csv`, `claims.csv`, `data/README.md`, `CATALOG_INDEX.md`, and research queue. IDs were allocated sequentially without reuse.
+- **Sources:** `SRC-0045`–`SRC-0048`; official page URLs are recorded in `data/sources.csv`.
+- **Integrated records:** `EP-S01-002`–`EP-S01-005`; 4 episode rows, 4 source rows, and 12 claim rows (`CLAIM-0055`–`CLAIM-0066`).
+- **Evidence:** Japanese source-native title and Japan broadcast date on each official page; official Japanese synopsis translated/paraphrased into concise project summaries.
+- **Verification:** title/date claims VERIFIED with HIGH confidence. Synopsis summary claims VERIFIED with HIGH confidence as source-grounded project translations; they are not represented as official English copy.
+- **Audit:** 17-column episode CSV, 10-column source CSV, and 11-column claims CSV shape checked; IDs unique; new episode source IDs resolve; new claim subject and source IDs resolve.
+- **Limitations:** no English title localization asserted; no arcs or character appearance links inferred from synopses.
+- **Next:** continue Season 1 episodes No.6–13; then proceed to Season 2 in numeric order.
