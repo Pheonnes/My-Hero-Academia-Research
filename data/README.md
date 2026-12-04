@@ -19,14 +19,14 @@ This directory holds normalized catalogue records. Markdown documentation define
 |---|---:|---|
 | characters.csv | 21 | Partial character foundation |
 | quirks.csv | 19 | Partial Quirk catalogue |
-| episodes.csv | 14 | Episodes 1–8, 96, 112, 113, 121, 138, and post-finale special |
+| episodes.csv | 19 | Episodes 1–13, 96, 112, 113, 121, 138, and post-finale special |
 | episode_archive_audit.csv | 13 | Official archive page coverage observations |
 | arcs.csv | 0 | Schema only |
 | locations.csv | 0 | Schema only |
 | organizations.csv | 1 | U.A. High School |
 | events.csv | 0 | Schema only |
-| sources.csv | 51 | Official anime-site source register |
-| claims.csv | 75 | Claim-level evidence rows |
+| sources.csv | 58 | Official anime-site and independent metadata sources |
+| claims.csv | 92 | Claim-level evidence rows |
 | record_revision_archive.jsonl | 1 | Reconciliation audit pointer; superseded variants are preserved in CHANGE_HISTORY.md and Git history |
 | character_quirk_links.csv | 20 | Character–Quirk relationships |
 | character_organization_links.csv | 20 | Class 1-A enrollment links |
