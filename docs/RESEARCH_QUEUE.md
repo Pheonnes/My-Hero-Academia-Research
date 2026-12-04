@@ -14,6 +14,8 @@ This is the active work queue. Check the cited files and existing claims before 
 | GOV-003 | Establish evidence archive linkage | IN PROGRESS | Inventory Dropbox root and evidence substructure; preserve originals; add exact archive references for evidence actually stored; do not assume the Paper document is a complete evidence archive |
 | GOV-004 | Audit monitor source coverage and failures | IN PROGRESS | Review rotating source configuration and source failures over time; maintain primary/secondary relevance and avoid blocked sources |
 
+| MON-001 | Review unreviewed source-monitor change leads | QUEUED | Inspect official anime-site event acdef41415764e409c70 and CBR event 7d8a8d508704c44d65ee; classify relevance, preserve evidence and update claims only if verified. Both remain UNREVIEWED; no canon data changed |
+
 ## Priority 1 — Complete the episode foundation
 
 | ID | Objective | Status | Acceptance criteria / next action |
