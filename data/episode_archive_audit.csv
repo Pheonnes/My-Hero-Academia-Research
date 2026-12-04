@@ -1,14 +1,14 @@
 audit_id,source_id,archive_url,archive_label,listed_overall_episode_range,listed_regular_episode_count,installment_class,coverage_state,notes
 AUD-0001,SRC-0027,https://heroaca.com/episodes/index.html,Official episode archive index,,,,INDEX_ONLY,VERIFIED,"Navigation exposes season archives, FINAL SEASON, No.170+1 More, and the I am a hero too short; index itself is not a complete episode list"
-AUD-0002,SRC-0028,https://heroaca.com/episodes/1st/,Season 1 archive,1-13,13,REGULAR_TV,LISTED,Official archive lists episodes 1 through 13"
-AUD-0003,SRC-0029,https://heroaca.com/episodes/page/2/,Legacy archive page 2,78-95,18,REGULAR_TV,LISTED,"Archive page lists episode numbers 78 through 95"
-AUD-0004,SRC-0030,https://heroaca.com/episodes/page/3/,Legacy archive page 3,60-77,18,REGULAR_TV,LISTED,"Archive page lists episode numbers 60 through 77"
-AUD-0005,SRC-0031,https://heroaca.com/episodes/page/4/,Legacy archive page 4,42-59,18,REGULAR_TV,LISTED,"Archive page lists episode numbers 42 through 59"
-AUD-0006,SRC-0032,https://heroaca.com/episodes/page/5/,Legacy archive page 5,24-41,18,REGULAR_TV,LISTED,"Archive page lists episode numbers 24 through 41"
-AUD-0007,SRC-0033,https://heroaca.com/episodes/page/6/,Legacy archive page 6,6-23,18,REGULAR_TV,OVERLAPPING,"Archive page lists episode numbers 6 through 23 and overlaps season 1 archive at 6-13"
-AUD-0008,SRC-0034,https://heroaca.com/episodes/7th/,Season 7 archive,139-159,21,REGULAR_TV,LISTED,"Archive page lists episodes 139 through 159"
-AUD-0009,SRC-0035,https://heroaca.com/episodes/final/,Final season archive,160-170,11,REGULAR_TV,LISTED,"Archive page lists episodes 160 through 170"
+AUD-0002,SRC-0028,https://heroaca.com/episodes/1st/,Season 1 archive,1-13,13,REGULAR_TV,LISTED,Official archive lists episodes 1 through 13
+AUD-0003,SRC-0029,https://heroaca.com/episodes/page/2/,Legacy archive page 2,78-95,18,REGULAR_TV,LISTED,"Archive page lists episode numbers 78 through 95
+AUD-0004,SRC-0030,https://heroaca.com/episodes/page/3/,Legacy archive page 3,60-77,18,REGULAR_TV,LISTED,"Archive page lists episode numbers 60 through 77
+AUD-0005,SRC-0031,https://heroaca.com/episodes/page/4/,Legacy archive page 4,42-59,18,REGULAR_TV,LISTED,"Archive page lists episode numbers 42 through 59
+AUD-0006,SRC-0032,https://heroaca.com/episodes/page/5/,Legacy archive page 5,24-41,18,REGULAR_TV,LISTED,"Archive page lists episode numbers 24 through 41
+AUD-0007,SRC-0033,https://heroaca.com/episodes/page/6/,Legacy archive page 6,6-23,18,REGULAR_TV,OVERLAPPING,"Archive page lists episode numbers 6 through 23 and overlaps season 1 archive at 6-13
+AUD-0008,SRC-0034,https://heroaca.com/episodes/7th/,Season 7 archive,139-159,21,REGULAR_TV,LISTED,"Archive page lists episodes 139 through 159
+AUD-0009,SRC-0035,https://heroaca.com/episodes/final/,Final season archive,160-170,11,REGULAR_TV,LISTED,"Archive page lists episodes 160 through 170
 AUD-0010,SRC-0036,https://heroaca.com/episodes/more/,Post-finale archive,170+1,1,POST_FINALE_SPECIAL,SEPARATE,"No.170+1 More is listed separately from numbered episodes"
 AUD-0011,SRC-0037,https://heroaca.com/episodes/index.html,I am a hero too archive listing,,1,SHORT_SPECIAL,SEPARATE,"Official archive index separately labels 特別短編 I am a hero too; episode-specific page and release metadata not yet audited"
-AUD-0012,SRC-0043,https://heroaca.com/episodes/5th/,Season 5 archive,89-113,25,REGULAR_TV,LISTED,"Official season archive lists episodes 89 through 113; overlaps legacy page 2 at 89-95"
-AUD-0013,SRC-0044,https://heroaca.com/episodes/6th/,Season 6 archive,114-138,25,REGULAR_TV,LISTED,"Official season archive lists episodes 114 through 138"
+AUD-0012,SRC-0043,https://heroaca.com/episodes/5th/,Season 5 archive,89-113,25,REGULAR_TV,LISTED,"Official season archive lists episodes 89 through 113; overlaps legacy page 2 at 89-95
+AUD-0013,SRC-0044,https://heroaca.com/episodes/6th/,Season 6 archive,114-138,25,REGULAR_TV,LISTED,"Official season archive lists episodes 114 through 138
