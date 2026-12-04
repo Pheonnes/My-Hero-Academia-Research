@@ -10,17 +10,21 @@ This is the active work queue. Check the cited files and existing claims before 
 | ID | Objective | Status | Acceptance criteria / next action |
 |---|---|---|---|
 | GOV-001 | Adopt universal governance and document project infrastructure | COMPLETED | Protocol and bootstrap inspected; project governance, infrastructure register and queue integrated; universal infrastructure register updated and verified |
-| GOV-002 | Verify scheduled monitor execution | QUEUED | Inspect a run whose event is `schedule`; current successful runs #2/#3 are push-triggered only |
+| GOV-002 | Verify scheduled monitor execution | QUEUED | Inspect a run whose event is `schedule`; inspected runs #1–14 are all push-triggered, so scheduled execution remains unverified |
 | GOV-003 | Establish evidence archive linkage | IN PROGRESS | Inventory Dropbox root and evidence substructure; preserve originals; add exact archive references for evidence actually stored; do not assume the Paper document is a complete evidence archive |
 | GOV-004 | Audit monitor source coverage and failures | IN PROGRESS | Review rotating source configuration and source failures over time; maintain primary/secondary relevance and avoid blocked sources |
 
-| MON-001 | Review unreviewed source-monitor change leads | QUEUED | Inspect six UNREVIEWED events: official anime site acdef41415764e409c70; CBR 7d8a8d508704c44d65ee, c49a0964ae1f94443178, a3abde82cc156b7ef074; Screen Rant e725df3cbda961af43e2 and 3cf776893bd6fa313f12. Classify relevance, preserve evidence and update claims only if verified. Generic CBR/Screen Rant homepage changes are low-priority noise; no canon data changed |
+### Monitoring leads
+
+| ID | Objective | Status | Acceptance criteria / next action |
+|---|---|---|---|
+| MON-001 | Review unreviewed source-monitor change leads | QUEUED | Review six UNREVIEWED events: official anime site acdef41415764e409c70; CBR 7d8a8d508704c44d65ee, c49a0964ae1f94443178, a3abde82cc156b7ef074; Screen Rant e725df3cbda961af43e2 and 3cf776893bd6fa313f12. Classify relevance, preserve evidence and update claims only if verified. Generic CBR/Screen Rant homepage changes are low-priority noise; no canon data changed |
 
 ## Priority 1 — Complete the episode foundation
 
 | ID | Objective | Status | Acceptance criteria / next action |
 |---|---|---|---|
-| EP-001 | Ingest official individual episode metadata for regular episodes 1–170 | IN PROGRESS | Existing individual records: 1–13, 96, 112, 113, 121, 138. MHA-EP-001 through MHA-EP-004 completed the Season 1 No.2–13 detail pages; next fill regular episode No.14 onward (Season 2), checking existing source and claim IDs first |
+| EP-001 | Ingest official individual episode metadata for regular episodes 1–170 | IN PROGRESS | Existing individual records: 1–15, 96, 112, 113, 121, 138. MHA-EP-001 through MHA-EP-004 completed Season 1 No.2–13; MHA-EP-005 completed Season 2 No.14–15. Next fill regular episode No.16 onward, checking existing source and claim IDs first |
 | EP-002 | Catalogue non-numbered anime works | QUEUED | Separate specials, short works, OVAs, recaps and promotional animations; use official release pages and preserve release-type distinctions |
 | EP-003 | Establish arc catalogue and episode mappings | QUEUED | Define each arc as source-attributed editorial or official label; record boundaries only with explicit evidence and keep disagreements visible |
 
@@ -48,7 +52,7 @@ This is the active work queue. Check the cited files and existing claims before 
 | ID | Objective | Status | Acceptance criteria / next action |
 |---|---|---|---|
 | QA-001 | Reconcile source register against structured source rows | QUEUED | Ensure every source has URL, publisher, type, language, retrieval date, reliability notes and supported claims |
-| QA-002 | Validate all structured CSV foreign keys and duplicate IDs | COMPLETED | All 13 structured CSV tables checked: zero malformed rows, zero duplicate IDs, and zero broken foreign-key references across entity, relationship, source, episode, and claim tables (2026-12-03) |
+| QA-002 | Validate all structured CSV foreign keys and duplicate IDs | COMPLETED | All 14 structured CSV tables checked after MHA-EP-005: zero malformed rows, zero duplicate IDs, and zero broken foreign-key references across entity, relationship, source, episode, and claim tables (2026-12-03) |
 | QA-003 | Review claim classifications and confidence | QUEUED | Verify every claim against the source locator; preserve disputed/unknown states and avoid unsupported certainty |
 | QA-004 | Audit English localization and name variants | QUEUED | Keep Japanese source names primary until licensed official English form is confirmed |
 
