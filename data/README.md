@@ -41,7 +41,7 @@ The record_revision_archive.jsonl file points to reconciliation audit records. S
 
 The audit establishes official listing coverage for the numbered TV sequence No.1–170, using season archives and legacy archive pages. It records overlaps instead of double-counting them. Individual episode detail pages have not all been ingested. `No.170+1 More` and `I am a hero too` are separately listed and remain distinct from the 170 numbered episodes.
 
-The episode dataset currently has fourteen records: regular episodes No.1–8, No.96, No.112, No.113, No.121, No.138, and the separately classified post-finale No.170+1 More. No.2–5 were integrated in MHA-EP-001; No.6–7 in MHA-EP-002; No.8 in MHA-EP-003. Japanese original titles and Japan broadcast dates are retained. The newly ingested synopsis summaries are project translations/paraphrases, not official English copy.
+The episode dataset currently has nineteen records: regular episodes No.1–13, No.96, No.112, No.113, No.121, and No.138; plus the separately classified post-finale No.170+1 More special. MHA-EP-001 through MHA-EP-004 integrated No.2–13. Episode No.10's official-page date anomaly is documented in docs/CHANGE_HISTORY.md. Japanese original titles and Japan broadcast dates are retained; synopsis summaries are project translations/paraphrases, not official English copy.
 
 ## Population sequence
 
