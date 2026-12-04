@@ -224,3 +224,12 @@ The archive audit is a page-level coverage register. Each individual episode row
 - **Continuity:** all four are regular ANIME-TV episodes. No arc boundaries or character appearance links inferred.
 - **Audit:** all 14 structured CSV tables parsed after integration; zero malformed rows, zero duplicate IDs, and zero broken foreign keys.
 - **Next:** regular episode No.28 onward.
+
+
+## Post-MHA-EP-008 integrity audit QA-CSV-2026-12-03-06
+
+- **Scope:** all 14 structured CSV datasets after No.26–27 integration.
+- **Result:** 33 episode records, 72 source records, 134 claims, and 13 archive audit observations. Zero malformed rows, zero duplicate stable IDs, and zero broken foreign-key references.
+- **Cross-reference coverage:** claim subjects and source IDs, episode source IDs, relationship endpoints, and archive-audit source references all resolve.
+- **Empty catalogues:** arcs, locations, events, episode–arc links, and character appearances remain schema-only.
+- **Disposition:** QA-002 remains COMPLETED for this post-batch baseline; rerun after subsequent ingestion.
