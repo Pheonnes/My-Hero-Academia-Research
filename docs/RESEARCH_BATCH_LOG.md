@@ -60,5 +60,5 @@ This log records scoped research batches after integration and audit. It supplem
 - **Evidence:** Japanese source-native titles, Japan broadcast dates, and official Japanese synopses summarized in project English.
 - **Verification:** title/date claims VERIFIED with HIGH confidence; synopsis summaries are explicitly project translations/paraphrases, not official English copy.
 - **Limitations:** no English localized titles, arc boundaries, or character appearance links inferred.
-- **Audit:** source rows 59–60 repaired to ten columns; all records included in full post-batch integrity validation.
+- **Audit:** source rows 59–60 repaired to ten columns; all 14 structured CSV datasets validated after integration. Zero malformed rows, duplicate IDs, or broken foreign-key references.
 - **Next:** regular episode No.18 onward.
