@@ -139,3 +139,10 @@ The archive audit is a page-level coverage register. Each individual episode row
 - **Cross-reference checks:** all claim subject IDs resolve to a registered entity; all claim source IDs resolve; all episode source IDs resolve; relationship endpoints and referenced source/entity/event/episode/arc/location IDs resolve wherever rows are populated.
 - **Empty catalogues:** arcs, locations, events, episode–arc links, and character appearances remain schema-only. Their empty state is not counted as coverage completion.
 - **Disposition:** QA-002 marked COMPLETED for the current integrity baseline. Re-run after future ingestion batches.
+
+## Source-monitor audit update (2026-12-03)
+
+- Monitor runs #4 and #6 succeeded (2/2 source checks); #5 and #7 failed while rebasing monitor-state commits from stale event snapshots.
+- The workflow now uses a concurrency group and checks out latest main with full history before running. Run #8 was queued after this change; its outcome remains pending verification.
+- Two monitor change leads are present in data/research-monitor/change-log.jsonl and remain UNREVIEWED: official anime website event acdef41415764e409c70 and CBR event 7d8a8d508704c44d65ee. They are research leads only; no canon records changed from them.
+- No scheduled-triggered run has yet been verified.
