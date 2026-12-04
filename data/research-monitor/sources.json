@@ -103,13 +103,6 @@
       "priority": 9
     },
     {
-      "id": "fandom_episode_index",
-      "name": "My Hero Academia Wiki — episode index",
-      "url": "https://myheroacademia.fandom.com/wiki/Episodes",
-      "tier": "secondary",
-      "priority": 9
-    },
-    {
       "id": "fandom_all_for_one",
       "name": "My Hero Academia Wiki — All For One",
       "url": "https://myheroacademia.fandom.com/wiki/All_For_One",
