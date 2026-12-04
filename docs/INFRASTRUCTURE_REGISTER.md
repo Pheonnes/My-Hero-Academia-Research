@@ -34,11 +34,11 @@ A complete recursive listing of this project root returned exactly one item: the
 | Checks per run | Official anime website + one rotating secondary source |
 | Concurrency protection | Group mha-research-source-watch; cancel-in-progress false; workflow checks out latest main with full history before monitoring | Configured; latest-main checkout committed after stale-event-SHA rebase conflicts in runs #5 and #7 |
 | Baselines | Official anime website, CBR, and Screen Rant present in current state |
-| Latest inspected successful run | [Run #6](https://github.com/Pheonnes/My-Hero-Academia-Research/actions/runs/47256376366), push-triggered, success; log reports 2/2 checks succeeded and 1 content change detected |
-| Other successful runs | Runs #2, #3, #4, #6, #8, #12, #13, and #14 were push-triggered successes; #4, #6, #12, #13, and #14 reported content changes |
-| Failed runs | #1 initial non-fast-forward failure; #5 and #7 rebase conflicts while applying monitor-state commits created from stale event snapshots. The workflow now checks out latest main before running. Runs #9 and #11 failed at the source-check step because a rotation-slot variable was undefined; the script was corrected to use a 30-minute slot variable, and runs #12–#14 succeeded. |
+| Latest inspected successful run | [Run #14](https://github.com/Pheonnes/My-Hero-Academia-Research/actions/runs/47256621853), push-triggered, success; log reports 2/2 checks succeeded and 1 content change detected |
+| Other successful runs | Runs #2, #3, #4, #6, #8, #12, #13, and #14 were push-triggered successes; all eight are push events, not scheduled executions |
+| Failed runs | #1 initial non-fast-forward failure; #5, #7 and #9 failed during monitor-state rebases; #11 failed during source rotation because a slot variable was undefined. The script was corrected to use `quarter_hour_slot` with 900-second slots; runs #12–#14 succeeded. |
 | Access restriction | A configured Fandom episode-index source returned HTTP 403 and was excluded from rotation; no access restriction was bypassed |
-| Latest run after latest-main checkout change | [Run #8](https://github.com/Pheonnes/My-Hero-Academia-Research/actions/runs/47256468550), success; latest-main checkout passed |
+| Latest run after latest-main checkout change | [Run #14](https://github.com/Pheonnes/My-Hero-Academia-Research/actions/runs/47256621853), success; latest-main checkout and monitor commit passed |
 | Scheduled-run verification | Not yet observed in available run history; all inspected runs were push-triggered |
 | Semantic review | Manual research step; monitor events remain UNREVIEWED and are never canonical facts |
 
@@ -50,8 +50,8 @@ The monitor uses no paid API. The workflow has repository contents write permiss
 - Dropbox project root identity: VERIFIED.
 - Dropbox root recursive inventory: VERIFIED; contains only the foundation Paper document (revision 4).
 - GitHub-to-Dropbox evidence-file cross-references: NOT YET ESTABLISHED for individual claim evidence.
-- 15-minute schedule configuration: VERIFIED in workflow YAML.
-- Successful workflow execution: VERIFIED for two push-triggered runs.
+- 15-minute schedule configuration: VERIFIED in workflow YAML. The user's project instruction requested 30 minutes, which conflicts with the Universal Bootstrap default; the current deployment remains at 15 minutes pending clarification.
+- Successful workflow execution: VERIFIED for eight push-triggered runs (#2, #3, #4, #6, #8, #12, #13, #14); five failures and one cancellation are recorded.
 - Successful scheduled execution: PENDING.
 - Monitor source baselines: PARTIALLY ESTABLISHED (3 sources currently in state; source config contains additional rotating sources).
 - Full source/evidence archive: INCOMPLETE.
