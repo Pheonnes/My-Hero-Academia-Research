@@ -38,7 +38,7 @@
 - Official season archives now establish continuous numbered TV episode coverage from No.1 through No.170: Season 1–4/legacy archive listings cover 1–88; Season 5 covers 89–113; Season 6 covers 114–138; Season 7 covers 139–159; Final Season covers 160–170.
 - Legacy archive pages overlap some season-specific ranges; overlaps are retained as audit observations rather than counted as extra episodes.
 - The official site separately lists `No.170+1 More` and the short `I am a hero too`. They are not folded into the 170-numbered episode sequence.
-- Seventeen regular detail pages are represented as individual records: No.1–13, No.96, No.112, No.113, No.121, and No.138. The separately classified No.170+1 More special is the nineteenth record. Their Japanese titles and Japanese broadcast dates are source-backed. English title translations have not been asserted.
+- Eighteen regular detail pages are represented as individual records: No.1–13, No.96, No.112, No.113, No.121, and No.138. The separately classified No.170+1 More special is the nineteenth record. Their Japanese titles and Japanese broadcast dates are source-backed. English title translations have not been asserted.
 - Synopsis summaries for No.2–13 and No.96, No.112, No.113, No.121, and No.138 are concise project translations/paraphrases of the official Japanese synopses, explicitly marked as such in the records.
 - Episode detail coverage remains sparse: 19 episode records do not mean 170 episode pages have been researched.
 
@@ -108,7 +108,7 @@ The archive audit is a page-level coverage register. Each individual episode row
 
 - Duplicate stable IDs were detected in source, episode, and claim tables during concurrent early-season ingestion.
 - Duplicate rows were reconciled; alternative synopsis paraphrases for No.6 and No.7 were documented in [CHANGE_HISTORY.md](CHANGE_HISTORY.md), with the most complete source-aligned paraphrase retained.
-- Post-cleanup counts: 51 source rows, 14 episode rows, and 75 claim rows.
+- At the reconciliation checkpoint (before MHA-EP-004): 51 source rows, 14 episode rows, and 75 claim rows.
 - Validation result: no duplicate source, episode, or claim IDs; all claim and episode source references resolve to registered source IDs.
 
 
