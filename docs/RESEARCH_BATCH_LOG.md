@@ -206,3 +206,17 @@ This log records scoped research batches after integration and audit. It supplem
 - **Limitations:** no English localized titles, arc boundaries, or character appearance links inferred.
 - **Audit:** all 14 structured CSV datasets validated after integration. Zero malformed rows, duplicate IDs, or broken foreign-key references.
 - **Next:** regular episode No.42 onward.
+
+## MHA-EP-016 — Season 3 episode detail pages No.42–47
+
+- **Date:** 2026-12-04
+- **Objective:** EP-001 — regular episode detail metadata, Season 3 continuation.
+- **Status:** COMPLETED (batch scope only; parent EP-001 remains IN PROGRESS).
+- **Scope:** official episode detail pages No.42–47.
+- **Existing foundation checked:** episode, source and claim tables; the archive index already listed the range, but no individual records existed.
+- **Sources:** SRC-0087–SRC-0092; six official anime episode detail pages.
+- **Integrated records:** EP-S03-004–EP-S03-009; 6 episode rows, 6 source rows and 18 atomic claims (CLAIM-0177–CLAIM-0194).
+- **Evidence:** source-native Japanese titles, Japan broadcast dates, and official Japanese synopses summarized in project English.
+- **Verification:** title/date/synopsis claims are linked to official detail pages; synopsis text is explicitly a project translation/paraphrase, not official English copy.
+- **Limitations:** no English localized titles, arc boundaries, or character appearance links inferred. No claims added from secondary sources.
+- **Next:** regular episode No.48 onward.
