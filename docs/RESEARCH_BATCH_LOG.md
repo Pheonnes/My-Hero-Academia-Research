@@ -315,3 +315,19 @@ This log records scoped research batches after integration and audit. It supplem
 - **Limitations:** no arc boundaries, character appearance junctions, or Quirk event records inferred beyond synopsis evidence.
 - **Audit:** post-commit core-table validation passed: episodes.csv (89 records), sources.csv (128 records), claims.csv (302 records). All CSV row widths match their schemas; no duplicate IDs; all claim-to-source and claim-to-episode references resolve. Full 14-table validation remains pending.
 - **Next:** regular numbered episode No.84 onward (Season 4 episode 21).
+ 
+## MHA-EP-023 — Season 4 finale block, episode detail pages No.84–88
+
+- **Date:** 2026-12-03
+- **Objective:** EP-001 — official numbered episode metadata, Season 4 completion.
+- **Status:** COMPLETED (batch scope only; parent EP-001 remains IN PROGRESS).
+- **Scope:** official detail pages No.84–88 (Season 4 episodes 21–25).
+- **Existing foundation checked:** episode, source and claim tables; No.78–83 were the latest integrated records. Allocated the next unique episode, source and claim IDs.
+- **Sources:** SRC-0129–SRC-0133; five official anime episode detail pages.
+- **Integrated records:** EP-S04-021–EP-S04-025; 5 episode rows, 5 source rows and 15 atomic claims (CLAIM-0303–CLAIM-0317).
+- **Evidence:** source-native Japanese titles and Japan broadcast dates transcribed from official pages; synopsis summaries translated/paraphrased into English.
+- **English policy:** project English title translations are documented in episode notes; Japanese titles remain in original_title. No project translation is represented as a licensed official localization.
+- **Season transition:** No.88 is Season 4 episode 25; the next numbered episode, No.89, begins Season 5.
+- **Special handling:** No.88’s official synopsis is brief; the English summary is intentionally limited to what the official source states.
+- **Audit:** pending post-commit validation of core CSV widths, unique IDs and claim foreign keys; full 14-table validation remains pending.
+- **Next:** regular numbered episode No.89 onward (Season 5 episode 1).
