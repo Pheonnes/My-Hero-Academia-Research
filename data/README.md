@@ -19,14 +19,14 @@ This directory holds normalized catalogue records. Markdown documentation define
 |---|---:|---|
 | characters.csv | 21 | Partial character foundation |
 | quirks.csv | 19 | Partial Quirk catalogue |
-| episodes.csv | 2 | Episode 1 and post-finale special only |
-| episode_archive_audit.csv | 11 | Official archive page coverage observations; not an episode inventory |
+| episodes.csv | 7 | Episode 1, five detail-page records, and post-finale special |
+| episode_archive_audit.csv | 13 | Official archive page coverage observations |
 | arcs.csv | 0 | Schema only |
 | locations.csv | 0 | Schema only |
 | organizations.csv | 1 | U.A. High School |
 | events.csv | 0 | Schema only |
-| sources.csv | 37 | Official anime-site source register |
-| claims.csv | 44 | Evidence-backed claims |
+| sources.csv | 44 | Official anime-site source register |
+| claims.csv | 54 | Claim-level evidence rows |
 | character_quirk_links.csv | 20 | Character–Quirk relationships |
 | character_organization_links.csv | 20 | Class 1-A enrollment links |
 | episode_arc_links.csv | 0 | Schema only |
@@ -34,12 +34,14 @@ This directory holds normalized catalogue records. Markdown documentation define
 
 ## Episode archive audit
 
-`episode_archive_audit.csv` records official archive page coverage, observed regular-episode number ranges, overlaps, and separately listed short/special installments. It is a research-control table: a listed range does not imply that individual episode titles, broadcast dates, synopses, or detail pages have been fully audited. Missing ranges remain unresolved, not implicitly verified.
+The audit establishes official listing coverage for the numbered TV sequence No.1–170, using season archives and legacy archive pages. It records overlaps instead of double-counting them. Individual episode detail pages have not all been ingested. `No.170+1 More` and `I am a hero too` are separately listed and remain distinct from the 170 numbered episodes.
+
+The episode dataset currently has seven records: No.1; No.96, No.112, No.113, No.121, No.138; and the separately classified post-finale No.170+1 More. Japanese original titles and Japan broadcast dates are retained. The newly ingested synopsis summaries are project translations/paraphrases, not official English copy.
 
 ## Population sequence
 
-1. Validate source register and character seeds.
-2. Reconcile official episode archive coverage, then build individual episode records from their detail pages.
+1. Continue individual episode records in chronological batches from official detail pages.
+2. Audit all special, OVA, anime-original, recap, and film-related episode material separately.
 3. Populate Quirks and character–Quirk links from verified character and episode evidence.
 4. Add arcs and episode–arc links with explicit source attribution for boundaries.
 5. Populate locations, organizations, events, and their relationships.
