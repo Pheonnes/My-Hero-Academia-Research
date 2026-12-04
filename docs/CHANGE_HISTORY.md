@@ -37,3 +37,24 @@
 ### Integrity result
 
 After deduplication, verify unique IDs across all three files and confirm that every claim source ID resolves to `data/sources.csv`, and every episode source ID resolves to a registered source. Preserve the larger episode-ingestion objective as IN PROGRESS; this cleanup does not complete it.
+
+
+## 2026-12-03 — Episode No.10 official broadcast-date anomaly
+
+**Audit ID:** QA-EP10-DATE-2026-12-03-01  
+**Scope:** EP-S01-010 / No.10, official page SRC-0053, independent references SRC-0057 and SRC-0058.
+
+### Finding
+
+The official anime page for No.10 (https://heroaca.com/episodes/1st/ep10/) displays the broadcast date as 2019-06-05 while also labeling the weekday as Sunday. This is inconsistent with the series' Season 1 chronology and with two independent listings.
+
+### Independent cross-checks
+
+- Google Play's My Hero Academia TV catalogue lists No.10 as 6/5/16 (https://play.google.com/store/tv/show?id=ELnm67-5jYRDitE9aXwWgw; episode 10 listing around lines 143–148).
+- WEBザテレビジョン lists No.10 as 2016年6月5日 TBS (https://thetv.jp/program/0000896875/10/; lines 64–70 and 236–237).
+
+### Data treatment
+
+- EP-S01-010.air_date_japan is set to 2016-06-05, supported by the two independent listings.
+- CLAIM-0082 preserves the official page's displayed 2019-06-05 value as a source-display fact, not as the canonical broadcast date.
+- The episode notes and source reliability notes flag the official metadata anomaly. No silent correction or source overwrite was made.
