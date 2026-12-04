@@ -1,1 +1,21 @@
 character_organization_link_id,character_id,organization_id,membership_role,membership_status,start_event_id,end_event_id,continuity_class,source_ids,verification_state,record_status,notes
+COL-00001,CHAR-0001,ORG-0001,STUDENT,ENROLLED,,,ANIME-TV,SRC-0002;SRC-0011,PARTIALLY_VERIFIED,ACTIVE,Official anime character index places this character in U.A. High School Class 1-A
+COL-00002,CHAR-0003,ORG-0001,STUDENT,ENROLLED,,,ANIME-TV,SRC-0003;SRC-0011,PARTIALLY_VERIFIED,ACTIVE,Official anime character index places this character in U.A. High School Class 1-A
+COL-00003,CHAR-0004,ORG-0001,STUDENT,ENROLLED,,,ANIME-TV,SRC-0004;SRC-0011,PARTIALLY_VERIFIED,ACTIVE,Official anime character index places this character in U.A. High School Class 1-A
+COL-00004,CHAR-0005,ORG-0001,STUDENT,ENROLLED,,,ANIME-TV,SRC-0006;SRC-0011,PARTIALLY_VERIFIED,ACTIVE,Official anime character index places this character in U.A. High School Class 1-A
+COL-00005,CHAR-0006,ORG-0001,STUDENT,ENROLLED,,,ANIME-TV,SRC-0005;SRC-0011,PARTIALLY_VERIFIED,ACTIVE,Official anime character index places this character in U.A. High School Class 1-A
+COL-00006,CHAR-0007,ORG-0001,STUDENT,ENROLLED,,,ANIME-TV,SRC-0012;SRC-0011,PARTIALLY_VERIFIED,ACTIVE,Official anime character index places this character in U.A. High School Class 1-A
+COL-00007,CHAR-0008,ORG-0001,STUDENT,ENROLLED,,,ANIME-TV,SRC-0013;SRC-0011,PARTIALLY_VERIFIED,ACTIVE,Official anime character index places this character in U.A. High School Class 1-A
+COL-00008,CHAR-0009,ORG-0001,STUDENT,ENROLLED,,,ANIME-TV,SRC-0014;SRC-0011,PARTIALLY_VERIFIED,ACTIVE,Official anime character index places this character in U.A. High School Class 1-A
+COL-00009,CHAR-0010,ORG-0001,STUDENT,ENROLLED,,,ANIME-TV,SRC-0015;SRC-0011,PARTIALLY_VERIFIED,ACTIVE,Official anime character index places this character in U.A. High School Class 1-A
+COL-00010,CHAR-0011,ORG-0001,STUDENT,ENROLLED,,,ANIME-TV,SRC-0016;SRC-0011,PARTIALLY_VERIFIED,ACTIVE,Official anime character index places this character in U.A. High School Class 1-A
+COL-00011,CHAR-0012,ORG-0001,STUDENT,ENROLLED,,,ANIME-TV,SRC-0017;SRC-0011,PARTIALLY_VERIFIED,ACTIVE,Official anime character index places this character in U.A. High School Class 1-A
+COL-00012,CHAR-0013,ORG-0001,STUDENT,ENROLLED,,,ANIME-TV,SRC-0018;SRC-0011,PARTIALLY_VERIFIED,ACTIVE,Official anime character index places this character in U.A. High School Class 1-A
+COL-00013,CHAR-0014,ORG-0001,STUDENT,ENROLLED,,,ANIME-TV,SRC-0019;SRC-0011,PARTIALLY_VERIFIED,ACTIVE,Official anime character index places this character in U.A. High School Class 1-A
+COL-00014,CHAR-0015,ORG-0001,STUDENT,ENROLLED,,,ANIME-TV,SRC-0020;SRC-0011,PARTIALLY_VERIFIED,ACTIVE,Official anime character index places this character in U.A. High School Class 1-A
+COL-00015,CHAR-0016,ORG-0001,STUDENT,ENROLLED,,,ANIME-TV,SRC-0021;SRC-0011,PARTIALLY_VERIFIED,ACTIVE,Official anime character index places this character in U.A. High School Class 1-A
+COL-00016,CHAR-0017,ORG-0001,STUDENT,ENROLLED,,,ANIME-TV,SRC-0022;SRC-0011,PARTIALLY_VERIFIED,ACTIVE,Official anime character index places this character in U.A. High School Class 1-A
+COL-00017,CHAR-0018,ORG-0001,STUDENT,ENROLLED,,,ANIME-TV,SRC-0023;SRC-0011,PARTIALLY_VERIFIED,ACTIVE,Official anime character index places this character in U.A. High School Class 1-A
+COL-00018,CHAR-0019,ORG-0001,STUDENT,ENROLLED,,,ANIME-TV,SRC-0011;SRC-0011,PARTIALLY_VERIFIED,ACTIVE,Official anime character index places this character in U.A. High School Class 1-A
+COL-00019,CHAR-0020,ORG-0001,STUDENT,ENROLLED,,,ANIME-TV,SRC-0024;SRC-0011,PARTIALLY_VERIFIED,ACTIVE,Official anime character index places this character in U.A. High School Class 1-A
+COL-00020,CHAR-0021,ORG-0001,STUDENT,ENROLLED,,,ANIME-TV,SRC-0025;SRC-0011,PARTIALLY_VERIFIED,ACTIVE,Official anime character index places this character in U.A. High School Class 1-A
