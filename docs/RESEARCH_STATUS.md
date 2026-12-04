@@ -18,10 +18,10 @@
 
 | File | Records | Current state |
 |---|---:|---|
-| `data/sources.csv` | 60 | Official anime-site and independent metadata sources registered |
+| `data/sources.csv` | 62 | Official anime-site and independent metadata sources registered |
 | `data/episode_archive_audit.csv` | 13 | Official archive coverage observations |
-| `data/episodes.csv` | 21 | Episodes 1–15, 96, 112, 113, 121, 138, and post-finale special |
-| `data/claims.csv` | 98 | Claim-level evidence rows |
+| `data/episodes.csv` | 23 | Episodes 1–17, 96, 112, 113, 121, 138, and post-finale special |
+| `data/claims.csv` | 104 | Claim-level evidence rows |
 | `data/characters.csv` | 21 | 20 Class 1-A students plus All Might; partially verified |
 | `data/quirks.csv` | 19 | One For All plus 18 named Quirk records |
 | `data/organizations.csv` | 1 | U.A. High School foundation record |
@@ -155,16 +155,11 @@ The archive audit is a page-level coverage register. Each individual episode row
 - No scheduled-triggered run has yet been verified.
 
 
-## Research batch MHA-EP-005 (2026-12-03)
 
-- **Scope:** official Season 2 detail pages for regular episodes No.14–15.
-- **Existing records checked:** episode, source, and claim registries; next IDs confirmed as EP-S02-001–002, SRC-0059–0060, and CLAIM-0093–0098.
-- **Findings integrated:** two episode rows, two official source rows, and six atomic claims (native Japanese title, Japan broadcast date, and project-translated synopsis summary per episode).
-- **Source locators:** official pages https://heroaca.com/episodes/2nd/ep14/ and https://heroaca.com/episodes/2nd/ep15/; title/date at lines 39–41 and synopsis at line 47.
-- **Verification:** Japanese titles and dates verified against official pages; summaries are project translations/paraphrases, not official English copy.
-- **Continuity:** both are regular ANIME-TV episodes, Season 2. No arc or character-appearance links inferred.
-- **Audit:** all 14 structured CSV tables parsed; zero duplicate IDs, malformed rows, or broken foreign keys after integration.
+## Research batch MHA-EP-005 — interim checkpoint (2026-12-03)
 
+- Initial integration covered No.14–15; the final batch was expanded to include No.16–17 after the next two official pages were audited.
+- The complete No.14–17 scope, repaired source rows, and final record counts are documented in the later MHA-EP-005 section and docs/RESEARCH_BATCH_LOG.md.
 
 ## Research batch MHA-EP-005 (2026-12-03)
 
