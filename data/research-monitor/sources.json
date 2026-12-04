@@ -1,0 +1,155 @@
+{
+  "policy": {
+    "user_agent": "ResearchSourceMonitor/1.0 (+https://github.com/Pheonnes/My-Hero-Academia-Research)",
+    "request_timeout_seconds": 20
+  },
+  "sources": [
+    {
+      "id": "official_anime_site",
+      "name": "Official My Hero Academia anime website",
+      "url": "https://heroaca.com/",
+      "tier": "primary",
+      "priority": 1
+    },
+    {
+      "id": "official_episode_archive_s5",
+      "name": "Official anime episode archive — Season 5",
+      "url": "https://heroaca.com/episodes/5th/",
+      "tier": "secondary",
+      "priority": 1
+    },
+    {
+      "id": "bones_movie4",
+      "name": "BONES — You're Next production page",
+      "url": "https://bones.co.jp/work/heroaca-movie4",
+      "tier": "secondary",
+      "priority": 2
+    },
+    {
+      "id": "viz_manga",
+      "name": "VIZ official My Hero Academia manga page",
+      "url": "https://www.viz.com/my-hero-academia",
+      "tier": "secondary",
+      "priority": 2
+    },
+    {
+      "id": "viz_manga_catalogue",
+      "name": "VIZ official manga catalogue",
+      "url": "https://www.viz.com/manga-books/manga/my-hero-academia/all",
+      "tier": "secondary",
+      "priority": 2
+    },
+    {
+      "id": "viz_shonen_jump",
+      "name": "VIZ / Shonen Jump chapter page",
+      "url": "https://www.viz.com/shonenjump/chapters/my-hero-academia",
+      "tier": "secondary",
+      "priority": 2
+    },
+    {
+      "id": "crunchyroll_final_season",
+      "name": "Crunchyroll final-season announcement",
+      "url": "https://www.crunchyroll.com/news/latest/2025/3/22/my-hero-academia-final-season-october-2025-teaser-trailer-visual-stream-crunchyroll",
+      "tier": "secondary",
+      "priority": 3
+    },
+    {
+      "id": "crunchyroll_character_encyclopedia",
+      "name": "Crunchyroll character encyclopedia announcement",
+      "url": "https://www.crunchyroll.com/news/latest/2026/2/3/my-hero-academia-character-encyclopedia-launches",
+      "tier": "secondary",
+      "priority": 3
+    },
+    {
+      "id": "ann_encyclopedia",
+      "name": "Anime News Network Encyclopedia",
+      "url": "https://www.animenewsnetwork.com/encyclopedia/anime.php?id=33714",
+      "tier": "secondary",
+      "priority": 4
+    },
+    {
+      "id": "tmdb",
+      "name": "TMDB — My Hero Academia",
+      "url": "https://www.themoviedb.org/tv/65930",
+      "tier": "secondary",
+      "priority": 5
+    },
+    {
+      "id": "thetvdb",
+      "name": "TheTVDB — My Hero Academia",
+      "url": "https://thetvdb.com/series/my-hero-academia",
+      "tier": "secondary",
+      "priority": 5
+    },
+    {
+      "id": "wikipedia_episodes",
+      "name": "Wikipedia episode list — discovery reference",
+      "url": "https://en.wikipedia.org/wiki/List_of_My_Hero_Academia_episodes",
+      "tier": "secondary",
+      "priority": 8
+    },
+    {
+      "id": "wikipedia_characters",
+      "name": "Wikipedia character list — discovery reference",
+      "url": "https://en.wikipedia.org/wiki/List_of_My_Hero_Academia_characters",
+      "tier": "secondary",
+      "priority": 8
+    },
+    {
+      "id": "fandom_character_index",
+      "name": "My Hero Academia Wiki — character index",
+      "url": "https://myheroacademia.fandom.com/wiki/List_of_Characters",
+      "tier": "secondary",
+      "priority": 9
+    },
+    {
+      "id": "fandom_episode_index",
+      "name": "My Hero Academia Wiki — episode index",
+      "url": "https://myheroacademia.fandom.com/wiki/Episodes",
+      "tier": "secondary",
+      "priority": 9
+    },
+    {
+      "id": "fandom_all_for_one",
+      "name": "My Hero Academia Wiki — All For One",
+      "url": "https://myheroacademia.fandom.com/wiki/All_For_One",
+      "tier": "secondary",
+      "priority": 9
+    },
+    {
+      "id": "fandom_tomura",
+      "name": "My Hero Academia Wiki — Tomura Shigaraki",
+      "url": "https://myheroacademia.fandom.com/wiki/Tomura_Shigaraki",
+      "tier": "secondary",
+      "priority": 9
+    },
+    {
+      "id": "crunchyroll_news",
+      "name": "Crunchyroll News",
+      "url": "https://www.crunchyroll.com/news",
+      "tier": "secondary",
+      "priority": 4
+    },
+    {
+      "id": "ann_news",
+      "name": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/",
+      "tier": "secondary",
+      "priority": 4
+    },
+    {
+      "id": "cbr",
+      "name": "CBR — discovery and commentary",
+      "url": "https://www.cbr.com/",
+      "tier": "secondary",
+      "priority": 10
+    },
+    {
+      "id": "screenrant",
+      "name": "Screen Rant — discovery and commentary",
+      "url": "https://screenrant.com/",
+      "tier": "secondary",
+      "priority": 10
+    }
+  ]
+}
