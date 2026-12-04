@@ -17,3 +17,17 @@ This log records scoped research batches after integration and audit. It supplem
 - **Audit:** 17-column episode CSV, 10-column source CSV, and 11-column claims CSV shape checked; IDs unique; new episode source IDs resolve; new claim subject and source IDs resolve.
 - **Limitations:** no English title localization asserted; no arcs or character appearance links inferred from synopses.
 - **Next:** continue Season 1 episodes No.6–13; then proceed to Season 2 in numeric order.
+
+
+## MHA-EP-002 — Season 1 episode detail pages No.6–7
+
+- **Date:** 2026-12-03
+- **Objective:** EP-001 — regular episode detail metadata, Season 1 continuation.
+- **Status:** COMPLETED (batch scope only; parent EP-001 remains IN PROGRESS).
+- **Scope:** official detail pages for TV episodes No.6 and No.7.
+- **Sources:** SRC-0049–SRC-0050; official URLs and exact locators are recorded in data/sources.csv.
+- **Integrated records:** EP-S01-006–EP-S01-007; 2 episode rows, 2 source rows, and 6 claim rows (CLAIM-0067–CLAIM-0072).
+- **Evidence:** Japanese source-native titles, Japan broadcast dates, and official Japanese synopses summarized in project English.
+- **Verification:** title/date and source-grounded synopsis summaries marked VERIFIED; English title localization not asserted.
+- **Reconciliation:** duplicate second-ingestion variants for these IDs were reconciled under QA-DUP-2026-12-03-01. Alternative synopsis paraphrases are documented in docs/CHANGE_HISTORY.md; one canonical row per stable ID remains.
+- **Next:** Season 1 episodes No.8–13 (No.8 subsequently completed in MHA-EP-003).
