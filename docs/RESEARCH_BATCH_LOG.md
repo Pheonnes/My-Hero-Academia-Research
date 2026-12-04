@@ -235,3 +235,18 @@ This log records scoped research batches after integration and audit. It supplem
 - **Limitations:** no English localized titles, arc boundaries, or character appearance links inferred. No secondary-source claims added.
 - **Audit:** CSV structure, unique IDs and claim foreign-key references validated after integration.
 - **Next:** regular episode No.54 onward.
+
+## MHA-EP-018 — Season 3 episode detail pages No.54–59
+
+- **Date:** 2026-12-04
+- **Objective:** EP-001 — regular numbered episode detail metadata, Season 3 continuation.
+- **Status:** COMPLETED (batch scope only; parent EP-001 remains IN PROGRESS).
+- **Scope:** official episode detail pages No.54–59.
+- **Existing foundation checked:** episode, source and claim tables; No.48–53 were the latest integrated numbered episodes.
+- **Sources:** SRC-0099–SRC-0104; six official anime episode detail pages. Japanese heading, Japan broadcast date and synopsis were checked at the page-level locators recorded in sources.csv.
+- **Integrated records:** EP-S03-016–EP-S03-021; 6 episode rows, 6 source rows and 18 atomic claims (CLAIM-0213–CLAIM-0230).
+- **Special handling:** official No.58 is explicitly identified as a movie-linked special; it remains in the official overall numbering, with episode_format SPECIAL_TV rather than being silently treated as an ordinary episode.
+- **Verification:** source-native Japanese titles and broadcast dates are transcribed; synopsis text is explicitly a project translation/paraphrase, not official English copy.
+- **Limitations:** no English localized titles, arc boundaries, or character appearance links inferred. No secondary-source claims added.
+- **Audit:** CSV structure, unique IDs and claim foreign-key references validated after integration.
+- **Next:** regular numbered episode No.60 onward.
