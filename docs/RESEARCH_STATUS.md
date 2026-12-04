@@ -20,7 +20,7 @@
 |---|---:|---|
 | `data/sources.csv` | 50 | Official anime-site sources registered |
 | `data/episode_archive_audit.csv` | 13 | Official archive coverage observations |
-| `data/episodes.csv` | 11 | Episodes 1–5, 96, 112, 113, 121, 138, and post-finale special |
+| `data/episodes.csv` | 13 | Episodes 1–7, 96, 112, 113, 121, 138, and post-finale special |
 | `data/claims.csv` | 72 | Claim-level evidence rows |
 | `data/characters.csv` | 21 | 20 Class 1-A students plus All Might; partially verified |
 | `data/quirks.csv` | 19 | One For All plus 18 named Quirk records |
@@ -38,9 +38,9 @@
 - Official season archives now establish continuous numbered TV episode coverage from No.1 through No.170: Season 1–4/legacy archive listings cover 1–88; Season 5 covers 89–113; Season 6 covers 114–138; Season 7 covers 139–159; Final Season covers 160–170.
 - Legacy archive pages overlap some season-specific ranges; overlaps are retained as audit observations rather than counted as extra episodes.
 - The official site separately lists `No.170+1 More` and the short `I am a hero too`. They are not folded into the 170-numbered episode sequence.
-- Nine regular detail pages have been ingested as individual records: No.1–7, No.96, No.112, No.113, No.121, and No.138. The separately classified No.170+1 More special is the eleventh record. Their Japanese titles and Japanese broadcast dates are source-backed. English title translations have not been asserted.
-- Synopsis text in these five rows is a concise project translation/paraphrase of the official Japanese synopsis, explicitly marked as such in each record.
-- Episode detail coverage remains sparse: 12 episode records do not mean 170 episode pages have been researched.
+- Twelve regular detail pages have been ingested as individual records: No.1–7, No.96, No.112, No.113, No.121, and No.138. The separately classified No.170+1 More special is the thirteenth record. Their Japanese titles and Japanese broadcast dates are source-backed. English title translations have not been asserted.
+- Synopsis summaries for No.2–7 and No.96, No.112, No.113, No.121, and No.138 are concise project translations/paraphrases of the official Japanese synopses, explicitly marked as such in the records.
+- Episode detail coverage remains sparse: 13 episode records do not mean 170 episode pages have been researched.
 
 ## Validation and quality boundaries
 
@@ -70,7 +70,7 @@ The archive audit is a page-level coverage register. Each individual episode row
 - Canonical structured knowledge remains this GitHub repository; the existing Dropbox root `/My Hero Academia Research` is the supporting evidence archive. Its existing Paper foundation document was read at revision 4 and remains preserved as a supporting overview.
 - Added [Research Governance](RESEARCH_GOVERNANCE.md), [Infrastructure Register](INFRASTRUCTURE_REGISTER.md), and [Research Queue](RESEARCH_QUEUE.md).
 - Monitor configuration confirms cron `17,47 * * * *` and manual dispatch. Workflow runs #2 and #3 succeeded on push events; run #1 failed during initial setup. Run #3 logs confirm 2/2 source checks succeeded (official site HTTP 304; CBR baseline) and the monitor-state commit was pushed. No scheduled-triggered run had yet been observed at the time of this update.
-- Dropbox was inspected but not modified. No paid service or TinyFish was used.
+- Dropbox was recursively inspected and the Paper foundation document read at revision 4; no Dropbox content was modified. No paid service or TinyFish was used.
 
 
 ## Research batch MHA-EP-001 (2026-12-03)
@@ -82,3 +82,14 @@ The archive audit is a page-level coverage register. Each individual episode row
 - **Verification:** Japanese titles and broadcast dates directly supported by official pages; synopsis summaries are explicitly labeled project translations/paraphrases, not official English text.
 - **Continuity:** all four are regular ANIME-TV episodes; no arc assignment or character-appearance links inferred.
 - **Audit:** CSV shape, stable IDs, and source/episode foreign keys checked before commit. Batch scope integrated; larger EP-001 objective remains IN PROGRESS.
+
+
+## Research batch MHA-EP-002 (2026-12-03)
+
+- **Scope:** official Season 1 detail pages for regular episodes No.6–7.
+- **Existing records checked:** episode, source, and claim registries; next available IDs confirmed as EP-S01-006–007, SRC-0049–0050, and CLAIM-0067–0072.
+- **Findings integrated:** two episode rows, two official source rows, and six atomic claims (native Japanese title, Japan broadcast date, and project-translated synopsis summary per episode).
+- **Source locators:** official episode pages for No.6–7, each with title/date at lines 39–41 and synopsis at line 47.
+- **Verification:** Japanese titles and broadcast dates directly supported by official pages; synopsis summaries are explicitly labeled project translations/paraphrases, not official English text.
+- **Continuity:** both are regular ANIME-TV episodes; no arc assignment or character-appearance links inferred.
+- **Audit:** IDs and source/episode foreign keys checked; each CSV update was fetched again after commit and verified. Larger EP-001 objective remains IN PROGRESS.
