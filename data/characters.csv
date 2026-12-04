@@ -1,7 +1,7 @@
 character_id,name_primary,name_native,aliases,first_appearance_id,character_status,continuity_class,record_status,verification_status,source_ids,notes
 CHAR-0001,Izuku Midoriya,緑谷出久,Deku,,,ANIME-TV,ACTIVE,PARTIALLY_VERIFIED,SRC-0002,"Official profile confirms name; Quirk history is summarized separately in claims and Quirk links; episode appearance locator not yet audited"
-CHAR-0002,Toshinori Yagi,八木俊典,All Might,,,ANIME-TV,ACTIVE,PARTIALLY_VERIFIED,SRC-0007,"Official profile is filed under hero identity All Might; civil name association requires separate identity-source audit; do not treat alias as second person"
-CHAR-0003,Katsuki Bakugo,爆豪勝己,,,ANIME-TV,ACTIVE,PARTIALLY_VERIFIED,SRC-0003,"Official profile confirms native name and Quirk; episode appearance locator not yet audited"
-CHAR-0004,Ochaco Uraraka,麗日お茶子,,,ANIME-TV,ACTIVE,PARTIALLY_VERIFIED,SRC-0004,"Official profile confirms native name and Quirk; episode appearance locator not yet audited"
-CHAR-0005,Shoto Todoroki,轟焦凍,,,ANIME-TV,ACTIVE,PARTIALLY_VERIFIED,SRC-0006,"Official profile confirms native name and Quirk; episode appearance locator not yet audited"
-CHAR-0006,Tenya Iida,飯田天哉,,,ANIME-TV,ACTIVE,PARTIALLY_VERIFIED,SRC-0005,"Official profile confirms native name and Quirk; episode appearance locator not yet audited"
+CHAR-0002,Toshinori Yagi,八木俊典,All Might,,,,ANIME-TV,ACTIVE,PARTIALLY_VERIFIED,SRC-0007,"Official profile is filed under hero identity All Might; civil name association requires separate identity-source audit; do not treat alias as second person"
+CHAR-0003,Katsuki Bakugo,爆豪勝己,,,,ANIME-TV,ACTIVE,PARTIALLY_VERIFIED,SRC-0003,"Official profile confirms native name and Quirk; episode appearance locator not yet audited"
+CHAR-0004,Ochaco Uraraka,麗日お茶子,,,,ANIME-TV,ACTIVE,PARTIALLY_VERIFIED,SRC-0004,"Official profile confirms native name and Quirk; episode appearance locator not yet audited"
+CHAR-0005,Shoto Todoroki,轟焦凍,,,,ANIME-TV,ACTIVE,PARTIALLY_VERIFIED,SRC-0006,"Official profile confirms native name and Quirk; episode appearance locator not yet audited"
+CHAR-0006,Tenya Iida,飯田天哉,,,,ANIME-TV,ACTIVE,PARTIALLY_VERIFIED,SRC-0005,"Official profile confirms native name and Quirk; episode appearance locator not yet audited"
