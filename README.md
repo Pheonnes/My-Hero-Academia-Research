@@ -15,7 +15,7 @@ GitHub is the sole canonical home for finalized project knowledge. The existing 
 
 ## Automation
 
-The [15-minute research source monitor](data/research-monitor/README.md) tracks changes to configured primary and secondary sources. Detected changes are unreviewed leads and are not automatically treated as canon. Schedule configuration and successful workflow executions are tracked separately in [Infrastructure Register](docs/INFRASTRUCTURE_REGISTER.md).
+The [30-minute research source monitor](data/research-monitor/README.md) tracks changes to configured primary and secondary sources. Detected changes are unreviewed leads and are not automatically treated as canon. Schedule configuration and successful workflow executions are tracked separately in [Infrastructure Register](docs/INFRASTRUCTURE_REGISTER.md).
 
 ## Source-of-truth rules
 
