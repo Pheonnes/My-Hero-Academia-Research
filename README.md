@@ -7,9 +7,15 @@
 
 Build a durable, queryable, evidence-backed reference database for the *My Hero Academia* universe. The database should support reliable retrieval and cross-reference of characters, Quirks, Quirk histories, episodes, arcs, locations, organizations, relationships, events, and source evidence.
 
+## Governance and infrastructure
+
+This project adopts the [Universal Research Governance Protocol](https://github.com/Pheonnes/universal-research-governance/blob/main/UNIVERSAL-RESEARCH-GOVERNANCE-PROTOCOL.md) without replacing its anime-first continuity, entity model, or evidence rules. See [Research Governance](docs/RESEARCH_GOVERNANCE.md), [Infrastructure Register](docs/INFRASTRUCTURE_REGISTER.md), and [Research Queue](docs/RESEARCH_QUEUE.md).
+
+GitHub is the sole canonical home for finalized project knowledge. The existing Dropbox project root is the supporting evidence archive; it is not a competing database.
+
 ## Automation
 
-The [30-minute research source monitor](data/research-monitor/README.md) tracks changes to configured primary and secondary sources. Detected changes are unreviewed leads and are not automatically treated as canon.
+The [30-minute research source monitor](data/research-monitor/README.md) tracks changes to configured primary and secondary sources. Detected changes are unreviewed leads and are not automatically treated as canon. Schedule configuration and successful workflow executions are tracked separately in [Infrastructure Register](docs/INFRASTRUCTURE_REGISTER.md).
 
 ## Source-of-truth rules
 
