@@ -28,14 +28,14 @@
 | Relationship model | docs/RELATIONSHIP_MODEL.md | Foundation created |
 | Characters | data/characters.csv | 21 records; partially verified |
 | Quirks | data/quirks.csv | 19 records; partially verified |
-| Episodes | data/episodes.csv | 11 records; incomplete |
+| Episodes | data/episodes.csv | 12 records; incomplete |
 | Episode archive audit | data/episode_archive_audit.csv | 13 archive coverage observations |
 | Arcs | data/arcs.csv | Header/schema only |
 | Locations | data/locations.csv | Header/schema only |
 | Organizations | data/organizations.csv | 1 U.A. High School record |
 | Events/timeline | data/events.csv | Header/schema only |
-| Sources | data/sources.csv | 48 source records |
-| Claims | data/claims.csv | 66 claim-level evidence rows |
+| Sources | data/sources.csv | 50 source records |
+| Claims | data/claims.csv | 72 claim-level evidence rows |
 | Character–Quirk links | data/character_quirk_links.csv | 20 links |
 | Character–organization links | data/character_organization_links.csv | 20 Class 1-A to U.A. links |
 | Episode–arc links | data/episode_arc_links.csv | Header/schema only |
