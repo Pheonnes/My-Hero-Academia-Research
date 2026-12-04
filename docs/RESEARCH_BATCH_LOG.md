@@ -331,3 +331,14 @@ This log records scoped research batches after integration and audit. It supplem
 - **Special handling:** No.88’s official synopsis is brief; the English summary is intentionally limited to what the official source states.
 - **Audit:** post-commit core-table validation passed: episodes.csv (94 records), sources.csv (133 records), claims.csv (317 records). All CSV row widths match their schemas; no duplicate IDs; all claim-to-source and claim-to-episode references resolve. Full 14-table validation remains pending.
 - **Next:** regular numbered episode No.89 onward (Season 5 episode 1).
+
+## QA-002 — Full structured-data integrity audit
+
+- **Date:** 2026-12-03
+- **Objective:** Validate all 14 structured CSV datasets for schema consistency, duplicate primary IDs and configured foreign-key integrity.
+- **Status:** COMPLETED (technical validation only; dataset coverage remains incomplete).
+- **Tables checked:** arcs.csv, character_appearances.csv, character_organization_links.csv, character_quirk_links.csv, characters.csv, claims.csv, episode_arc_links.csv, episode_archive_audit.csv, episodes.csv, events.csv, locations.csv, organizations.csv, quirks.csv and sources.csv.
+- **Counts:** 94 episode records; 133 source records; 317 claims; 21 characters; 19 Quirks; 20 character-organization links; 20 character-Quirk links; 13 episode archive audit rows; 1 organization.
+- **Result:** all row widths match their table headers; no duplicate primary IDs; no missing configured foreign keys; all claim subjects resolve to known records; all claim source references resolve.
+- **Coverage gaps:** arcs.csv, character_appearances.csv, episode_arc_links.csv, events.csv and locations.csv contain zero data rows. The current organization, character, Quirk and relationship catalogues are also partial. Structural integrity does not imply canon coverage completeness.
+- **Next:** continue episode ingestion at No.89 (Season 5 episode 1), then prioritize arc, location, event and organization population with source-backed records.
