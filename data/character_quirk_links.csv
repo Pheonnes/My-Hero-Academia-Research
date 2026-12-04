@@ -1,1 +1,7 @@
 character_quirk_link_id,character_id,quirk_id,relationship_type,valid_from_event_id,valid_to_event_id,continuity_class,source_ids,verification_state,record_status,notes
+CQL-0001,CHAR-0001,QUIRK-0001,INHERITED,,,ANIME-TV,SRC-0002;SRC-0008,PARTIALLY_VERIFIED,ACTIVE,"Official profile states Midoriya inherited One For All from All Might; profile also states he was born Quirkless and is Quirkless again eight years after U.A. graduation"
+CQL-0002,CHAR-0002,QUIRK-0001,INHERITED,,,ANIME-TV,SRC-0007;SRC-0008,PARTIALLY_VERIFIED,ACTIVE,"Official profile identifies All Might as the eighth holder of One For All"
+CQL-0003,CHAR-0003,QUIRK-0002,NATIVE_USER,,,ANIME-TV,SRC-0003,PARTIALLY_VERIFIED,ACTIVE,"Official profile identifies Explosion as Bakugo's Quirk"
+CQL-0004,CHAR-0004,QUIRK-0003,NATIVE_USER,,,ANIME-TV,SRC-0004,PARTIALLY_VERIFIED,ACTIVE,"Official profile identifies Zero Gravity as Uraraka's Quirk"
+CQL-0005,CHAR-0005,QUIRK-0005,NATIVE_USER,,,ANIME-TV,SRC-0006,PARTIALLY_VERIFIED,ACTIVE,"Official profile identifies Half-Cold Half-Hot as Todoroki's Quirk"
+CQL-0006,CHAR-0006,QUIRK-0004,NATIVE_USER,,,ANIME-TV,SRC-0005,PARTIALLY_VERIFIED,ACTIVE,"Official profile identifies Engine as Iida's Quirk"
