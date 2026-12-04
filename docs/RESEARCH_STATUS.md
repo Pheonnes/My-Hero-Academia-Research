@@ -18,10 +18,10 @@
 
 | File | Records | Current state |
 |---|---:|---|
-| `data/sources.csv` | 51 | Official anime-site sources registered |
+| `data/sources.csv` | 58 | Official anime-site and independent metadata sources registered |
 | `data/episode_archive_audit.csv` | 13 | Official archive coverage observations |
-| `data/episodes.csv` | 14 | Episodes 1–8, 96, 112, 113, 121, 138, and post-finale special |
-| `data/claims.csv` | 75 | Claim-level evidence rows |
+| `data/episodes.csv` | 19 | Episodes 1–13, 96, 112, 113, 121, 138, and post-finale special |
+| `data/claims.csv` | 92 | Claim-level evidence rows |
 | `data/characters.csv` | 21 | 20 Class 1-A students plus All Might; partially verified |
 | `data/quirks.csv` | 19 | One For All plus 18 named Quirk records |
 | `data/organizations.csv` | 1 | U.A. High School foundation record |
@@ -38,9 +38,9 @@
 - Official season archives now establish continuous numbered TV episode coverage from No.1 through No.170: Season 1–4/legacy archive listings cover 1–88; Season 5 covers 89–113; Season 6 covers 114–138; Season 7 covers 139–159; Final Season covers 160–170.
 - Legacy archive pages overlap some season-specific ranges; overlaps are retained as audit observations rather than counted as extra episodes.
 - The official site separately lists `No.170+1 More` and the short `I am a hero too`. They are not folded into the 170-numbered episode sequence.
-- Thirteen regular detail pages are represented as individual records: No.1–8, No.96, No.112, No.113, No.121, and No.138. The separately classified No.170+1 More special is the fourteenth record. Their Japanese titles and Japanese broadcast dates are source-backed. English title translations have not been asserted.
-- Synopsis summaries for No.2–8 and No.96, No.112, No.113, No.121, and No.138 are concise project translations/paraphrases of the official Japanese synopses, explicitly marked as such in the records.
-- Episode detail coverage remains sparse: 14 episode records do not mean 170 episode pages have been researched.
+- Seventeen regular detail pages are represented as individual records: No.1–13, No.96, No.112, No.113, No.121, and No.138. The separately classified No.170+1 More special is the nineteenth record. Their Japanese titles and Japanese broadcast dates are source-backed. English title translations have not been asserted.
+- Synopsis summaries for No.2–13 and No.96, No.112, No.113, No.121, and No.138 are concise project translations/paraphrases of the official Japanese synopses, explicitly marked as such in the records.
+- Episode detail coverage remains sparse: 19 episode records do not mean 170 episode pages have been researched.
 
 ## Validation and quality boundaries
 
@@ -119,3 +119,14 @@ The archive audit is a page-level coverage register. Each individual episode row
 - **Verification:** the official page confirms the native title `スタートライン、爆豪の。`, Japan broadcast date 2016-05-22, and the synopsis events summarized in the record. The summary remains a project translation/paraphrase, not official English copy.
 - **Integration:** no duplicate episode/source/claim rows were added; existing IDs and references were retained.
 - **Audit:** official page evidence independently checked; episode/source/claim relationship remains valid.
+
+
+## Research batch MHA-EP-004 (2026-12-03)
+
+- **Scope:** official Season 1 detail pages for regular episodes No.9–13.
+- **Existing records checked:** episode, source, and claim registries; next IDs confirmed as EP-S01-009–013, SRC-0052–0058, and CLAIM-0076–0092.
+- **Findings integrated:** five episode rows, seven source rows (five official detail pages plus two independent episode-10 date references), and seventeen atomic claims.
+- **Source locators:** official pages No.9–13; title/date and synopsis locators recorded individually in data/sources.csv. Episode No.10's official page displays 2019-06-05 with a Sunday marker, which conflicts with the independently corroborated 2016-06-05 date from Google Play and TheTV.
+- **Verification:** No.9, 11, 12, and 13 title/date/synopsis claims verified against official pages. No.10 title and synopsis verified against official page; its Japan broadcast date is set to 2016-06-05 based on two independent listings, while the official page's displayed 2019 value is retained as a separate source-anomaly claim.
+- **Continuity:** all five are regular ANIME-TV episodes. No arc or character-appearance links inferred.
+- **Audit:** source CSV field count corrected and validated; stable IDs and claim/episode source references checked after integration.
