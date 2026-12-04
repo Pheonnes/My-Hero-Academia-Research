@@ -31,3 +31,18 @@ This log records scoped research batches after integration and audit. It supplem
 - **Verification:** title/date and source-grounded synopsis summaries marked VERIFIED; English title localization not asserted.
 - **Reconciliation:** duplicate second-ingestion variants for these IDs were reconciled under QA-DUP-2026-12-03-01. Alternative synopsis paraphrases are documented in docs/CHANGE_HISTORY.md; one canonical row per stable ID remains.
 - **Next:** Season 1 episodes No.8–13 (No.8 subsequently completed in MHA-EP-003).
+
+
+## MHA-EP-004 — Season 1 episode detail pages No.9–13
+
+- **Date:** 2026-12-03
+- **Objective:** EP-001 — regular episode detail metadata, Season 1 completion batch.
+- **Status:** COMPLETED (batch scope only; parent EP-001 remains IN PROGRESS).
+- **Scope:** official detail pages for TV episodes No.9–13.
+- **Sources:** SRC-0052–SRC-0058; five official episode pages plus Google Play and TheTV references for the No.10 date discrepancy.
+- **Integrated records:** EP-S01-009–EP-S01-013; 5 episode rows, 7 source rows, and 17 claim rows (CLAIM-0076–CLAIM-0092).
+- **Evidence:** Japanese source-native titles, Japan broadcast dates, and official Japanese synopses summarized in project English.
+- **Date anomaly:** the official No.10 page displays 2019-06-05 with a Sunday marker; Google Play and TheTV independently list 2016-06-05. The episode row uses 2016-06-05, and the erroneous official-page display is preserved separately in CLAIM-0082 and docs/CHANGE_HISTORY.md.
+- **Verification:** No.9, 11, 12, 13 claims verified against official pages. No.10 title/synopsis verified against official page; broadcast date corroborated by two independent references.
+- **Audit:** source CSV repaired to ten columns per row; duplicate IDs and claim/source references checked after commit.
+- **Next:** regular episode No.14 onward, beginning Season 2.
