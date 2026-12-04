@@ -9,7 +9,7 @@ This is the active work queue. Check the cited files and existing claims before 
 
 | ID | Objective | Status | Acceptance criteria / next action |
 |---|---|---|---|
-| GOV-001 | Adopt universal governance and document project infrastructure | COMPLETED | Protocol and bootstrap inspected; project governance, infrastructure register and queue integrated; universal register update pending verification |
+| GOV-001 | Adopt universal governance and document project infrastructure | COMPLETED | Protocol and bootstrap inspected; project governance, infrastructure register and queue integrated; universal infrastructure register updated and verified |
 | GOV-002 | Verify scheduled monitor execution | QUEUED | Inspect a run whose event is `schedule`; current successful runs #2/#3 are push-triggered only |
 | GOV-003 | Establish evidence archive linkage | IN PROGRESS | Inventory Dropbox root and evidence substructure; preserve originals; add exact archive references for evidence actually stored; do not assume the Paper document is a complete evidence archive |
 | GOV-004 | Audit monitor source coverage and failures | IN PROGRESS | Review rotating source configuration and source failures over time; maintain primary/secondary relevance and avoid blocked sources |
