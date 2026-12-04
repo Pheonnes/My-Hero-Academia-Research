@@ -45,7 +45,7 @@
 
 ## Episode coverage
 
-The official numbered TV episode archive is reconciled from No.1 through No.170 across the season and legacy archives. This is archive-listing coverage, not a claim that every episode detail page has been ingested. Individual detail records currently include No.1–8, No.96, No.112, No.113, No.121, No.138, and the separately listed post-finale No.170+1 More special. Batches MHA-EP-001 through MHA-EP-003 added No.2–8.
+The official numbered TV episode archive is reconciled from No.1 through No.170 across the season and legacy archives. This is archive-listing coverage, not a claim that every episode detail page has been ingested. Individual detail records currently include No.1–8, No.96, No.112, No.113, No.121, No.138, and the separately listed post-finale No.170+1 More special. MHA-EP-001 and MHA-EP-002 ingested No.2–7; MHA-EP-003 audited the already-present No.8 record.
 
 The official site also lists the short `I am a hero too` separately. Specials and short-form works remain outside the numbered TV sequence unless the official source explicitly classifies them otherwise.
 
