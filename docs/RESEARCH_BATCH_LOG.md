@@ -46,3 +46,19 @@ This log records scoped research batches after integration and audit. It supplem
 - **Verification:** No.9, 11, 12, 13 claims verified against official pages. No.10 title/synopsis verified against official page; broadcast date corroborated by two independent references.
 - **Audit:** source CSV repaired to ten columns per row; duplicate IDs and claim/source references checked after commit.
 - **Next:** regular episode No.14 onward, beginning Season 2.
+
+
+## MHA-EP-005 — Season 2 opening episodes No.14–17
+
+- **Date:** 2026-12-03
+- **Objective:** EP-001 — regular episode detail metadata, Season 2 opening block.
+- **Status:** COMPLETED (batch scope only; parent EP-001 remains IN PROGRESS).
+- **Scope:** official detail pages for TV episodes No.14–17.
+- **Existing records checked:** EP-S02-001–002, SRC-0059–0060, and CLAIM-0093–0098 already existed for No.14–15; official pages were re-opened and source rows corrected to the required ten-column CSV schema. No.16–17 were then added as EP-S02-003–004, SRC-0061–0062, and CLAIM-0099–0104.
+- **Sources:** four official Season 2 episode pages, URLs and locators in data/sources.csv.
+- **Integrated records:** 4 episode records, 4 source records, and 12 claim records; two episode/source/claim sets were verified and repaired, two added.
+- **Evidence:** Japanese source-native titles, Japan broadcast dates, and official Japanese synopses summarized in project English.
+- **Verification:** title/date claims VERIFIED with HIGH confidence; synopsis summaries are explicitly project translations/paraphrases, not official English copy.
+- **Limitations:** no English localized titles, arc boundaries, or character appearance links inferred.
+- **Audit:** source rows 59–60 repaired to ten columns; all records included in full post-batch integrity validation.
+- **Next:** regular episode No.18 onward.
