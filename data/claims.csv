@@ -53,3 +53,15 @@ CLAIM-0051,EP-S06-008,official_episode_title_native,敵（ヴィラン）連合v
 CLAIM-0052,EP-S06-008,air_date_japan,2022-11-19,ANIME-TV,SRC-0041,Episode detail broadcast date,VERIFIED,HIGH,,
 CLAIM-0053,EP-S06-025,official_episode_title_native,つながるつながる,ANIME-TV,SRC-0042,Episode detail heading 第138話,VERIFIED,HIGH,,
 CLAIM-0054,EP-S06-025,air_date_japan,2023-03-25,ANIME-TV,SRC-0042,Episode detail broadcast date,VERIFIED,HIGH,,
+CLAIM-0055,EP-S01-002,official_episode_title_native,ヒーローの条件,ANIME-TV,SRC-0045,Official episode heading 第2話 ヒーローの条件 (lines 39-40),VERIFIED,HIGH,,
+CLAIM-0056,EP-S01-002,air_date_japan,2016-04-10,ANIME-TV,SRC-0045,Official episode broadcast date (line 41),VERIFIED,HIGH,,
+CLAIM-0057,EP-S01-002,project_translated_synopsis_summary,"All Might saves Izuku from the Sludge Villain and reveals his weakened true form; the Sludge Villain later escapes and takes Bakugo hostage.",ANIME-TV,SRC-0045,Official Japanese synopsis (line 47); project translation/paraphrase,VERIFIED,HIGH,,"Not official English copy"
+CLAIM-0058,EP-S01-003,official_episode_title_native,うなれ筋肉,ANIME-TV,SRC-0046,Official episode heading 第3話 うなれ筋肉 (lines 39-40),VERIFIED,HIGH,,
+CLAIM-0059,EP-S01-003,air_date_japan,2016-04-17,ANIME-TV,SRC-0046,Official episode broadcast date (line 41),VERIFIED,HIGH,,
+CLAIM-0060,EP-S01-003,project_translated_synopsis_summary,"All Might offers Izuku One For All after witnessing his instinctive attempt to save Bakugo; Izuku begins the demanding training required to prepare for U.A.",ANIME-TV,SRC-0046,Official Japanese synopsis (line 47); project translation/paraphrase,VERIFIED,HIGH,,"Offer is not represented as the completed transfer in this episode synopsis; not official English copy"
+CLAIM-0061,EP-S01-004,official_episode_title_native,スタートライン,ANIME-TV,SRC-0047,Official episode heading 第4話 スタートライン (lines 39-40),VERIFIED,HIGH,,
+CLAIM-0062,EP-S01-004,air_date_japan,2016-04-24,ANIME-TV,SRC-0047,Official episode broadcast date (line 41),VERIFIED,HIGH,,
+CLAIM-0063,EP-S01-004,project_translated_synopsis_summary,"Izuku takes the U.A. hero-course entrance exam; despite difficulty using One For All, he acts when a giant mock villain appears and another applicant is in danger.",ANIME-TV,SRC-0047,Official Japanese synopsis (line 47); project translation/paraphrase,VERIFIED,HIGH,,"Not official English copy"
+CLAIM-0064,EP-S01-005,official_episode_title_native,今 僕に出来ることを,ANIME-TV,SRC-0048,Official episode heading 第5話 今 僕に出来ることを (lines 39-40),VERIFIED,HIGH,,
+CLAIM-0065,EP-S01-005,air_date_japan,2016-05-01,ANIME-TV,SRC-0048,Official episode broadcast date (line 41),VERIFIED,HIGH,,
+CLAIM-0066,EP-S01-005,project_translated_synopsis_summary,"Aizawa begins Class 1-A with a Quirk-apprehension test and an expulsion threat; Izuku struggles to use his Quirk without injuring himself.",ANIME-TV,SRC-0048,Official Japanese synopsis (line 47); project translation/paraphrase,VERIFIED,HIGH,,"Not official English copy"
