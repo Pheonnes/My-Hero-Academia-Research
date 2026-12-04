@@ -1,6 +1,6 @@
 # Outstanding Research Queue
 
-**Last updated:** 2026-12-03  
+**Last updated:** 2026-12-04  
 **Overall project status:** INCOMPLETE
 
 This is the active work queue. Check the cited files and existing claims before starting any item. Completed records are not to be re-investigated unless a new contradiction, source revision or explicit coverage gap justifies supplementary research.
@@ -10,9 +10,9 @@ This is the active work queue. Check the cited files and existing claims before 
 | ID | Objective | Status | Acceptance criteria / next action |
 |---|---|---|---|
 | GOV-001 | Adopt universal governance and document project infrastructure | COMPLETED | Protocol and bootstrap inspected; project governance, infrastructure register and queue integrated; universal infrastructure register updated and verified |
-| GOV-002 | Verify scheduled monitor execution | QUEUED | Inspect a run whose event is `schedule`; inspected runs #1–14 are all push-triggered, so scheduled execution remains unverified |
+| GOV-002 | Verify scheduled monitor execution | QUEUED | Inspect a run whose event is `schedule`; the 14-run API audit on 2026-12-04 found all runs #1–14 were push-triggered, so scheduled execution remains unverified |
 | GOV-003 | Establish evidence archive linkage | IN PROGRESS | Inventory Dropbox root and evidence substructure; preserve originals; add exact archive references for evidence actually stored; do not assume the Paper document is a complete evidence archive |
-| GOV-004 | Audit monitor source coverage and failures | IN PROGRESS | Review rotating source configuration and source failures over time; maintain primary/secondary relevance and avoid blocked sources |
+| GOV-004 | Audit monitor source coverage and failures | IN PROGRESS | 20 sources configured (1 primary + 19 secondary); 3 baselines established and 17 pending first-fetch baselines. Continue checking rotation coverage, HTTP failures and source relevance; no scheduled run has yet been observed |
 
 ### Monitoring leads
 
