@@ -146,3 +146,10 @@ The archive audit is a page-level coverage register. Each individual episode row
 - The workflow now uses a concurrency group and checks out latest main with full history before running. Run #8 was queued after this change; its outcome remains pending verification.
 - Two monitor change leads are present in data/research-monitor/change-log.jsonl and remain UNREVIEWED: official anime website event acdef41415764e409c70 and CBR event 7d8a8d508704c44d65ee. They are research leads only; no canon records changed from them.
 - No scheduled-triggered run has yet been verified.
+
+## Source-monitor verification update (2026-12-03)
+
+- The workflow now serializes source-watch jobs and checks out latest main with full history. The script rotation bug (undefined half_hour_slot) was corrected; runs #12, #13, and #14 succeeded after the correction, with 2/2 source checks on each inspected run.
+- Runs #5 and #7 failed on stale-state rebases; runs #9 and #11 failed on the rotation-slot NameError; run #10 was cancelled while push events were queued. These failures and fixes remain documented in the infrastructure register.
+- Six change events remain UNREVIEWED in the append-only monitor log: one official anime-site event, three CBR homepage events, and two Screen Rant homepage events. The official event excerpt contains MHA franchise-news headlines; generic homepage changes are low-priority noise. No canon records were changed from these leads.
+- No scheduled-triggered run has yet been verified.
