@@ -9,7 +9,7 @@
 |---|---|---|
 | Project overview | README.md | Foundation created |
 | Entity model | docs/ENTITY_MODEL.md | Foundation created |
-| Source register | docs/SOURCE_REGISTER.md | Initial register; validation ongoing |
+| Source register | docs/SOURCE_REGISTER.md | 37 official anime-site sources; validation ongoing |
 | Research status | docs/RESEARCH_STATUS.md | Active project log |
 | Data dictionary | docs/DATA_DICTIONARY.md | Foundation created |
 | Continuity matrix | docs/CONTINUITY_MATRIX.md | Foundation created |
@@ -19,12 +19,13 @@
 | Relationship model | docs/RELATIONSHIP_MODEL.md | Foundation created |
 | Characters | data/characters.csv | 21 records; partially verified |
 | Quirks | data/quirks.csv | 19 records; partially verified |
-| Episodes | data/episodes.csv | 2 official episode records; incomplete |
+| Episodes | data/episodes.csv | 2 records; incomplete |
+| Episode archive audit | data/episode_archive_audit.csv | 11 page-level coverage observations; not an episode inventory |
 | Arcs | data/arcs.csv | Header/schema only |
 | Locations | data/locations.csv | Header/schema only |
 | Organizations | data/organizations.csv | 1 U.A. High School record |
 | Events/timeline | data/events.csv | Header/schema only |
-| Sources | data/sources.csv | 26 official anime-site sources |
+| Sources | data/sources.csv | 37 official anime-site sources |
 | Claims | data/claims.csv | 44 evidence-backed claim rows |
 | Character–Quirk links | data/character_quirk_links.csv | 20 links |
 | Character–organization links | data/character_organization_links.csv | 20 Class 1-A to U.A. links |
@@ -36,7 +37,8 @@
 - Character seeds cover the twenty students listed under the official U.A. High School Class 1-A category, plus All Might.
 - Quirk records cover One For All and eighteen named Quirks with official profile support. Japanese source names are retained when English localization has not been audited.
 - Relationship tables link the twenty Class 1-A students to U.A. High School and link twenty characters to Quirks. Toru Hagakure's Quirk relationship remains unpopulated pending profile verification.
-- Episode seeds cover the first regular TV episode and the separately labelled post-finale installment `No.170+1 More`. They are not a complete episode register.
+- Episode seeds cover Episode 1 and the separately labelled post-finale installment `No.170+1 More`; the episode register is not complete.
+- The archive audit records observed coverage from official archive pages, including overlap and the separate short/special categories. It is not a substitute for individual episode records.
 
 ## Next queues
 
@@ -77,6 +79,7 @@ Candidate queues are research targets, not verified claims of completeness or ge
 - Events: EVT-0001
 - Sources: SRC-0001
 - Claims: CLAIM-0001
+- Archive audits: AUD-0001
 
 Never reuse an ID. Maintain a registry before bulk ingestion.
 
