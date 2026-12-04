@@ -62,3 +62,17 @@ This log records scoped research batches after integration and audit. It supplem
 - **Limitations:** no English localized titles, arc boundaries, or character appearance links inferred.
 - **Audit:** source rows 59–60 repaired to ten columns; all 14 structured CSV datasets validated after integration. Zero malformed rows, duplicate IDs, or broken foreign-key references.
 - **Next:** regular episode No.18 onward.
+
+## MHA-EP-006 — Season 2 episode detail pages No.18–19
+
+- **Date:** 2026-12-03
+- **Objective:** EP-001 — regular episode detail metadata, Season 2 continuation.
+- **Status:** COMPLETED (batch scope only; parent EP-001 remains IN PROGRESS).
+- **Scope:** official detail pages for TV episodes No.18–19.
+- **Sources:** SRC-0063–SRC-0064; official Season 2 episode pages, URLs and locators in data/sources.csv.
+- **Integrated records:** EP-S02-005–EP-S02-006; 2 episode rows, 2 source rows, and 6 atomic claims (CLAIM-0105–CLAIM-0110).
+- **Evidence:** Japanese source-native titles, Japan broadcast dates, and official Japanese synopses summarized in project English.
+- **Verification:** title/date claims VERIFIED with HIGH confidence; synopsis summaries are explicitly project translations/paraphrases, not official English copy.
+- **Limitations:** no English localized titles, arc boundaries, or character appearance links inferred.
+- **Audit:** all 14 structured CSV datasets validated after integration. Zero malformed rows, duplicate IDs, or broken foreign-key references.
+- **Next:** regular episode No.20 onward.
