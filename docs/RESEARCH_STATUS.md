@@ -44,7 +44,7 @@
 
 ## Validation and quality boundaries
 
-The archive audit is a page-level coverage register. Each individual episode row has a corresponding source record; claims for the five newly ingested episodes separately record the original Japanese title and Japan broadcast date. The wider catalogue remains INCOMPLETE.
+The archive audit is a page-level coverage register. Each individual episode row has a corresponding source record; claim-level evidence rows record native Japanese titles and Japan broadcast dates for the individually researched regular episodes. The wider catalogue remains INCOMPLETE.
 
 ## Next actions (non-redundant)
 
