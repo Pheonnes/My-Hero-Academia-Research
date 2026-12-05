@@ -8,11 +8,11 @@
 | Module | File/path | Status |
 |---|---|---|
 | Project governance | docs/RESEARCH_GOVERNANCE.md | Universal standard adopted; project-specific evidence and continuity rules retained |
-| Infrastructure register | docs/INFRASTRUCTURE_REGISTER.md | GitHub and Dropbox identities verified; scheduled-run confirmation pending |
+| Infrastructure register | docs/INFRASTRUCTURE_REGISTER.md | GitHub and Dropbox identities verified; scheduled-run confirmation completed; latest observed scheduled run #36 succeeded |
 | Outstanding research queue | docs/RESEARCH_QUEUE.md | Active prioritized queue |
 | Research status | docs/RESEARCH_STATUS.md | Active project log |
 | Change history | docs/CHANGE_HISTORY.md | Duplicate-ID reconciliation and revision notes |
-| Source monitor | data/research-monitor/ | 15-minute workflow configured; concurrency guard, latest-main checkout and append-only log union merge added; eight successful push-triggered runs, five failures and one cancellation (all push-triggered); scheduled run pending |
+| Source monitor | data/research-monitor/ | 15-minute workflow configured; concurrency guard and latest-main checkout; scheduled run #36 succeeded |
 
 ## Catalogue modules
 
@@ -29,14 +29,14 @@
 | Relationship model | docs/RELATIONSHIP_MODEL.md | Foundation created |
 | Characters | data/characters.csv | 21 records; partially verified |
 | Quirks | data/quirks.csv | 19 records; partially verified |
-| Episodes | data/episodes.csv | 47 records; incomplete |
+| Episodes | data/episodes.csv | 48 records; incomplete |
 | Episode archive audit | data/episode_archive_audit.csv | 13 archive coverage observations |
 | Arcs | data/arcs.csv | Header/schema only |
 | Locations | data/locations.csv | Header/schema only |
 | Organizations | data/organizations.csv | 1 U.A. High School record |
 | Events/timeline | data/events.csv | Header/schema only |
-| Sources | data/sources.csv | 86 source records |
-| Claims | data/claims.csv | 176 claim-level evidence rows |
+| Sources | data/sources.csv | 140 source records |
+| Claims | data/claims.csv | 336 claim-level evidence rows |
 | Revision archive | data/record_revision_archive.jsonl | Reconciliation audit pointer; see docs/CHANGE_HISTORY.md |
 | Character–Quirk links | data/character_quirk_links.csv | 20 links |
 | Character–organization links | data/character_organization_links.csv | 20 Class 1-A to U.A. links |
