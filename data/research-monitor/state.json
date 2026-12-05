@@ -64,6 +64,13 @@
       "last_modified": null,
       "title": "ScreenRant: Movie News, Movie Reviews, Movie Trailers, TV News"
     },
+    "thetvdb": {
+      "etag": null,
+      "fingerprint": "fa758f7237b2d084ab6e9b641a96dd9e212df32f18b44a1235e692fee305fc92",
+      "last_content_change_or_baseline_at": "2026-12-05T19:46:37+00:00",
+      "last_modified": null,
+      "title": "僕のヒーローアカデミア - TheTVDB.com"
+    },
     "tmdb": {
       "etag": "W/\"c0fb9f3b16e794a3db4556559e67186c\"",
       "fingerprint": "49238a54dba5e34fd942b1b583e119d1dadc56fbd9e6cbc558d1530cf482024f",
