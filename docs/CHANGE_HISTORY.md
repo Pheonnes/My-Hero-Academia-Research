@@ -217,3 +217,10 @@ The two source rows had malformed quoting around the locator field, causing the 
 - Empty arc, location, event, episode–arc, and appearance tables remain schema-only.
 
 **Disposition:** QA-002 remains COMPLETED for this baseline. Re-run after the next ingestion batch.
+
+
+## 2026-12-04 — Episode No.95 and scheduled-monitor confirmation
+
+- Added `SRC-0140`, the official Season 5 episode 7 detail page, and `EP-S05-007` for overall episode No.95 (2021-05-08; Japanese title `第３試合`).
+- Added `CLAIM-0336`–`CLAIM-0338` for the original title, Japan broadcast date, and project-translated synopsis summary. The English synopsis is explicitly not represented as official English copy.
+- Verified scheduled GitHub Actions run #36 completed successfully, resolving the prior uncertainty about whether the 15-minute cron actually fires.
