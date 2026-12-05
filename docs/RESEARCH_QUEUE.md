@@ -10,9 +10,9 @@ This is the active work queue. Check the cited files and existing claims before 
 | ID | Objective | Status | Acceptance criteria / next action |
 |---|---|---|---|
 | GOV-001 | Adopt universal governance and document project infrastructure | COMPLETED | Protocol and bootstrap inspected; project governance, infrastructure register and queue integrated; universal infrastructure register updated and verified |
-| GOV-002 | Verify scheduled monitor execution | QUEUED | Inspect a run whose event is `schedule`; the 14-run API audit on 2026-12-04 found all runs #1–14 were push-triggered, so scheduled execution remains unverified |
+| GOV-002 | Verify scheduled monitor execution | COMPLETED | Confirmed scheduled trigger: workflow run #36 completed successfully on 2026-12-05 00:39 UTC; the 15-minute cron is executing |
 | GOV-003 | Establish evidence archive linkage | IN PROGRESS | Inventory Dropbox root and evidence substructure; preserve originals; add exact archive references for evidence actually stored; do not assume the Paper document is a complete evidence archive |
-| GOV-004 | Audit monitor source coverage and failures | IN PROGRESS | 20 sources configured (1 primary + 19 secondary); 3 baselines established and 17 pending first-fetch baselines. Continue checking rotation coverage, HTTP failures and source relevance; no scheduled run has yet been observed |
+| GOV-004 | Audit monitor source coverage and failures | IN PROGRESS | 20 sources configured (1 primary + 19 secondary); 3 baselines established and 17 pending first-fetch baselines. Continue checking rotation coverage, HTTP failures and source relevance; scheduled execution is now confirmed; continue checking rotation coverage, HTTP failures and source relevance |
 
 ### Monitoring leads
 
@@ -24,7 +24,7 @@ This is the active work queue. Check the cited files and existing claims before 
 
 | ID | Objective | Status | Acceptance criteria / next action |
 |---|---|---|---|
-| EP-001 | Ingest official individual episode metadata for regular episodes 1–170 | IN PROGRESS | Existing numbered records: 1–59 (including numbered special No.58), 96, 112, 113, 121, 138. MHA-EP-001 through MHA-EP-015 cover No.2–41; MHA-EP-016 covers No.42–47; MHA-EP-017 covers No.48–53; MHA-EP-018 covers No.54–59; MHA-EP-019 covers No.60–65 (Season 3 No.60–63; Season 4 No.64–65); MHA-EP-020 covers No.66–71 (Season 4 episodes 3–8); MHA-EP-021 covers No.72–77 (Season 4 episodes 9–14); MHA-EP-022 covers No.78–83 (Season 4 episodes 15–20); MHA-EP-023 covers No.84–88 (Season 4 episodes 21–25); MHA-EP-024 covers No.89–94 (Season 5 episodes 1–6). Next fill No.95, then No.97 onward because No.96 already exists |
+| EP-001 | Ingest official individual episode metadata for regular episodes 1–170 | IN PROGRESS | Existing numbered records: 1–59 (including numbered special No.58), 96, 112, 113, 121, 138. MHA-EP-001 through MHA-EP-015 cover No.2–41; MHA-EP-016 covers No.42–47; MHA-EP-017 covers No.48–53; MHA-EP-018 covers No.54–59; MHA-EP-019 covers No.60–65 (Season 3 No.60–63; Season 4 No.64–65); MHA-EP-020 covers No.66–71 (Season 4 episodes 3–8); MHA-EP-021 covers No.72–77 (Season 4 episodes 9–14); MHA-EP-022 covers No.78–83 (Season 4 episodes 15–20); MHA-EP-023 covers No.84–88 (Season 4 episodes 21–25); MHA-EP-024 covers No.89–94 (Season 5 episodes 1–6). No.95 is now ingested as EP-S05-007 with official source SRC-0140 and claims CLAIM-0336–0338. Next fill No.97 onward because No.96 already exists |
 | EP-002 | Catalogue non-numbered anime works | QUEUED | Separate specials, short works, OVAs, recaps and promotional animations; use official release pages and preserve release-type distinctions |
 | EP-003 | Establish arc catalogue and episode mappings | QUEUED | Define each arc as source-attributed editorial or official label; record boundaries only with explicit evidence and keep disagreements visible |
 
