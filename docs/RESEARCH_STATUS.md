@@ -20,8 +20,8 @@
 |---|---:|---|
 | `data/sources.csv` | 140 | Official anime-site and independent metadata sources registered |
 | `data/episode_archive_audit.csv` | 13 | Official archive coverage observations |
-| `data/episodes.csv` | 48 | Episodes 1–41, 96, 112, 113, 121, 138, and post-finale special |
-| `data/claims.csv` | 336 | Claim-level evidence rows |
+| `data/episodes.csv` | 101 | 100 numbered TV episode records (No.1–96, 112, 113, 121, 138) plus the post-finale special |
+| `data/claims.csv` | 338 | Claim-level evidence rows |
 | `data/characters.csv` | 21 | 20 Class 1-A students plus All Might; partially verified |
 | `data/quirks.csv` | 19 | One For All plus 18 named Quirk records |
 | `data/organizations.csv` | 1 | U.A. High School foundation record |
@@ -38,9 +38,9 @@
 - Official season archives now establish continuous numbered TV episode coverage from No.1 through No.170: Season 1–4/legacy archive listings cover 1–88; Season 5 covers 89–113; Season 6 covers 114–138; Season 7 covers 139–159; Final Season covers 160–170.
 - Legacy archive pages overlap some season-specific ranges; overlaps are retained as audit observations rather than counted as extra episodes.
 - The official site separately lists `No.170+1 More` and the short `I am a hero too`. They are not folded into the 170-numbered episode sequence.
-- Forty-six regular detail pages are represented as individual records: No.1–41, No.95, No.96, No.112, No.113, No.121, and No.138. The separately classified No.170+1 More special is the forty-seventh record. Their Japanese titles and Japanese broadcast dates are source-backed. English title translations have not been asserted.
-- Synopsis summaries for No.2–25 and No.96, No.112, No.113, No.121, and No.138 are concise project translations/paraphrases of the official Japanese synopses, explicitly marked as such in the records.
-- Episode detail coverage remains sparse: 25 episode records do not mean 170 episode pages have been researched.
+- One hundred numbered regular detail pages are represented as individual records: No.1–96, No.112, No.113, No.121, and No.138. The separately classified No.170+1 More special brings the episode table to 101 records. Their Japanese titles and Japan broadcast dates are source-backed; English title translations are recorded only as project renderings unless an official licensed English title is verified.
+- Synopsis summaries for individually researched records are concise project translations/paraphrases of the official Japanese synopses, explicitly marked as such in the records.
+- Episode detail coverage remains incomplete: 100 numbered detail records do not mean all 170 numbered episode pages have been researched. The next gaps begin at No.97–111, followed by later unrepresented ranges.
 
 ## Validation and quality boundaries
 
@@ -48,7 +48,7 @@ The archive audit is a page-level coverage register. Each individual episode row
 
 ## Next actions (non-redundant)
 
-1. Continue individual episode ingestion by season, filling unrepresented episode numbers and recording original title, broadcast date, concise translated synopsis, and official page URL.
+1. Continue individual episode ingestion by season, filling unrepresented episode numbers (next No.97–111) and recording original title, broadcast date, concise translated synopsis, and official page URL.
 2. Audit all special, OVA, anime-original, recap, and film-related episode material independently from the numbered TV sequence.
 3. Expand character coverage to U.A. faculty/staff and professional heroes using individual official profile pages.
 4. Populate locations, organizations, and events from episode-level evidence, then create independently sourced relationship rows.
