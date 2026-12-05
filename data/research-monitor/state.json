@@ -24,9 +24,9 @@
     },
     "official_anime_site": {
       "etag": null,
-      "fingerprint": "acb775542a07cea18a8625536e944b5d2647a945fa032f77d6708f19fee5239a",
-      "last_content_change_or_baseline_at": "2026-12-04T03:02:59+00:00",
-      "last_modified": "Fri, 04 Dec 2026 01:24:08 GMT",
+      "fingerprint": "156b130846014cbadf47d1bf9a4b528eef3040b2a8eed1a885f0b775bdbec254",
+      "last_content_change_or_baseline_at": "2026-12-05T08:37:55+00:00",
+      "last_modified": "Fri, 04 Dec 2026 13:42:22 GMT",
       "title": "アニメ『僕のヒーローアカデミア』"
     },
     "official_episode_archive_s5": {
@@ -51,9 +51,9 @@
       "title": "My Hero Academia (TV Series 2016) — The Movie Database (TMDB)"
     },
     "viz_manga": {
-      "etag": "W/\"eed5ce0b4eb2e139dbab7eacfacb5210\"",
-      "fingerprint": "9d3fd7028d7f3a8134a9c6683d6d9cf5ab5bfd393b4faf3d99cc74c305f07029",
-      "last_content_change_or_baseline_at": "2026-12-04T04:13:47+00:00",
+      "etag": "W/\"d4d426062e2dd223905d2aa9b577bd33\"",
+      "fingerprint": "81ac39a0ee71f3d1d727f2be9d2f936a8176d32ff3e6b8619f2433d03ad006ab",
+      "last_content_change_or_baseline_at": "2026-12-05T08:37:55+00:00",
       "last_modified": null,
       "title": "VIZ | The Official Website for My Hero Academia Manga"
     },
